@@ -1,0 +1,17 @@
+{
+  "name": "GGO-alert-resultaat",
+  "abstract": "Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "alert",
+    "signalering",
+    "gebiedsontwikkeling",
+    "utrecht"
+  ]
+}

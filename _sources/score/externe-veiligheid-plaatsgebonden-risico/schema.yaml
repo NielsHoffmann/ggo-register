@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Externe veiligheid – plaatsgebonden risico
+description: Drukt de kwaliteit uit van het plaatsgebonden risico binnen het plangebied.
+allOf:
+- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico
+    resultType:
+      const: score
+    theme:
+      const: externe-veiligheid
+    healthFunction:
+      const: bescherming

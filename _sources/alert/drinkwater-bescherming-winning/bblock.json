@@ -1,0 +1,20 @@
+{
+  "name": "Drinkwater – bescherming drinkwaterwinning",
+  "abstract": "Ruimtelijke GGO-alert voor bescherming van drinkwaterwinning.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "alert",
+    "drinkwater",
+    "omgevingsverordening",
+    "utrecht"
+  ],
+  "isProfileOf": [
+    "nl.provincie-utrecht.ggo.core.alert-result"
+  ]
+}

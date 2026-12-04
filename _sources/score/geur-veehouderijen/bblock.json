@@ -1,0 +1,20 @@
+{
+  "name": "Geurhinder – veehouderijen",
+  "abstract": "GGO-score voor geurhinder door veehouderijen.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "score",
+    "geur",
+    "bescherming",
+    "utrecht"
+  ],
+  "isProfileOf": [
+    "nl.provincie-utrecht.ggo.core.score-result"
+  ]
+}

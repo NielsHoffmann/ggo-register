@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Geluid – spoorwegverkeer
+description: Drukt de kwaliteit uit van geluidbelasting op woningen binnen het plangebied als gevolg van spoorwegverkeer.
+allOf:
+- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer
+    resultType:
+      const: score
+    theme:
+      const: geluid
+    healthFunction:
+      const: bescherming

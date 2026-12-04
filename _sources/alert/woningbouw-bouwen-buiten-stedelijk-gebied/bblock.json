@@ -1,0 +1,20 @@
+{
+  "name": "Woningbouw – bouwen buiten stedelijk gebied",
+  "abstract": "Ruimtelijke GGO-alert voor bouwen buiten stedelijk gebied.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "alert",
+    "woningbouw",
+    "omgevingsverordening",
+    "utrecht"
+  ],
+  "isProfileOf": [
+    "nl.provincie-utrecht.ggo.core.alert-result"
+  ]
+}

@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Woningbouw – grens stedelijk gebied
+description: Signaleert overlap of ligging ten opzichte van de provinciale grens van stedelijk gebied.
+allOf:
+- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied
+    resultType:
+      const: alert
+    theme:
+      const: woningbouw
+    healthFunction:
+      const: omgevingsverordening

@@ -1,0 +1,13 @@
+{
+  "indicator": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+  "resultType": "alert",
+  "theme": "geluid",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Geluid – stiltegebieden; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Geluid – stiltegebieden: voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}

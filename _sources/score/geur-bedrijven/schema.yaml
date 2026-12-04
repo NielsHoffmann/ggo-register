@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Geurhinder – bedrijven
+description: Drukt de kwaliteit uit van geurhinder binnen het plangebied als gevolg van bedrijven.
+allOf:
+- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.score.geur-bedrijven
+    resultType:
+      const: score
+    theme:
+      const: geur
+    healthFunction:
+      const: bescherming

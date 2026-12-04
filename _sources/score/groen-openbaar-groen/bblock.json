@@ -1,0 +1,20 @@
+{
+  "name": "Groen en gezondheid – openbaar groen",
+  "abstract": "GGO-score voor openbaar groen in het gebied.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "score",
+    "groen-en-gezondheid",
+    "bevordering",
+    "utrecht"
+  ],
+  "isProfileOf": [
+    "nl.provincie-utrecht.ggo.core.score-result"
+  ]
+}

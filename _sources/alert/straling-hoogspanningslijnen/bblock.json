@@ -1,0 +1,20 @@
+{
+  "name": "Straling – hoogspanningslijnen",
+  "abstract": "GGO-alert voor elektromagnetische straling bij hoogspanningslijnen.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "alert",
+    "straling",
+    "bescherming",
+    "utrecht"
+  ],
+  "isProfileOf": [
+    "nl.provincie-utrecht.ggo.core.alert-result"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Geluid – spoorwegverkeer",
+  "abstract": "GGO-score voor geluidbelasting door spoorwegverkeer.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "score",
+    "geluid",
+    "bescherming",
+    "utrecht"
+  ],
+  "isProfileOf": [
+    "nl.provincie-utrecht.ggo.core.score-result"
+  ]
+}

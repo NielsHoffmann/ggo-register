@@ -1,0 +1,13 @@
+{
+  "indicator": "nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden",
+  "resultType": "alert",
+  "theme": "recreatie",
+  "healthFunction": "omgevingsverordening",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Recreatie – recreatiegebieden; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Recreatie – recreatiegebieden: voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}

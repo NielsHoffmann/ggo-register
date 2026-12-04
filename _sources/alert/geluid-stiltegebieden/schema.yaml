@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Geluid – stiltegebieden
+description: Signaleert overlap van het plangebied met een stiltegebied of bijbehorende beschermingszone.
+allOf:
+- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden
+    resultType:
+      const: alert
+    theme:
+      const: geluid
+    healthFunction:
+      const: bescherming

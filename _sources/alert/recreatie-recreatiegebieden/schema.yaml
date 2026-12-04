@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Recreatie – recreatiegebieden
+description: Signaleert overlap met provinciaal aangeduide recreatiegebieden of -zones.
+allOf:
+- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden
+    resultType:
+      const: alert
+    theme:
+      const: recreatie
+    healthFunction:
+      const: omgevingsverordening

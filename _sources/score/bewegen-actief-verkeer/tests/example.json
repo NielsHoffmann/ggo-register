@@ -1,0 +1,13 @@
+{
+  "indicator": "nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer",
+  "resultType": "score",
+  "theme": "bewegen",
+  "healthFunction": "bevordering",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Bewegen – actief verkeer; vervang door de vastgestelde GGO-rekenformule."
+}

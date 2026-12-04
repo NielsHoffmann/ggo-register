@@ -1,0 +1,15 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Bewegen – actief verkeer
+description: Drukt uit in hoeverre de ruimtelijke inrichting lopen en fietsen ondersteunt.
+allOf:
+- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer
+    resultType:
+      const: score
+    theme:
+      const: bewegen
+    healthFunction:
+      const: bevordering

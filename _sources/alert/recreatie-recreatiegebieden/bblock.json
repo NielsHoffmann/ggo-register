@@ -1,0 +1,20 @@
+{
+  "name": "Recreatie – recreatiegebieden",
+  "abstract": "Ruimtelijke GGO-alert voor recreatiegebieden.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-02",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "alert",
+    "recreatie",
+    "omgevingsverordening",
+    "utrecht"
+  ],
+  "isProfileOf": [
+    "nl.provincie-utrecht.ggo.core.alert-result"
+  ]
+}

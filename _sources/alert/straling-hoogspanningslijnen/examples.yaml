@@ -1,0 +1,6 @@
+examples:
+- title: 'Fictief resultaat: Straling – hoogspanningslijnen'
+  content: Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode door projectspecifieke GGO-resultaten.
+  snippets:
+  - language: json
+    ref: example.json
