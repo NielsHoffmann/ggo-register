@@ -1,0 +1,10 @@
+indicator: geonovum-labs.ggo.score.bewegen-actief-verkeer
+classificationSource: https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html
+binding:
+  class: observations[].class
+  rule: observations[].classificationRule
+  partialScore: observations[].partialScore
+  weight: observations[].count
+aggregation: sum(count * partialScore) / sum(count), capped to [0, 10]
+note: De bronrij wordt in elk observatierecord vastgelegd; zo kan een gewijzigde tabel
+  worden gebruikt zonder historische resultaten onherleidbaar te maken.

@@ -1,0 +1,120 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: GGO-set van geclassificeerde observaties
+description: Een expliciete en herleidbare koppeling tussen bronobservaties, classificatieregels
+  uit een indicatortabel en deelscores.
+type: object
+additionalProperties: false
+required:
+- indicator
+- theme
+- healthFunction
+- projectAreaId
+- areaType
+- observedAt
+- calculatedAt
+- classificationSource
+- aggregationMethod
+- observations
+properties:
+  indicator:
+    type: string
+    minLength: 1
+  theme:
+    type: string
+    minLength: 1
+  healthFunction:
+    enum:
+    - bescherming
+    - bevordering
+  projectAreaId:
+    type: string
+    minLength: 1
+  areaType:
+    type: string
+    enum:
+    - centrum-stedelijk
+    - buiten-centrum
+    - groenstedelijk
+    - centrum-dorps
+    - industrie
+    - bedrijven
+    - kantoren-en-publiek-intensieve-voorzieningen
+    - landelijk-gebied-stedelijk-uitloopgebied
+    - landelijk-gebied-agrarisch
+    - landelijk-gebied-verweving-van-functies
+    - landelijk-gebied-hoofdfunctie-natuur
+  scenario:
+    type: string
+  observedAt:
+    type: string
+    format: date-time
+  calculatedAt:
+    type: string
+    format: date-time
+  classificationSource:
+    type: string
+    format: uri
+    description: Bron van de indicatorspecifieke classificatietabel.
+  aggregationMethod:
+    const: weighted-mean-by-count
+    description: Eindscore = som(aantal × deelscore) / som(aantal), daarna begrensd
+      op 0–10.
+  observations:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      additionalProperties: false
+      required:
+      - observationId
+      - metric
+      - class
+      - count
+      - classificationRule
+      - partialScore
+      properties:
+        observationId:
+          type: string
+          minLength: 1
+        metric:
+          type: string
+          minLength: 1
+        value:
+          oneOf:
+          - type: number
+          - type: string
+        unit:
+          type: string
+        class:
+          type: string
+          minLength: 1
+        count:
+          type: integer
+          minimum: 0
+        classificationRule:
+          type: string
+          minLength: 1
+        partialScore:
+          type: number
+          minimum: 0
+          maximum: 11
+  sourceData:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required:
+      - title
+      properties:
+        title:
+          type: string
+        uri:
+          type: string
+          format: uri
+        version:
+          type: string
+        retrievedAt:
+          type: string
+          format: date-time
+  remarks:
+    type: string

@@ -1,0 +1,127 @@
+transforms:
+- id: observations-to-score
+  description: Berekent de GGO-score voor Geluid – wegverkeer uit aantallen per geclassificeerde observatie en bewaart
+    de regelherkomst.
+  type: python
+  inputs:
+    mediaTypes:
+    - application/json
+  outputs:
+    mediaTypes:
+    - application/json
+  code: |
+    import json
+    data = json.loads(input_data)
+    expected_indicator = 'geonovum-labs.ggo.score.geluid-wegverkeer'
+    if data.get("indicator") != expected_indicator:
+        raise ValueError("Deze transformatie accepteert alleen " + expected_indicator)
+    observations = data.get("observations") or []
+    total_count = sum(item["count"] for item in observations)
+    if total_count <= 0:
+        raise ValueError("De som van observations[].count moet groter dan nul zijn")
+    raw_score = sum(item["count"] * item["partialScore"] for item in observations) / total_count
+    score = round(max(0, min(10, raw_score)), 2)
+    if score >= 10:
+        quality_level = "optimum"
+    elif score > 8:
+        quality_level = "tussen-basis-en-optimum"
+    elif score == 8:
+        quality_level = "basis"
+    elif score > 6:
+        quality_level = "tussen-minimum-en-basis"
+    elif score == 6:
+        quality_level = "minimum"
+    else:
+        quality_level = "onder-minimum"
+    result_observations = []
+    for item in observations:
+        result_observations.append({k: item[k] for k in ("observationId", "metric", "value", "unit", "class", "count", "classificationRule", "partialScore") if k in item})
+    result = {
+        "indicator": expected_indicator,
+        "resultType": "score",
+        "theme": 'geluid',
+        "healthFunction": 'bescherming',
+        "projectAreaId": data["projectAreaId"],
+        "areaType": data["areaType"],
+        "score": score,
+        "qualityLevel": quality_level,
+        "calculatedAt": data["calculatedAt"],
+        "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
+        "observations": result_observations,
+        "sourceData": data.get("sourceData", [{"title": "Technische beschrijving GGO", "uri": data["classificationSource"]}])
+    }
+    if data.get("scenario") is not None:
+        result["scenario"] = data["scenario"]
+    if data.get("remarks") is not None:
+        result["remarks"] = data["remarks"]
+    output_data = json.dumps(result, ensure_ascii=False, indent=2)
+- id: lden-values-to-score
+  description: Classificeert ruwe Lden-observaties met de gepubliceerde tabel 3.1 en berekent daarna de GGO-score.
+  type: python
+  inputs:
+    mediaTypes:
+    - application/json
+  outputs:
+    mediaTypes:
+    - application/json
+  code: |
+    import json
+    data = json.loads(input_data)
+    expected_indicator = "geonovum-labs.ggo.score.geluid-wegverkeer"
+    if data.get("indicator") != expected_indicator:
+        raise ValueError("Deze transformatie accepteert alleen " + expected_indicator)
+    area_group = {
+        "centrum-stedelijk": "centrum-stedelijk",
+        "buiten-centrum": "buiten-centrum-en-groenstedelijk",
+        "groenstedelijk": "buiten-centrum-en-groenstedelijk"
+    }.get(data.get("areaType"))
+    if not area_group:
+        raise ValueError("De openbare tabel 3.1 specificeert alleen centrum-stedelijk, buiten-centrum en groenstedelijk")
+    rules = [
+        ("lt-40", None, 40, {"centrum-stedelijk": 11, "buiten-centrum-en-groenstedelijk": 10}),
+        ("40-45", 40, 45, {"centrum-stedelijk": 10, "buiten-centrum-en-groenstedelijk": 9}),
+        ("45-50", 45, 50, {"centrum-stedelijk": 9, "buiten-centrum-en-groenstedelijk": 7.5}),
+        ("50-55", 50, 55, {"centrum-stedelijk": 7.5, "buiten-centrum-en-groenstedelijk": 6}),
+        ("55-60", 55, 60, {"centrum-stedelijk": 6, "buiten-centrum-en-groenstedelijk": 4}),
+        ("60-65", 60, 65, {"centrum-stedelijk": 4, "buiten-centrum-en-groenstedelijk": 2}),
+        ("65-70", 65, 70, {"centrum-stedelijk": 2, "buiten-centrum-en-groenstedelijk": 1}),
+        ("70-75", 70, 75.000000001, {"centrum-stedelijk": 1, "buiten-centrum-en-groenstedelijk": 0.5})
+    ]
+    source = "https://geo.provincie-utrecht.nl/publiek/documenten/Tygron/Handleiding%20GGO/Technische%20beschrijving%20data%20icm%20GGO%20indicatoren.htm"
+    classified = []
+    for item in data.get("observations") or []:
+        value = item.get("value")
+        if not isinstance(value, (int, float)):
+            raise ValueError("Iedere Lden-observatie moet een numerieke value bevatten")
+        match = next((rule for rule in rules if (rule[1] is None or value >= rule[1]) and value < rule[2]), None)
+        if not match:
+            raise ValueError("Lden-waarde valt buiten de gepubliceerde klassen (<40 tot en met 70–75 dB): " + str(value))
+        class_id, lower, upper, score_map = match
+        classified.append({
+            "observationId": item["observationId"], "metric": "Lden", "value": value, "unit": "dB",
+            "class": class_id, "count": item["count"],
+            "classificationRule": source + "#3.1-row-" + class_id,
+            "partialScore": score_map[area_group]
+        })
+    total_count = sum(item["count"] for item in classified)
+    if total_count <= 0:
+        raise ValueError("De som van observations[].count moet groter dan nul zijn")
+    raw_score = sum(item["count"] * item["partialScore"] for item in classified) / total_count
+    score = round(max(0, min(10, raw_score)), 2)
+    if score >= 10: quality_level = "optimum"
+    elif score > 8: quality_level = "tussen-basis-en-optimum"
+    elif score == 8: quality_level = "basis"
+    elif score > 6: quality_level = "tussen-minimum-en-basis"
+    elif score == 6: quality_level = "minimum"
+    else: quality_level = "onder-minimum"
+    result = {
+        "indicator": expected_indicator, "resultType": "score", "theme": "geluid", "healthFunction": "bescherming",
+        "projectAreaId": data["projectAreaId"], "areaType": data["areaType"], "score": score,
+        "qualityLevel": quality_level, "calculatedAt": data["calculatedAt"],
+        "method": "Lden-classificatie volgens tabel 3.1 en gewogen gemiddelde som(aantal × deelscore) / som(aantal), begrensd op 0–10.",
+        "observations": classified,
+        "sourceData": data.get("sourceData", [{"title": "Technische beschrijving GGO, januari 2023", "uri": source}])
+    }
+    if data.get("scenario") is not None: result["scenario"] = data["scenario"]
+    if data.get("remarks") is not None: result["remarks"] = data["remarks"]
+    output_data = json.dumps(result, ensure_ascii=False, indent=2)

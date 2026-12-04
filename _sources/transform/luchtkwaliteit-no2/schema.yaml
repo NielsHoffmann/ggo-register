@@ -1,0 +1,12 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Observaties naar score – Luchtkwaliteit – NO₂
+allOf:
+- $ref: bblocks://geonovum-labs.ggo.core.classified-observation-set
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.luchtkwaliteit-no2
+    theme:
+      const: lucht
+    healthFunction:
+      const: bescherming

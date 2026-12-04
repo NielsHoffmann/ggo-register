@@ -13,6 +13,9 @@
     "method": "https://data.provincie-utrecht.nl/def/ggo#method",
     "observations": "https://data.provincie-utrecht.nl/def/ggo#observations",
     "sourceData": "https://data.provincie-utrecht.nl/def/ggo#sourceData",
-    "remarks": "https://data.provincie-utrecht.nl/def/ggo#remarks"
+    "remarks": "https://data.provincie-utrecht.nl/def/ggo#remarks",
+    "observationId": "https://data.provincie-utrecht.nl/def/ggo#observationId",
+    "classificationRule": "https://data.provincie-utrecht.nl/def/ggo#classificationRule",
+    "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
   }
 }

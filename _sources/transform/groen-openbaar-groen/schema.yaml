@@ -1,0 +1,12 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Observaties naar score – Groen en gezondheid – openbaar groen
+allOf:
+- $ref: bblocks://geonovum-labs.ggo.core.classified-observation-set
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.groen-openbaar-groen
+    theme:
+      const: groen-en-gezondheid
+    healthFunction:
+      const: bevordering

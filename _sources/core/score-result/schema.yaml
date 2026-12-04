@@ -1,6 +1,7 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: GGO-score-resultaat
-description: Resultaat van één GGO-score-indicator voor één plangebied. Scores worden per indicator bepaald; er is geen totaalscore over indicatoren.
+description: Resultaat van één GGO-score-indicator voor één plangebied. Scores worden
+  per indicator bepaald; er is geen totaalscore over indicatoren.
 type: object
 additionalProperties: false
 required:
@@ -93,6 +94,22 @@ properties:
           type: number
           minimum: 0
           maximum: 100
+        observationId:
+          type: string
+          minLength: 1
+          description: Stabiele identificatie van de bronobservatie binnen de berekening.
+        classificationRule:
+          type: string
+          minLength: 1
+          description: Identificatie of verwijzing van de toegepaste rij/regel uit
+            de classificatietabel.
+        partialScore:
+          type: number
+          minimum: 0
+          maximum: 11
+          description: De scoreklasse die de classificatieregel aan deze observatie
+            toekent; 11 is toegestaan als interne bovengrens en wordt in het eindresultaat
+            begrensd op 10.
   sourceData:
     type: array
     items:

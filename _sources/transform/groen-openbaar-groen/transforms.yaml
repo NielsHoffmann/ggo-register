@@ -1,0 +1,57 @@
+transforms:
+- id: observations-to-score
+  description: Berekent de GGO-score voor Groen en gezondheid – openbaar groen uit aantallen per geclassificeerde
+    observatie en bewaart de regelherkomst.
+  type: python
+  inputs:
+    mediaTypes:
+    - application/json
+  outputs:
+    mediaTypes:
+    - application/json
+  code: |
+    import json
+    data = json.loads(input_data)
+    expected_indicator = 'geonovum-labs.ggo.score.groen-openbaar-groen'
+    if data.get("indicator") != expected_indicator:
+        raise ValueError("Deze transformatie accepteert alleen " + expected_indicator)
+    observations = data.get("observations") or []
+    total_count = sum(item["count"] for item in observations)
+    if total_count <= 0:
+        raise ValueError("De som van observations[].count moet groter dan nul zijn")
+    raw_score = sum(item["count"] * item["partialScore"] for item in observations) / total_count
+    score = round(max(0, min(10, raw_score)), 2)
+    if score >= 10:
+        quality_level = "optimum"
+    elif score > 8:
+        quality_level = "tussen-basis-en-optimum"
+    elif score == 8:
+        quality_level = "basis"
+    elif score > 6:
+        quality_level = "tussen-minimum-en-basis"
+    elif score == 6:
+        quality_level = "minimum"
+    else:
+        quality_level = "onder-minimum"
+    result_observations = []
+    for item in observations:
+        result_observations.append({k: item[k] for k in ("observationId", "metric", "value", "unit", "class", "count", "classificationRule", "partialScore") if k in item})
+    result = {
+        "indicator": expected_indicator,
+        "resultType": "score",
+        "theme": 'groen-en-gezondheid',
+        "healthFunction": 'bevordering',
+        "projectAreaId": data["projectAreaId"],
+        "areaType": data["areaType"],
+        "score": score,
+        "qualityLevel": quality_level,
+        "calculatedAt": data["calculatedAt"],
+        "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
+        "observations": result_observations,
+        "sourceData": data.get("sourceData", [{"title": "Technische beschrijving GGO", "uri": data["classificationSource"]}])
+    }
+    if data.get("scenario") is not None:
+        result["scenario"] = data["scenario"]
+    if data.get("remarks") is not None:
+        result["remarks"] = data["remarks"]
+    output_data = json.dumps(result, ensure_ascii=False, indent=2)

@@ -1,0 +1,7 @@
+examples:
+- title: Geclassificeerde observaties voor Geurhinder – veehouderijen
+  content: Fictieve aantallen. Elke observatie verwijst expliciet naar de toegepaste
+    tabelregel en bijbehorende deelscore.
+  snippets:
+  - language: json
+    ref: example.json

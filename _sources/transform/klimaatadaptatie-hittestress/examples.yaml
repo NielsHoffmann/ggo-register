@@ -1,0 +1,7 @@
+examples:
+- title: Geclassificeerde observaties voor Klimaatadaptatie – hittestress
+  content: Fictieve aantallen. Elke observatie verwijst expliciet naar de toegepaste
+    tabelregel en bijbehorende deelscore.
+  snippets:
+  - language: json
+    ref: example.json
