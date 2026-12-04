@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid - Klimaatadaptatie – waterveiligheid
+Validation report for geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid - Klimaatadaptatie – waterveiligheid
 === Files ===
 Using example.json from test resources
 JSON-LD context is present - uplifting

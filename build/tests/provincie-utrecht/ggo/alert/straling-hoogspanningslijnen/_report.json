@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen - Straling \u2013 hoogspanningslijnen",
+  "title": "Validation report for geonovum-labs.ggo.alert.straling-hoogspanningslijnen - Straling \u2013 hoogspanningslijnen",
   "bblockName": "Straling \u2013 hoogspanningslijnen",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen",
+  "bblockId": "geonovum-labs.ggo.alert.straling-hoogspanningslijnen",
   "result": true,
   "items": [
     {

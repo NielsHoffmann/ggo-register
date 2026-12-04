@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Erfgoed – cultureel erfgoed
 description: Signaleert overlap met provinciaal aangeduide structuren of gebieden voor cultureel erfgoed.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- $ref: bblocks://geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed
+      const: geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed
     resultType:
       const: alert
     theme:

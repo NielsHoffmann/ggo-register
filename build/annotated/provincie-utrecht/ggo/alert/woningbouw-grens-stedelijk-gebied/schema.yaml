@@ -7,7 +7,7 @@ allOf:
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied
+      const: geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied
     resultType:
       const: alert
     theme:
@@ -15,7 +15,7 @@ allOf:
     healthFunction:
       const: omgevingsverordening
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied
+  itemIdentifier: geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

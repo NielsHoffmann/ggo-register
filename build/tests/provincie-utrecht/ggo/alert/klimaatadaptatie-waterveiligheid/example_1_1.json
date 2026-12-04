@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid",
+  "indicator": "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid",
   "resultType": "alert",
   "theme": "klimaatadaptatie",
   "healthFunction": "bescherming",

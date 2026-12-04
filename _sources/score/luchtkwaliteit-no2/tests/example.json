@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2",
+  "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
   "resultType": "score",
   "theme": "lucht",
   "healthFunction": "bescherming",

@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed",
+  "indicator": "geonovum-labs.ggo.alert.erfgoed-werelderfgoed",
   "resultType": "alert",
   "theme": "erfgoed",
   "healthFunction": "omgevingsverordening",

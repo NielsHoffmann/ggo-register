@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer",
+  "indicator": "geonovum-labs.ggo.score.geluid-spoorwegverkeer",
   "resultType": "score",
   "theme": "geluid",
   "healthFunction": "bescherming",

@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.geluid-windturbines - Geluid \u2013 windturbines",
+  "title": "Validation report for geonovum-labs.ggo.score.geluid-windturbines - Geluid \u2013 windturbines",
   "bblockName": "Geluid \u2013 windturbines",
-  "bblockId": "nl.provincie-utrecht.ggo.score.geluid-windturbines",
+  "bblockId": "geonovum-labs.ggo.score.geluid-windturbines",
   "result": true,
   "items": [
     {

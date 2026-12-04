@@ -10,7 +10,7 @@
       "type": "object",
       "properties": {
         "indicator": {
-          "const": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden"
+          "const": "geonovum-labs.ggo.alert.geluid-stiltegebieden"
         },
         "resultType": {
           "const": "alert"
@@ -25,7 +25,7 @@
     }
   ],
   "x-bblocks-metadata": {
-    "itemIdentifier": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+    "itemIdentifier": "geonovum-labs.ggo.alert.geluid-stiltegebieden",
     "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
     "version": "0.1",
     "dateOfLastChange": "2026-12-04"

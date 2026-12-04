@@ -6,7 +6,7 @@
     ns1:areaType "buiten-centrum" ;
     ns1:evaluatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bescherming" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden" ;
+    ns1:indicator "geonovum-labs.ggo.alert.geluid-stiltegebieden" ;
     ns1:message "Voorbeeldalert: beoordeel de gevolgen voor het relevante beschermde gebied." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:resultType "alert" ;

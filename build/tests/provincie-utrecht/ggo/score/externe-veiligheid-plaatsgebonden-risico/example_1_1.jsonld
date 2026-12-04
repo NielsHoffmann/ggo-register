@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+  "indicator": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico",
   "resultType": "score",
   "theme": "externe-veiligheid",
   "healthFunction": "bescherming",

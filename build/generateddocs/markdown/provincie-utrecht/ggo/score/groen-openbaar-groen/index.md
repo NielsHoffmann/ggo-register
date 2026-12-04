@@ -1,7 +1,7 @@
 
 # Groen en gezondheid – openbaar groen (Schema)
 
-`nl.provincie-utrecht.ggo.score.groen-openbaar-groen` *v0.1*
+`geonovum-labs.ggo.score.groen-openbaar-groen` *v0.1*
 
 GGO-score voor openbaar groen in het gebied.
 
@@ -17,7 +17,7 @@ GGO-score voor openbaar groen in het gebied.
 
 Drukt de kwaliteit uit van de aanwezigheid en/of bereikbaarheid van openbaar groen binnen het plangebied.
 
-Dit blok profileert `nl.provincie-utrecht.ggo.core.score-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De Utrechtse kwaliteitsniveaus 6, 8 en 10 zijn richtinggevend; indicatorspecifieke drempels en rekenformules moeten inhoudelijk worden vastgesteld.
+Dit blok profileert `geonovum-labs.ggo.core.score-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De Utrechtse kwaliteitsniveaus 6, 8 en 10 zijn richtinggevend; indicatorspecifieke drempels en rekenformules moeten inhoudelijk worden vastgesteld.
 
 Bronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
 
@@ -28,7 +28,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 #### json
 ```json
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.groen-openbaar-groen",
+  "indicator": "geonovum-labs.ggo.score.groen-openbaar-groen",
   "resultType": "score",
   "theme": "groen-en-gezondheid",
   "healthFunction": "bevordering",
@@ -47,7 +47,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 ```jsonld
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.groen-openbaar-groen",
+  "indicator": "geonovum-labs.ggo.score.groen-openbaar-groen",
   "resultType": "score",
   "theme": "groen-en-gezondheid",
   "healthFunction": "bevordering",
@@ -69,7 +69,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 [] ns1:areaType "buiten-centrum" ;
     ns1:calculatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bevordering" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.score.groen-openbaar-groen" ;
+    ns1:indicator "geonovum-labs.ggo.score.groen-openbaar-groen" ;
     ns1:method "Fictief voorbeeld voor Groen en gezondheid – openbaar groen; vervang door de vastgestelde GGO-rekenformule." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:qualityLevel "basis" ;
@@ -93,7 +93,7 @@ allOf:
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.groen-openbaar-groen
+      const: geonovum-labs.ggo.score.groen-openbaar-groen
     resultType:
       const: score
     theme:
@@ -101,7 +101,7 @@ allOf:
     healthFunction:
       const: bevordering
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.score.groen-openbaar-groen
+  itemIdentifier: geonovum-labs.ggo.score.groen-openbaar-groen
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden - Ecologie – natuurgebieden
+Validation report for geonovum-labs.ggo.alert.ecologie-natuurgebieden - Ecologie – natuurgebieden
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting

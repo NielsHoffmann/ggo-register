@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Klimaatadaptatie – waterveiligheid
 description: Signaleert overlap van het plangebied met gebieden of zones waar waterveiligheid aandacht vereist.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- $ref: bblocks://geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid
+      const: geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid
     resultType:
       const: alert
     theme:

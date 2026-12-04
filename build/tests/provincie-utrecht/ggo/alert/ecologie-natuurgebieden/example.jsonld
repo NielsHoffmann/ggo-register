@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden",
+  "indicator": "geonovum-labs.ggo.alert.ecologie-natuurgebieden",
   "resultType": "alert",
   "theme": "ecologie",
   "healthFunction": "omgevingsverordening",

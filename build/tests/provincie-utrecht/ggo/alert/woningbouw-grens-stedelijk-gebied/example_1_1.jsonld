@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied",
+  "indicator": "geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied",
   "resultType": "alert",
   "theme": "woningbouw",
   "healthFunction": "omgevingsverordening",

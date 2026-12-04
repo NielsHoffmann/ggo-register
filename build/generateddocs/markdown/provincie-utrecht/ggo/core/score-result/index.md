@@ -1,7 +1,7 @@
 
 # GGO-score-resultaat (Schema)
 
-`nl.provincie-utrecht.ggo.core.score-result` *v0.1*
+`geonovum-labs.ggo.core.score-result` *v0.1*
 
 Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor één indicator en één plangebied.
 
@@ -24,7 +24,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 #### json
 ```json
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+  "indicator": "geonovum-labs.ggo.score.geluid-wegverkeer",
   "resultType": "score",
   "theme": "geluid",
   "healthFunction": "bescherming",
@@ -43,7 +43,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 ```jsonld
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+  "indicator": "geonovum-labs.ggo.score.geluid-wegverkeer",
   "resultType": "score",
   "theme": "geluid",
   "healthFunction": "bescherming",
@@ -65,7 +65,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 [] ns1:areaType "buiten-centrum" ;
     ns1:calculatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bescherming" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.score.geluid-wegverkeer" ;
+    ns1:indicator "geonovum-labs.ggo.score.geluid-wegverkeer" ;
     ns1:method "Fictieve voorbeeldberekening; vervang door de vastgestelde GGO-rekenformule." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:qualityLevel "basis" ;
@@ -211,7 +211,7 @@ properties:
     type: string
     x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#remarks
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.core.score-result
+  itemIdentifier: geonovum-labs.ggo.core.score-result
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

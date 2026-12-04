@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Bewegen – beweegvriendelijkheid
 description: Drukt uit in hoeverre de ruimtelijke inrichting uitnodigt tot bewegen.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- $ref: bblocks://geonovum-labs.ggo.core.score-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid
+      const: geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid
     resultType:
       const: score
     theme:

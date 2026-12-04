@@ -1,7 +1,7 @@
 
 
 {
-  "itemIdentifier": "nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed",
+  "itemIdentifier": "geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed",
   "name": "Erfgoed \u2013 cultureel erfgoed",
   "abstract": "Ruimtelijke GGO-alert voor cultureel erfgoed.",
   "status": "under-development",
@@ -18,11 +18,11 @@
     "utrecht"
   ],
   "isProfileOf": [
-    "nl.provincie-utrecht.ggo.core.alert-result"
+    "geonovum-labs.ggo.core.alert-result"
   ],
   "shaclShapes": {},
   "dependsOn": [
-    "nl.provincie-utrecht.ggo.core.alert-result"
+    "geonovum-labs.ggo.core.alert-result"
   ],
   "schema": {
     "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/schema.yaml",
@@ -34,7 +34,7 @@
   "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/erfgoed-cultureel-erfgoed/",
   "validationPassed": true,
   "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/",
-  "description": "# Erfgoed \u2013 cultureel erfgoed\n\n**Type:** alert-indicator  \n**Thema:** erfgoed  \n**Functie:** omgevingsverordening\n\nSignaleert overlap met provinciaal aangeduide structuren of gebieden voor cultureel erfgoed.\n\nDit blok profileert `nl.provincie-utrecht.ggo.core.alert-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De concrete activeringsregel, juridische grondslag en bronlaag moeten per implementatie en versie worden vastgesteld.\n\nBronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).\n",
+  "description": "# Erfgoed \u2013 cultureel erfgoed\n\n**Type:** alert-indicator  \n**Thema:** erfgoed  \n**Functie:** omgevingsverordening\n\nSignaleert overlap met provinciaal aangeduide structuren of gebieden voor cultureel erfgoed.\n\nDit blok profileert `geonovum-labs.ggo.core.alert-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De concrete activeringsregel, juridische grondslag en bronlaag moeten per implementatie en versie worden vastgesteld.\n\nBronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).\n",
   "examples": [
     {
       "title": "Fictief resultaat: Erfgoed \u2013 cultureel erfgoed",
@@ -45,24 +45,24 @@
           "ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/erfgoed-cultureel-erfgoed/example.json",
           "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/example_1_1.json",
           "sizeBytes": 587,
-          "code": "{\n  \"indicator\": \"nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed\",\n  \"resultType\": \"alert\",\n  \"theme\": \"erfgoed\",\n  \"healthFunction\": \"omgevingsverordening\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"voorbeeldvariant\",\n  \"active\": true,\n  \"evaluatedAt\": \"2026-12-02T14:17:08Z\",\n  \"alertRule\": \"Fictieve regel voor Erfgoed \u2013 cultureel erfgoed; vervang door de vastgestelde GGO-alertregel.\",\n  \"message\": \"Voorbeeldalert voor Erfgoed \u2013 cultureel erfgoed: voer een inhoudelijke en, waar relevant, juridische beoordeling uit.\"\n}\n"
+          "code": "{\n  \"indicator\": \"geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed\",\n  \"resultType\": \"alert\",\n  \"theme\": \"erfgoed\",\n  \"healthFunction\": \"omgevingsverordening\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"voorbeeldvariant\",\n  \"active\": true,\n  \"evaluatedAt\": \"2026-12-02T14:17:08Z\",\n  \"alertRule\": \"Fictieve regel voor Erfgoed \u2013 cultureel erfgoed; vervang door de vastgestelde GGO-alertregel.\",\n  \"message\": \"Voorbeeldalert voor Erfgoed \u2013 cultureel erfgoed: voer een inhoudelijke en, waar relevant, juridische beoordeling uit.\"\n}\n"
         },
         {
           "language": "jsonld",
           "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/example_1_1.jsonld",
           "sizeBytes": 762,
-          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/context.jsonld\",\n  \"indicator\": \"nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed\",\n  \"resultType\": \"alert\",\n  \"theme\": \"erfgoed\",\n  \"healthFunction\": \"omgevingsverordening\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"voorbeeldvariant\",\n  \"active\": true,\n  \"evaluatedAt\": \"2026-12-02T14:17:08Z\",\n  \"alertRule\": \"Fictieve regel voor Erfgoed \\u2013 cultureel erfgoed; vervang door de vastgestelde GGO-alertregel.\",\n  \"message\": \"Voorbeeldalert voor Erfgoed \\u2013 cultureel erfgoed: voer een inhoudelijke en, waar relevant, juridische beoordeling uit.\"\n}"
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/context.jsonld\",\n  \"indicator\": \"geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed\",\n  \"resultType\": \"alert\",\n  \"theme\": \"erfgoed\",\n  \"healthFunction\": \"omgevingsverordening\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"voorbeeldvariant\",\n  \"active\": true,\n  \"evaluatedAt\": \"2026-12-02T14:17:08Z\",\n  \"alertRule\": \"Fictieve regel voor Erfgoed \\u2013 cultureel erfgoed; vervang door de vastgestelde GGO-alertregel.\",\n  \"message\": \"Voorbeeldalert voor Erfgoed \\u2013 cultureel erfgoed: voer een inhoudelijke en, waar relevant, juridische beoordeling uit.\"\n}"
         },
         {
           "language": "ttl",
           "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/example_1_1.ttl",
           "sizeBytes": 740,
-          "code": "@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] ns1:active true ;\n    ns1:alertRule \"Fictieve regel voor Erfgoed \u2013 cultureel erfgoed; vervang door de vastgestelde GGO-alertregel.\" ;\n    ns1:areaType \"buiten-centrum\" ;\n    ns1:evaluatedAt \"2026-12-02T14:17:08Z\" ;\n    ns1:healthFunction \"omgevingsverordening\" ;\n    ns1:indicator \"nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed\" ;\n    ns1:message \"Voorbeeldalert voor Erfgoed \u2013 cultureel erfgoed: voer een inhoudelijke en, waar relevant, juridische beoordeling uit.\" ;\n    ns1:projectAreaId \"voorbeeld-plangebied\" ;\n    ns1:resultType \"alert\" ;\n    ns1:scenario \"voorbeeldvariant\" ;\n    ns1:theme \"erfgoed\" .\n\n"
+          "code": "@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] ns1:active true ;\n    ns1:alertRule \"Fictieve regel voor Erfgoed \u2013 cultureel erfgoed; vervang door de vastgestelde GGO-alertregel.\" ;\n    ns1:areaType \"buiten-centrum\" ;\n    ns1:evaluatedAt \"2026-12-02T14:17:08Z\" ;\n    ns1:healthFunction \"omgevingsverordening\" ;\n    ns1:indicator \"geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed\" ;\n    ns1:message \"Voorbeeldalert voor Erfgoed \u2013 cultureel erfgoed: voer een inhoudelijke en, waar relevant, juridische beoordeling uit.\" ;\n    ns1:projectAreaId \"voorbeeld-plangebied\" ;\n    ns1:resultType \"alert\" ;\n    ns1:scenario \"voorbeeldvariant\" ;\n    ns1:theme \"erfgoed\" .\n\n"
         }
       ]
     }
   ],
-  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: \"Erfgoed \\u2013 cultureel erfgoed\"\ndescription: Signaleert overlap met provinciaal aangeduide structuren of gebieden\n  voor cultureel erfgoed.\nallOf:\n- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.yaml\n- type: object\n  properties:\n    indicator:\n      const: nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed\n    resultType:\n      const: alert\n    theme:\n      const: erfgoed\n    healthFunction:\n      const: omgevingsverordening\nx-bblocks-metadata:\n  itemIdentifier: nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed\n  register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-04'\n",
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: \"Erfgoed \\u2013 cultureel erfgoed\"\ndescription: Signaleert overlap met provinciaal aangeduide structuren of gebieden\n  voor cultureel erfgoed.\nallOf:\n- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.yaml\n- type: object\n  properties:\n    indicator:\n      const: geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed\n    resultType:\n      const: alert\n    theme:\n      const: erfgoed\n    healthFunction:\n      const: omgevingsverordening\nx-bblocks-metadata:\n  itemIdentifier: geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed\n  register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-04'\n",
   "gitRepository": "https://github.com/NielsHoffmann/ggo-register",
   "gitPath": "_sources/alert/erfgoed-cultureel-erfgoed"
 }

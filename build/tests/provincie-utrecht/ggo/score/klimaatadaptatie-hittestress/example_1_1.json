@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress",
+  "indicator": "geonovum-labs.ggo.score.klimaatadaptatie-hittestress",
   "resultType": "score",
   "theme": "klimaatadaptatie",
   "healthFunction": "bescherming",

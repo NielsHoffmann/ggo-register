@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.geur-biovergisting",
+  "indicator": "geonovum-labs.ggo.score.geur-biovergisting",
   "resultType": "score",
   "theme": "geur",
   "healthFunction": "bescherming",

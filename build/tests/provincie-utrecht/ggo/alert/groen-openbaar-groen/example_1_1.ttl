@@ -6,7 +6,7 @@
     ns1:areaType "buiten-centrum" ;
     ns1:evaluatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bevordering" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.alert.groen-openbaar-groen" ;
+    ns1:indicator "geonovum-labs.ggo.alert.groen-openbaar-groen" ;
     ns1:message "Voorbeeldalert voor Groen en gezondheid – openbaar groen: voer een inhoudelijke en, waar relevant, juridische beoordeling uit." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:resultType "alert" ;

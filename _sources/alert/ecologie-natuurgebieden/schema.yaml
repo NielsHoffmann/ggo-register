@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Ecologie – natuurgebieden
 description: Signaleert overlap met provinciaal aangeduide natuurgebieden, zoals het Natuurnetwerk Nederland of de groene contour.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- $ref: bblocks://geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden
+      const: geonovum-labs.ggo.alert.ecologie-natuurgebieden
     resultType:
       const: alert
     theme:

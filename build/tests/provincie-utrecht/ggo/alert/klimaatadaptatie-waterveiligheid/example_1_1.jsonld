@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid",
+  "indicator": "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid",
   "resultType": "alert",
   "theme": "klimaatadaptatie",
   "healthFunction": "bescherming",

@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico - Externe veiligheid \u2013 plaatsgebonden risico",
+  "title": "Validation report for geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico - Externe veiligheid \u2013 plaatsgebonden risico",
   "bblockName": "Externe veiligheid \u2013 plaatsgebonden risico",
-  "bblockId": "nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+  "bblockId": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico",
   "result": true,
   "items": [
     {

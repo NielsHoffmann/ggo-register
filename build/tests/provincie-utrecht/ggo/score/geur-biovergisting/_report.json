@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.geur-biovergisting - Geurhinder \u2013 biovergisting",
+  "title": "Validation report for geonovum-labs.ggo.score.geur-biovergisting - Geurhinder \u2013 biovergisting",
   "bblockName": "Geurhinder \u2013 biovergisting",
-  "bblockId": "nl.provincie-utrecht.ggo.score.geur-biovergisting",
+  "bblockId": "geonovum-labs.ggo.score.geur-biovergisting",
   "result": true,
   "items": [
     {

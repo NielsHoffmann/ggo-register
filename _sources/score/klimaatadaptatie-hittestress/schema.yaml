@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Klimaatadaptatie – hittestress
 description: Drukt de kwaliteit uit van thermisch comfort en hittestress binnen het plangebied.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- $ref: bblocks://geonovum-labs.ggo.core.score-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress
+      const: geonovum-labs.ggo.score.klimaatadaptatie-hittestress
     resultType:
       const: score
     theme:

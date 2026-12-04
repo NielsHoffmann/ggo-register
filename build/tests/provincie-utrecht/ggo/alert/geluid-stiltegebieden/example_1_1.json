@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+  "indicator": "geonovum-labs.ggo.alert.geluid-stiltegebieden",
   "resultType": "alert",
   "theme": "geluid",
   "healthFunction": "bescherming",

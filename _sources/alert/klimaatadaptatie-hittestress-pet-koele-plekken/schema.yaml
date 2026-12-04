@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Klimaatadaptatie – hittestress (PET en koele plekken)
 description: Signaleert relevante hittestress volgens PET en/of een tekort aan of aantasting van koele plekken.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- $ref: bblocks://geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken
+      const: geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken
     resultType:
       const: alert
     theme:

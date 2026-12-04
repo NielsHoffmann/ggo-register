@@ -22,7 +22,7 @@
   ],
   "bblocks": [
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.core.alert-result",
+      "itemIdentifier": "geonovum-labs.ggo.core.alert-result",
       "name": "GGO-alert-resultaat",
       "abstract": "Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd.",
       "status": "under-development",
@@ -61,12 +61,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.core.alert-result"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.core.alert-result"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.core.score-result",
+      "itemIdentifier": "geonovum-labs.ggo.core.score-result",
       "name": "GGO-score-resultaat",
       "abstract": "Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor \u00e9\u00e9n indicator en \u00e9\u00e9n plangebied.",
       "status": "under-development",
@@ -105,12 +105,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.core.score-result"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.core.score-result"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning",
+      "itemIdentifier": "geonovum-labs.ggo.alert.drinkwater-bescherming-winning",
       "name": "Drinkwater \u2013 bescherming drinkwaterwinning",
       "abstract": "Ruimtelijke GGO-alert voor bescherming van drinkwaterwinning.",
       "status": "under-development",
@@ -127,11 +127,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/schema.yaml",
@@ -154,12 +154,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.drinkwater-bescherming-winning"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden",
+      "itemIdentifier": "geonovum-labs.ggo.alert.ecologie-natuurgebieden",
       "name": "Ecologie \u2013 natuurgebieden",
       "abstract": "Ruimtelijke GGO-alert voor natuurgebieden.",
       "status": "under-development",
@@ -176,11 +176,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/schema.yaml",
@@ -203,12 +203,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.ecologie-natuurgebieden"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed",
+      "itemIdentifier": "geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed",
       "name": "Erfgoed \u2013 cultureel erfgoed",
       "abstract": "Ruimtelijke GGO-alert voor cultureel erfgoed.",
       "status": "under-development",
@@ -225,11 +225,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/schema.yaml",
@@ -252,12 +252,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed",
+      "itemIdentifier": "geonovum-labs.ggo.alert.erfgoed-werelderfgoed",
       "name": "Erfgoed \u2013 werelderfgoed",
       "abstract": "Ruimtelijke GGO-alert voor werelderfgoed.",
       "status": "under-development",
@@ -274,11 +274,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/schema.yaml",
@@ -301,12 +301,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.erfgoed-werelderfgoed"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden",
+      "itemIdentifier": "geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden",
       "name": "Externe veiligheid \u2013 risico- en aandachtsgebieden",
       "abstract": "GGO-alert voor risico- en aandachtsgebieden.",
       "status": "under-development",
@@ -323,11 +323,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/schema.yaml",
@@ -350,12 +350,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+      "itemIdentifier": "geonovum-labs.ggo.alert.geluid-stiltegebieden",
       "name": "Geluid \u2013 stiltegebieden",
       "abstract": "GGO-alert voor stiltegebieden.",
       "status": "under-development",
@@ -372,11 +372,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/schema.yaml",
@@ -399,12 +399,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.geluid-stiltegebieden"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.groen-openbaar-groen",
+      "itemIdentifier": "geonovum-labs.ggo.alert.groen-openbaar-groen",
       "name": "Groen en gezondheid \u2013 openbaar groen",
       "abstract": "GGO-alert voor openbaar groen in het gebied.",
       "status": "under-development",
@@ -421,11 +421,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/schema.yaml",
@@ -448,12 +448,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.groen-openbaar-groen"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.groen-openbaar-groen"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
+      "itemIdentifier": "geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
       "name": "Klimaatadaptatie \u2013 hittestress (PET en koele plekken)",
       "abstract": "GGO-alert voor PET-hittestress en koele plekken.",
       "status": "under-development",
@@ -470,11 +470,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/schema.yaml",
@@ -497,12 +497,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid",
+      "itemIdentifier": "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid",
       "name": "Klimaatadaptatie \u2013 waterveiligheid",
       "abstract": "GGO-alert voor waterveiligheid.",
       "status": "under-development",
@@ -519,11 +519,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/schema.yaml",
@@ -546,12 +546,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden",
+      "itemIdentifier": "geonovum-labs.ggo.alert.recreatie-recreatiegebieden",
       "name": "Recreatie \u2013 recreatiegebieden",
       "abstract": "Ruimtelijke GGO-alert voor recreatiegebieden.",
       "status": "under-development",
@@ -568,11 +568,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/schema.yaml",
@@ -595,12 +595,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.recreatie-recreatiegebieden"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen",
+      "itemIdentifier": "geonovum-labs.ggo.alert.straling-hoogspanningslijnen",
       "name": "Straling \u2013 hoogspanningslijnen",
       "abstract": "GGO-alert voor elektromagnetische straling bij hoogspanningslijnen.",
       "status": "under-development",
@@ -617,11 +617,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/schema.yaml",
@@ -644,12 +644,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.straling-hoogspanningslijnen"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
+      "itemIdentifier": "geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
       "name": "Woningbouw \u2013 bouwen buiten stedelijk gebied",
       "abstract": "Ruimtelijke GGO-alert voor bouwen buiten stedelijk gebied.",
       "status": "under-development",
@@ -666,11 +666,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/schema.yaml",
@@ -693,12 +693,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied",
+      "itemIdentifier": "geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied",
       "name": "Woningbouw \u2013 grens stedelijk gebied",
       "abstract": "Ruimtelijke GGO-alert voor de grens van stedelijk gebied.",
       "status": "under-development",
@@ -715,11 +715,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+        "bblocks://geonovum-labs.ggo.core.alert-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/schema.yaml",
@@ -742,12 +742,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer",
+      "itemIdentifier": "geonovum-labs.ggo.score.bewegen-actief-verkeer",
       "name": "Bewegen \u2013 actief verkeer",
       "abstract": "GGO-score voor actief verkeer.",
       "status": "under-development",
@@ -764,11 +764,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/schema.yaml",
@@ -791,12 +791,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.bewegen-actief-verkeer"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid",
+      "itemIdentifier": "geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid",
       "name": "Bewegen \u2013 beweegvriendelijkheid",
       "abstract": "GGO-score voor beweegvriendelijkheid.",
       "status": "under-development",
@@ -813,11 +813,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/schema.yaml",
@@ -840,12 +840,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+      "itemIdentifier": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico",
       "name": "Externe veiligheid \u2013 plaatsgebonden risico",
       "abstract": "GGO-score voor plaatsgebonden risico.",
       "status": "under-development",
@@ -862,11 +862,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/schema.yaml",
@@ -889,12 +889,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-industrie",
+      "itemIdentifier": "geonovum-labs.ggo.score.geluid-industrie",
       "name": "Geluid \u2013 industrie",
       "abstract": "GGO-score voor geluidbelasting door industrie.",
       "status": "under-development",
@@ -911,11 +911,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/schema.yaml",
@@ -938,12 +938,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-industrie"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-industrie"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-luchtvaart",
+      "itemIdentifier": "geonovum-labs.ggo.score.geluid-luchtvaart",
       "name": "Geluid \u2013 luchtvaart",
       "abstract": "GGO-score voor geluidbelasting door luchtvaart.",
       "status": "under-development",
@@ -960,11 +960,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/schema.yaml",
@@ -987,12 +987,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-luchtvaart"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-luchtvaart"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer",
+      "itemIdentifier": "geonovum-labs.ggo.score.geluid-spoorwegverkeer",
       "name": "Geluid \u2013 spoorwegverkeer",
       "abstract": "GGO-score voor geluidbelasting door spoorwegverkeer.",
       "status": "under-development",
@@ -1009,11 +1009,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/schema.yaml",
@@ -1036,12 +1036,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-spoorwegverkeer"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+      "itemIdentifier": "geonovum-labs.ggo.score.geluid-wegverkeer",
       "name": "Geluid \u2013 wegverkeer",
       "abstract": "GGO-score voor geluidbelasting door wegverkeer.",
       "status": "under-development",
@@ -1058,11 +1058,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/schema.yaml",
@@ -1085,12 +1085,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-wegverkeer"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-wegverkeer"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-windturbines",
+      "itemIdentifier": "geonovum-labs.ggo.score.geluid-windturbines",
       "name": "Geluid \u2013 windturbines",
       "abstract": "GGO-score voor geluidbelasting door windturbines.",
       "status": "under-development",
@@ -1107,11 +1107,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/schema.yaml",
@@ -1134,12 +1134,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-windturbines"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-windturbines"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geur-bedrijven",
+      "itemIdentifier": "geonovum-labs.ggo.score.geur-bedrijven",
       "name": "Geurhinder \u2013 bedrijven",
       "abstract": "GGO-score voor geurhinder door bedrijven.",
       "status": "under-development",
@@ -1156,11 +1156,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/schema.yaml",
@@ -1183,12 +1183,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-bedrijven"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geur-bedrijven"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geur-biovergisting",
+      "itemIdentifier": "geonovum-labs.ggo.score.geur-biovergisting",
       "name": "Geurhinder \u2013 biovergisting",
       "abstract": "GGO-score voor geurhinder door biovergisting.",
       "status": "under-development",
@@ -1205,11 +1205,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/schema.yaml",
@@ -1232,12 +1232,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-biovergisting"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geur-biovergisting"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geur-veehouderijen",
+      "itemIdentifier": "geonovum-labs.ggo.score.geur-veehouderijen",
       "name": "Geurhinder \u2013 veehouderijen",
       "abstract": "GGO-score voor geurhinder door veehouderijen.",
       "status": "under-development",
@@ -1254,11 +1254,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/schema.yaml",
@@ -1281,12 +1281,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-veehouderijen"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geur-veehouderijen"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.groen-openbaar-groen",
+      "itemIdentifier": "geonovum-labs.ggo.score.groen-openbaar-groen",
       "name": "Groen en gezondheid \u2013 openbaar groen",
       "abstract": "GGO-score voor openbaar groen in het gebied.",
       "status": "under-development",
@@ -1303,11 +1303,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/schema.yaml",
@@ -1330,12 +1330,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.groen-openbaar-groen"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.groen-openbaar-groen"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress",
+      "itemIdentifier": "geonovum-labs.ggo.score.klimaatadaptatie-hittestress",
       "name": "Klimaatadaptatie \u2013 hittestress",
       "abstract": "GGO-score voor hittestress.",
       "status": "under-development",
@@ -1352,11 +1352,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/schema.yaml",
@@ -1379,12 +1379,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.klimaatadaptatie-hittestress"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2",
+      "itemIdentifier": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
       "name": "Luchtkwaliteit \u2013 NO\u2082",
       "abstract": "GGO-score voor stikstofdioxide (NO\u2082).",
       "status": "under-development",
@@ -1401,11 +1401,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/schema.yaml",
@@ -1428,12 +1428,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.luchtkwaliteit-no2"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10",
+      "itemIdentifier": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
       "name": "Luchtkwaliteit \u2013 PM10",
       "abstract": "GGO-score voor fijnstof PM10.",
       "status": "under-development",
@@ -1450,11 +1450,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/schema.yaml",
@@ -1477,12 +1477,12 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.luchtkwaliteit-pm10"
         }
       }
     },
     {
-      "itemIdentifier": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25",
+      "itemIdentifier": "geonovum-labs.ggo.score.luchtkwaliteit-pm25",
       "name": "Luchtkwaliteit \u2013 PM2,5",
       "abstract": "GGO-score voor fijnstof PM2,5.",
       "status": "under-development",
@@ -1499,11 +1499,11 @@
         "utrecht"
       ],
       "isProfileOf": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "shaclShapes": {},
       "dependsOn": [
-        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+        "bblocks://geonovum-labs.ggo.core.score-result"
       ],
       "schema": {
         "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/schema.yaml",
@@ -1526,7 +1526,7 @@
         },
         "bblocks-viewer": {
           "mediatype": "text/html",
-          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25"
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.luchtkwaliteit-pm25"
         }
       }
     }

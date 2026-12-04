@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer",
+  "indicator": "geonovum-labs.ggo.score.bewegen-actief-verkeer",
   "resultType": "score",
   "theme": "bewegen",
   "healthFunction": "bevordering",

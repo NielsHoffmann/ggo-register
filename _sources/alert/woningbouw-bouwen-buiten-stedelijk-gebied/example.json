@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
+  "indicator": "geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
   "resultType": "alert",
   "theme": "woningbouw",
   "healthFunction": "omgevingsverordening",

@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid - Klimaatadaptatie \u2013 waterveiligheid",
+  "title": "Validation report for geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid - Klimaatadaptatie \u2013 waterveiligheid",
   "bblockName": "Klimaatadaptatie \u2013 waterveiligheid",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid",
+  "bblockId": "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid",
   "result": true,
   "items": [
     {

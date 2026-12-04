@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning",
+  "indicator": "geonovum-labs.ggo.alert.drinkwater-bescherming-winning",
   "resultType": "alert",
   "theme": "drinkwater",
   "healthFunction": "omgevingsverordening",

@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied - Woningbouw \u2013 bouwen buiten stedelijk gebied",
+  "title": "Validation report for geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied - Woningbouw \u2013 bouwen buiten stedelijk gebied",
   "bblockName": "Woningbouw \u2013 bouwen buiten stedelijk gebied",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
+  "bblockId": "geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
   "result": true,
   "items": [
     {

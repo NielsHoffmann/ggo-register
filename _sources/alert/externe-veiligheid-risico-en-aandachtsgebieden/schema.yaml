@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Externe veiligheid – risico- en aandachtsgebieden
 description: Signaleert overlap van het plangebied met externe-veiligheidsrisicogebieden of aandachtsgebieden.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- $ref: bblocks://geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden
+      const: geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden
     resultType:
       const: alert
     theme:

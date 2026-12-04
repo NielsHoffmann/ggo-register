@@ -15,6 +15,6 @@
     "utrecht"
   ],
   "isProfileOf": [
-    "nl.provincie-utrecht.ggo.core.score-result"
+    "geonovum-labs.ggo.core.score-result"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+  "indicator": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico",
   "resultType": "score",
   "theme": "externe-veiligheid",
   "healthFunction": "bescherming",

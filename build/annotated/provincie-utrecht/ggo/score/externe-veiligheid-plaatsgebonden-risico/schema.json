@@ -10,7 +10,7 @@
       "type": "object",
       "properties": {
         "indicator": {
-          "const": "nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico"
+          "const": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico"
         },
         "resultType": {
           "const": "score"
@@ -25,7 +25,7 @@
     }
   ],
   "x-bblocks-metadata": {
-    "itemIdentifier": "nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+    "itemIdentifier": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico",
     "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
     "version": "0.1",
     "dateOfLastChange": "2026-12-04"

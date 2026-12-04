@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10 - Luchtkwaliteit \u2013 PM10",
+  "title": "Validation report for geonovum-labs.ggo.score.luchtkwaliteit-pm10 - Luchtkwaliteit \u2013 PM10",
   "bblockName": "Luchtkwaliteit \u2013 PM10",
-  "bblockId": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10",
+  "bblockId": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
   "result": true,
   "items": [
     {

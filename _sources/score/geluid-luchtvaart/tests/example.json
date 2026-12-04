@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.geluid-luchtvaart",
+  "indicator": "geonovum-labs.ggo.score.geluid-luchtvaart",
   "resultType": "score",
   "theme": "geluid",
   "healthFunction": "bescherming",

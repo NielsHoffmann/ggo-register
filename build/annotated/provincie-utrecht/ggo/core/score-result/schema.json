@@ -173,7 +173,7 @@
     }
   },
   "x-bblocks-metadata": {
-    "itemIdentifier": "nl.provincie-utrecht.ggo.core.score-result",
+    "itemIdentifier": "geonovum-labs.ggo.core.score-result",
     "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
     "version": "0.1",
     "dateOfLastChange": "2026-12-04"

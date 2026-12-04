@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.core.score-result - GGO-score-resultaat",
+  "title": "Validation report for geonovum-labs.ggo.core.score-result - GGO-score-resultaat",
   "bblockName": "GGO-score-resultaat",
-  "bblockId": "nl.provincie-utrecht.ggo.core.score-result",
+  "bblockId": "geonovum-labs.ggo.core.score-result",
   "result": true,
   "items": [
     {

@@ -10,7 +10,7 @@
       "type": "object",
       "properties": {
         "indicator": {
-          "const": "nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied"
+          "const": "geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied"
         },
         "resultType": {
           "const": "alert"
@@ -25,7 +25,7 @@
     }
   ],
   "x-bblocks-metadata": {
-    "itemIdentifier": "nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
+    "itemIdentifier": "geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
     "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
     "version": "0.1",
     "dateOfLastChange": "2026-12-04"

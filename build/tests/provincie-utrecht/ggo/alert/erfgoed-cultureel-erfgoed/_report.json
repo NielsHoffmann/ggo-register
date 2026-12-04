@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed - Erfgoed \u2013 cultureel erfgoed",
+  "title": "Validation report for geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed - Erfgoed \u2013 cultureel erfgoed",
   "bblockName": "Erfgoed \u2013 cultureel erfgoed",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed",
+  "bblockId": "geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed",
   "result": true,
   "items": [
     {

@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer",
+  "indicator": "geonovum-labs.ggo.score.geluid-spoorwegverkeer",
   "resultType": "score",
   "theme": "geluid",
   "healthFunction": "bescherming",

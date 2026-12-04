@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.groen-openbaar-groen",
+  "indicator": "geonovum-labs.ggo.alert.groen-openbaar-groen",
   "resultType": "alert",
   "theme": "groen-en-gezondheid",
   "healthFunction": "bevordering",

@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+  "indicator": "geonovum-labs.ggo.score.geluid-wegverkeer",
   "resultType": "score",
   "theme": "geluid",
   "healthFunction": "bescherming",

@@ -1,5 +1,5 @@
 x-defs:
-  nl.provincie-utrecht.ggo.core.alert-result:
+  geonovum-labs.ggo.core.alert-result:
     title: GGO-alert-resultaat
     description: "Resultaat van \xE9\xE9n GGO-alert-indicator voor \xE9\xE9n plangebied."
     type: object
@@ -116,7 +116,7 @@ x-defs:
         type: string
         x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#remarks
     x-bblocks-metadata:
-      itemIdentifier: nl.provincie-utrecht.ggo.core.alert-result
+      itemIdentifier: geonovum-labs.ggo.core.alert-result
       register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
       version: '0.1'
       dateOfLastChange: '2026-12-04'
@@ -125,12 +125,12 @@ x-defs:
 title: "Recreatie \u2013 recreatiegebieden"
 description: Signaleert overlap met provinciaal aangeduide recreatiegebieden of -zones.
 allOf:
-- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/schema-oas3.0.yaml#/x-defs/nl.provincie-utrecht.ggo.core.alert-result
+- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/schema-oas3.0.yaml#/x-defs/geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
       enum:
-      - nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden
+      - geonovum-labs.ggo.alert.recreatie-recreatiegebieden
     resultType:
       enum:
       - alert
@@ -141,7 +141,7 @@ allOf:
       enum:
       - omgevingsverordening
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden
+  itemIdentifier: geonovum-labs.ggo.alert.recreatie-recreatiegebieden
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

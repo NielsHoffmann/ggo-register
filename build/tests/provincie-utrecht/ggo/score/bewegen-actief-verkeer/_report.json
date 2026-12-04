@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer - Bewegen \u2013 actief verkeer",
+  "title": "Validation report for geonovum-labs.ggo.score.bewegen-actief-verkeer - Bewegen \u2013 actief verkeer",
   "bblockName": "Bewegen \u2013 actief verkeer",
-  "bblockId": "nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer",
+  "bblockId": "geonovum-labs.ggo.score.bewegen-actief-verkeer",
   "result": true,
   "items": [
     {

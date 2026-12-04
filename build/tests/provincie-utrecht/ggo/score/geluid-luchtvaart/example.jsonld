@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.geluid-luchtvaart",
+  "indicator": "geonovum-labs.ggo.score.geluid-luchtvaart",
   "resultType": "score",
   "theme": "geluid",
   "healthFunction": "bescherming",

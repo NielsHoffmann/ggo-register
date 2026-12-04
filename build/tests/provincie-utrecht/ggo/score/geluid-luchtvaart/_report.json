@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.geluid-luchtvaart - Geluid \u2013 luchtvaart",
+  "title": "Validation report for geonovum-labs.ggo.score.geluid-luchtvaart - Geluid \u2013 luchtvaart",
   "bblockName": "Geluid \u2013 luchtvaart",
-  "bblockId": "nl.provincie-utrecht.ggo.score.geluid-luchtvaart",
+  "bblockId": "geonovum-labs.ggo.score.geluid-luchtvaart",
   "result": true,
   "items": [
     {

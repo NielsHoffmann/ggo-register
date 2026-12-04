@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken - Klimaatadaptatie \u2013 hittestress (PET en koele plekken)",
+  "title": "Validation report for geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken - Klimaatadaptatie \u2013 hittestress (PET en koele plekken)",
   "bblockName": "Klimaatadaptatie \u2013 hittestress (PET en koele plekken)",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
+  "bblockId": "geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
   "result": true,
   "items": [
     {

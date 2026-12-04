@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen",
+  "indicator": "geonovum-labs.ggo.alert.straling-hoogspanningslijnen",
   "resultType": "alert",
   "theme": "straling",
   "healthFunction": "bescherming",

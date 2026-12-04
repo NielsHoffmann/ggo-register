@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden - Geluid \u2013 stiltegebieden",
+  "title": "Validation report for geonovum-labs.ggo.alert.geluid-stiltegebieden - Geluid \u2013 stiltegebieden",
   "bblockName": "Geluid \u2013 stiltegebieden",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+  "bblockId": "geonovum-labs.ggo.alert.geluid-stiltegebieden",
   "result": true,
   "items": [
     {

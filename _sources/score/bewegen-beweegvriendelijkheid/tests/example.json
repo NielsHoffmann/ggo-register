@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid",
+  "indicator": "geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid",
   "resultType": "score",
   "theme": "bewegen",
   "healthFunction": "bevordering",

@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.geur-veehouderijen",
+  "indicator": "geonovum-labs.ggo.score.geur-veehouderijen",
   "resultType": "score",
   "theme": "geur",
   "healthFunction": "bescherming",

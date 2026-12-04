@@ -6,7 +6,7 @@ allOf:
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer
+      const: geonovum-labs.ggo.score.bewegen-actief-verkeer
     resultType:
       const: score
     theme:
@@ -14,7 +14,7 @@ allOf:
     healthFunction:
       const: bevordering
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer
+  itemIdentifier: geonovum-labs.ggo.score.bewegen-actief-verkeer
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

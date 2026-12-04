@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Erfgoed – werelderfgoed
 description: Signaleert overlap met of nabijheid van een werelderfgoedgebied of bufferzone.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- $ref: bblocks://geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed
+      const: geonovum-labs.ggo.alert.erfgoed-werelderfgoed
     resultType:
       const: alert
     theme:

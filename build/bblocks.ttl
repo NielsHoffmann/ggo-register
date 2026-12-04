@@ -14,7 +14,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.drinkwater-bescherming-winning> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -26,7 +26,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.drinkwater-bescherming-winning> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/index.md> ] ;
@@ -52,13 +52,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.ecologie-natuurgebieden> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -70,7 +70,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.ecologie-natuurgebieden> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/index.md> ] ;
@@ -96,13 +96,13 @@
             dct:format "application/json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/schema.json> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -111,7 +111,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/index.md> ],
@@ -140,13 +140,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.erfgoed-werelderfgoed> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -158,7 +158,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.erfgoed-werelderfgoed> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/index.md> ] ;
@@ -184,13 +184,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -202,7 +202,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/index.md> ] ;
@@ -228,13 +228,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.geluid-stiltegebieden> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -243,7 +243,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.geluid-stiltegebieden> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/geluid-stiltegebieden/index.md> ],
@@ -272,13 +272,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.groen-openbaar-groen> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.groen-openbaar-groen> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -290,7 +290,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/groen-openbaar-groen/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.groen-openbaar-groen> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.groen-openbaar-groen> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/groen-openbaar-groen/index.md> ] ;
@@ -316,13 +316,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -331,7 +331,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/index.md> ],
@@ -360,13 +360,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -375,7 +375,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/index.md> ],
@@ -404,13 +404,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.recreatie-recreatiegebieden> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -419,7 +419,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.recreatie-recreatiegebieden> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/index.md> ],
@@ -448,13 +448,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.straling-hoogspanningslijnen> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -463,7 +463,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.straling-hoogspanningslijnen> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/index.md> ],
@@ -492,13 +492,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -507,7 +507,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/index.md> ],
@@ -536,13 +536,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied> a skos:Concept,
+<bblocks://geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -551,7 +551,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/index.md> ],
@@ -580,13 +580,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.alert-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.bewegen-actief-verkeer> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -595,7 +595,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.bewegen-actief-verkeer> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/bewegen-actief-verkeer/index.md> ],
@@ -624,13 +624,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -639,7 +639,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/index.md> ],
@@ -668,13 +668,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -686,7 +686,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/index.md> ] ;
@@ -712,13 +712,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.geluid-industrie> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.geluid-industrie> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -727,7 +727,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-industrie> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-industrie> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-industrie/index.md> ],
@@ -756,13 +756,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.geluid-luchtvaart> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.geluid-luchtvaart> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -774,7 +774,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-luchtvaart/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-luchtvaart> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-luchtvaart> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-luchtvaart/index.md> ] ;
@@ -800,13 +800,13 @@
             dct:format "application/json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/schema.json> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.geluid-spoorwegverkeer> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -818,7 +818,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-spoorwegverkeer> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/index.md> ] ;
@@ -844,13 +844,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.geluid-wegverkeer> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.geluid-wegverkeer> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -859,7 +859,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-wegverkeer> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-wegverkeer> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-wegverkeer/index.md> ],
@@ -888,13 +888,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.geluid-windturbines> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.geluid-windturbines> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -906,7 +906,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-windturbines/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-windturbines> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geluid-windturbines> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-windturbines/index.md> ] ;
@@ -932,13 +932,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.geur-bedrijven> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.geur-bedrijven> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -947,7 +947,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-bedrijven> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geur-bedrijven> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-bedrijven/index.md> ],
@@ -976,13 +976,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.geur-biovergisting> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.geur-biovergisting> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -994,7 +994,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geur-biovergisting/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-biovergisting> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geur-biovergisting> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-biovergisting/index.md> ] ;
@@ -1020,13 +1020,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.geur-veehouderijen> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.geur-veehouderijen> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -1038,7 +1038,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geur-veehouderijen/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-veehouderijen> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.geur-veehouderijen> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-veehouderijen/index.md> ] ;
@@ -1064,13 +1064,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.groen-openbaar-groen> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.groen-openbaar-groen> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -1079,7 +1079,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.groen-openbaar-groen> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.groen-openbaar-groen> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/groen-openbaar-groen/index.md> ],
@@ -1108,13 +1108,13 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/schema.yaml> ;
             prof:hasRole role:schema ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.klimaatadaptatie-hittestress> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -1126,7 +1126,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.klimaatadaptatie-hittestress> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/index.md> ] ;
@@ -1152,13 +1152,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.luchtkwaliteit-no2> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -1170,7 +1170,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-no2/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.luchtkwaliteit-no2> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/luchtkwaliteit-no2/index.md> ] ;
@@ -1196,13 +1196,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm10> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -1217,7 +1217,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10> ] ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.luchtkwaliteit-pm10> ] ;
     dct:hasVersion "0.1" ;
     dct:modified "2026-12-04"^^xsd:date ;
     skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
@@ -1240,13 +1240,13 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25> a skos:Concept,
+<bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm25> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -1258,7 +1258,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.score.luchtkwaliteit-pm25> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/index.md> ] ;
@@ -1284,8 +1284,8 @@
             dct:format "application/ld+json" ;
             prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/context.jsonld> ;
             prof:hasRole role:mapping ] ;
-    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
-    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.score-result> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
@@ -1305,7 +1305,7 @@
                     rdfs:seeAlso <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json> ] ;
             prov:wasAssociatedWith _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ] .
 
-<bblocks://nl.provincie-utrecht.ggo.core.alert-result> a skos:Concept,
+<bblocks://geonovum-labs.ggo.core.alert-result> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -1317,7 +1317,7 @@
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/core/alert-result/index.json> ],
         [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.core.alert-result> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.core.alert-result> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/core/alert-result/index.md> ] ;
@@ -1348,7 +1348,7 @@
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
-<bblocks://nl.provincie-utrecht.ggo.core.score-result> a skos:Concept,
+<bblocks://geonovum-labs.ggo.core.score-result> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
         bblocks:Schema ;
@@ -1357,7 +1357,7 @@
     dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
     dct:description [ dct:format "text/html" ;
             dct:identifier "bblocks-viewer" ;
-            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.core.score-result> ],
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/geonovum-labs.ggo.core.score-result> ],
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/core/score-result/index.md> ],
@@ -1399,37 +1399,37 @@
     dct:description "Starterregister met twee generieke resultaatmodellen en indicatorspecifieke profielen. Drempels, rekenformules, bronlagen en juridische verwijzingen moeten vóór productie inhoudelijk worden vastgesteld en beheerd."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:modified "2026-12-04T10:20:02.854215"^^xsd:dateTime ;
     owl:imports <https://opengeospatial.github.io/bblocks/register.json> ;
-    skos:hasTopConcept <bblocks://nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.groen-openbaar-groen>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied>,
-        <bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied>,
-        <bblocks://nl.provincie-utrecht.ggo.core.alert-result>,
-        <bblocks://nl.provincie-utrecht.ggo.core.score-result>,
-        <bblocks://nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer>,
-        <bblocks://nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid>,
-        <bblocks://nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico>,
-        <bblocks://nl.provincie-utrecht.ggo.score.geluid-industrie>,
-        <bblocks://nl.provincie-utrecht.ggo.score.geluid-luchtvaart>,
-        <bblocks://nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer>,
-        <bblocks://nl.provincie-utrecht.ggo.score.geluid-wegverkeer>,
-        <bblocks://nl.provincie-utrecht.ggo.score.geluid-windturbines>,
-        <bblocks://nl.provincie-utrecht.ggo.score.geur-bedrijven>,
-        <bblocks://nl.provincie-utrecht.ggo.score.geur-biovergisting>,
-        <bblocks://nl.provincie-utrecht.ggo.score.geur-veehouderijen>,
-        <bblocks://nl.provincie-utrecht.ggo.score.groen-openbaar-groen>,
-        <bblocks://nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress>,
-        <bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2>,
-        <bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10>,
-        <bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25> ;
+    skos:hasTopConcept <bblocks://geonovum-labs.ggo.alert.drinkwater-bescherming-winning>,
+        <bblocks://geonovum-labs.ggo.alert.ecologie-natuurgebieden>,
+        <bblocks://geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed>,
+        <bblocks://geonovum-labs.ggo.alert.erfgoed-werelderfgoed>,
+        <bblocks://geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden>,
+        <bblocks://geonovum-labs.ggo.alert.geluid-stiltegebieden>,
+        <bblocks://geonovum-labs.ggo.alert.groen-openbaar-groen>,
+        <bblocks://geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken>,
+        <bblocks://geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid>,
+        <bblocks://geonovum-labs.ggo.alert.recreatie-recreatiegebieden>,
+        <bblocks://geonovum-labs.ggo.alert.straling-hoogspanningslijnen>,
+        <bblocks://geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied>,
+        <bblocks://geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied>,
+        <bblocks://geonovum-labs.ggo.core.alert-result>,
+        <bblocks://geonovum-labs.ggo.core.score-result>,
+        <bblocks://geonovum-labs.ggo.score.bewegen-actief-verkeer>,
+        <bblocks://geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid>,
+        <bblocks://geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico>,
+        <bblocks://geonovum-labs.ggo.score.geluid-industrie>,
+        <bblocks://geonovum-labs.ggo.score.geluid-luchtvaart>,
+        <bblocks://geonovum-labs.ggo.score.geluid-spoorwegverkeer>,
+        <bblocks://geonovum-labs.ggo.score.geluid-wegverkeer>,
+        <bblocks://geonovum-labs.ggo.score.geluid-windturbines>,
+        <bblocks://geonovum-labs.ggo.score.geur-bedrijven>,
+        <bblocks://geonovum-labs.ggo.score.geur-biovergisting>,
+        <bblocks://geonovum-labs.ggo.score.geur-veehouderijen>,
+        <bblocks://geonovum-labs.ggo.score.groen-openbaar-groen>,
+        <bblocks://geonovum-labs.ggo.score.klimaatadaptatie-hittestress>,
+        <bblocks://geonovum-labs.ggo.score.luchtkwaliteit-no2>,
+        <bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm10>,
+        <bblocks://geonovum-labs.ggo.score.luchtkwaliteit-pm25> ;
     skos:prefLabel "Building Blocks - GGO-indicatoren Provincie Utrecht" ;
     prof:hasResource [ rdfs:label "This Building Blocks Register in JSON format" ;
             dct:type "application/json" ;

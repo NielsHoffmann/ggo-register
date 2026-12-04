@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.groen-openbaar-groen",
+  "indicator": "geonovum-labs.ggo.alert.groen-openbaar-groen",
   "resultType": "alert",
   "theme": "groen-en-gezondheid",
   "healthFunction": "bevordering",

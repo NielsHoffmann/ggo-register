@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden - Recreatie \u2013 recreatiegebieden",
+  "title": "Validation report for geonovum-labs.ggo.alert.recreatie-recreatiegebieden - Recreatie \u2013 recreatiegebieden",
   "bblockName": "Recreatie \u2013 recreatiegebieden",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden",
+  "bblockId": "geonovum-labs.ggo.alert.recreatie-recreatiegebieden",
   "result": true,
   "items": [
     {

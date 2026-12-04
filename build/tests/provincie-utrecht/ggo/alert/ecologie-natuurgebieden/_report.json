@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden - Ecologie \u2013 natuurgebieden",
+  "title": "Validation report for geonovum-labs.ggo.alert.ecologie-natuurgebieden - Ecologie \u2013 natuurgebieden",
   "bblockName": "Ecologie \u2013 natuurgebieden",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden",
+  "bblockId": "geonovum-labs.ggo.alert.ecologie-natuurgebieden",
   "result": true,
   "items": [
     {

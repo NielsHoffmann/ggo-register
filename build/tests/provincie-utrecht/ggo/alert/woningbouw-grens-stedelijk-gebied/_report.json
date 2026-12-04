@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied - Woningbouw \u2013 grens stedelijk gebied",
+  "title": "Validation report for geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied - Woningbouw \u2013 grens stedelijk gebied",
   "bblockName": "Woningbouw \u2013 grens stedelijk gebied",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied",
+  "bblockId": "geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied",
   "result": true,
   "items": [
     {

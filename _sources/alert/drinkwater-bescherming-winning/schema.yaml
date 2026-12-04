@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Drinkwater – bescherming drinkwaterwinning
 description: Signaleert overlap met gebieden of zones voor de bescherming van drinkwaterwinning en grondwatervoorraden.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- $ref: bblocks://geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning
+      const: geonovum-labs.ggo.alert.drinkwater-bescherming-winning
     resultType:
       const: alert
     theme:

@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed - Erfgoed \u2013 werelderfgoed",
+  "title": "Validation report for geonovum-labs.ggo.alert.erfgoed-werelderfgoed - Erfgoed \u2013 werelderfgoed",
   "bblockName": "Erfgoed \u2013 werelderfgoed",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed",
+  "bblockId": "geonovum-labs.ggo.alert.erfgoed-werelderfgoed",
   "result": true,
   "items": [
     {

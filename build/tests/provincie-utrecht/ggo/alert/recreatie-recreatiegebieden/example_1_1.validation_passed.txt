@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden - Recreatie – recreatiegebieden
+Validation report for geonovum-labs.ggo.alert.recreatie-recreatiegebieden - Recreatie – recreatiegebieden
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting

@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.geur-bedrijven - Geurhinder \u2013 bedrijven",
+  "title": "Validation report for geonovum-labs.ggo.score.geur-bedrijven - Geurhinder \u2013 bedrijven",
   "bblockName": "Geurhinder \u2013 bedrijven",
-  "bblockId": "nl.provincie-utrecht.ggo.score.geur-bedrijven",
+  "bblockId": "geonovum-labs.ggo.score.geur-bedrijven",
   "result": true,
   "items": [
     {

@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+  "indicator": "geonovum-labs.ggo.alert.geluid-stiltegebieden",
   "resultType": "alert",
   "theme": "geluid",
   "healthFunction": "bescherming",

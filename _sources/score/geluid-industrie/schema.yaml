@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Geluid – industrie
 description: Drukt de kwaliteit uit van geluidbelasting binnen het plangebied als gevolg van industrie.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- $ref: bblocks://geonovum-labs.ggo.core.score-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.geluid-industrie
+      const: geonovum-labs.ggo.score.geluid-industrie
     resultType:
       const: score
     theme:

@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico - Externe veiligheid – plaatsgebonden risico
+Validation report for geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico - Externe veiligheid – plaatsgebonden risico
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting

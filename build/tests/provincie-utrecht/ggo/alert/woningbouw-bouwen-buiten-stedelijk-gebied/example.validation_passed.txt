@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied - Woningbouw – bouwen buiten stedelijk gebied
+Validation report for geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied - Woningbouw – bouwen buiten stedelijk gebied
 === Files ===
 Using example.json from test resources
 JSON-LD context is present - uplifting

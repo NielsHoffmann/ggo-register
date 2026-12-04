@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress",
+  "indicator": "geonovum-labs.ggo.score.klimaatadaptatie-hittestress",
   "resultType": "score",
   "theme": "klimaatadaptatie",
   "healthFunction": "bescherming",

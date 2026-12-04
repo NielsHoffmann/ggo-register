@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid",
+  "indicator": "geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid",
   "resultType": "score",
   "theme": "bewegen",
   "healthFunction": "bevordering",

@@ -7,7 +7,7 @@ allOf:
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.geluid-wegverkeer
+      const: geonovum-labs.ggo.score.geluid-wegverkeer
     resultType:
       const: score
     theme:
@@ -15,7 +15,7 @@ allOf:
     healthFunction:
       const: bescherming
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.score.geluid-wegverkeer
+  itemIdentifier: geonovum-labs.ggo.score.geluid-wegverkeer
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

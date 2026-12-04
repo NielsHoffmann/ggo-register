@@ -1,7 +1,7 @@
 
 # GGO-alert-resultaat (Schema)
 
-`nl.provincie-utrecht.ggo.core.alert-result` *v0.1*
+`geonovum-labs.ggo.core.alert-result` *v0.1*
 
 Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd.
 
@@ -24,7 +24,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 #### json
 ```json
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+  "indicator": "geonovum-labs.ggo.alert.geluid-stiltegebieden",
   "resultType": "alert",
   "theme": "geluid",
   "healthFunction": "bescherming",
@@ -43,7 +43,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 ```jsonld
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+  "indicator": "geonovum-labs.ggo.alert.geluid-stiltegebieden",
   "resultType": "alert",
   "theme": "geluid",
   "healthFunction": "bescherming",
@@ -67,7 +67,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
     ns1:areaType "buiten-centrum" ;
     ns1:evaluatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bescherming" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden" ;
+    ns1:indicator "geonovum-labs.ggo.alert.geluid-stiltegebieden" ;
     ns1:message "Voorbeeldalert: beoordeel de gevolgen voor het relevante beschermde gebied." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:resultType "alert" ;
@@ -196,7 +196,7 @@ properties:
     type: string
     x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#remarks
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.core.alert-result
+  itemIdentifier: geonovum-labs.ggo.core.alert-result
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

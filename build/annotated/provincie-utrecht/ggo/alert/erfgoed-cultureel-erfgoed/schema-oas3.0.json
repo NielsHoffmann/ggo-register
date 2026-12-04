@@ -1,6 +1,6 @@
 {
   "x-defs": {
-    "nl.provincie-utrecht.ggo.core.alert-result": {
+    "geonovum-labs.ggo.core.alert-result": {
       "title": "GGO-alert-resultaat",
       "description": "Resultaat van \u00e9\u00e9n GGO-alert-indicator voor \u00e9\u00e9n plangebied.",
       "type": "object",
@@ -151,7 +151,7 @@
         }
       },
       "x-bblocks-metadata": {
-        "itemIdentifier": "nl.provincie-utrecht.ggo.core.alert-result",
+        "itemIdentifier": "geonovum-labs.ggo.core.alert-result",
         "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
         "version": "0.1",
         "dateOfLastChange": "2026-12-04"
@@ -164,14 +164,14 @@
   "description": "Signaleert overlap met provinciaal aangeduide structuren of gebieden voor cultureel erfgoed.",
   "allOf": [
     {
-      "$ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/schema-oas3.0.json#/x-defs/nl.provincie-utrecht.ggo.core.alert-result"
+      "$ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/schema-oas3.0.json#/x-defs/geonovum-labs.ggo.core.alert-result"
     },
     {
       "type": "object",
       "properties": {
         "indicator": {
           "enum": [
-            "nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed"
+            "geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed"
           ]
         },
         "resultType": {
@@ -193,7 +193,7 @@
     }
   ],
   "x-bblocks-metadata": {
-    "itemIdentifier": "nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed",
+    "itemIdentifier": "geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed",
     "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
     "version": "0.1",
     "dateOfLastChange": "2026-12-04"

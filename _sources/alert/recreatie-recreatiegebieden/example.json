@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden",
+  "indicator": "geonovum-labs.ggo.alert.recreatie-recreatiegebieden",
   "resultType": "alert",
   "theme": "recreatie",
   "healthFunction": "omgevingsverordening",

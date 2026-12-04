@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied - Woningbouw – grens stedelijk gebied
+Validation report for geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied - Woningbouw – grens stedelijk gebied
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting

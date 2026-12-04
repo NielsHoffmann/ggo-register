@@ -1,5 +1,5 @@
 x-defs:
-  nl.provincie-utrecht.ggo.core.alert-result:
+  geonovum-labs.ggo.core.alert-result:
     title: GGO-alert-resultaat
     description: "Resultaat van \xE9\xE9n GGO-alert-indicator voor \xE9\xE9n plangebied."
     type: object
@@ -116,7 +116,7 @@ x-defs:
         type: string
         x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#remarks
     x-bblocks-metadata:
-      itemIdentifier: nl.provincie-utrecht.ggo.core.alert-result
+      itemIdentifier: geonovum-labs.ggo.core.alert-result
       register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
       version: '0.1'
       dateOfLastChange: '2026-12-04'
@@ -126,12 +126,12 @@ title: "Klimaatadaptatie \u2013 hittestress (PET en koele plekken)"
 description: Signaleert relevante hittestress volgens PET en/of een tekort aan of
   aantasting van koele plekken.
 allOf:
-- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/schema-oas3.0.yaml#/x-defs/nl.provincie-utrecht.ggo.core.alert-result
+- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/schema-oas3.0.yaml#/x-defs/geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
       enum:
-      - nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken
+      - geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken
     resultType:
       enum:
       - alert
@@ -142,7 +142,7 @@ allOf:
       enum:
       - bescherming
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken
+  itemIdentifier: geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

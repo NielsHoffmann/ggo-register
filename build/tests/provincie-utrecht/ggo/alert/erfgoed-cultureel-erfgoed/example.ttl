@@ -6,7 +6,7 @@
     ns1:areaType "buiten-centrum" ;
     ns1:evaluatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "omgevingsverordening" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed" ;
+    ns1:indicator "geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed" ;
     ns1:message "Voorbeeldalert voor Erfgoed – cultureel erfgoed: voer een inhoudelijke en, waar relevant, juridische beoordeling uit." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:resultType "alert" ;

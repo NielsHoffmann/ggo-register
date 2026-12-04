@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2",
+  "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
   "resultType": "score",
   "theme": "lucht",
   "healthFunction": "bescherming",

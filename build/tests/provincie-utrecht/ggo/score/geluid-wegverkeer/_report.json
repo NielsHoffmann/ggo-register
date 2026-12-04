@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.geluid-wegverkeer - Geluid \u2013 wegverkeer",
+  "title": "Validation report for geonovum-labs.ggo.score.geluid-wegverkeer - Geluid \u2013 wegverkeer",
   "bblockName": "Geluid \u2013 wegverkeer",
-  "bblockId": "nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+  "bblockId": "geonovum-labs.ggo.score.geluid-wegverkeer",
   "result": true,
   "items": [
     {

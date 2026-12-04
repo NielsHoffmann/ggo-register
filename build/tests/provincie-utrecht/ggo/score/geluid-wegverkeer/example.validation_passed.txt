@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.score.geluid-wegverkeer - Geluid – wegverkeer
+Validation report for geonovum-labs.ggo.score.geluid-wegverkeer - Geluid – wegverkeer
 === Files ===
 Using example.json from test resources
 JSON-LD context is present - uplifting

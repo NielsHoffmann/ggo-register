@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden",
+  "indicator": "geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden",
   "resultType": "alert",
   "theme": "externe-veiligheid",
   "healthFunction": "bescherming",

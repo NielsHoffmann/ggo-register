@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed - Erfgoed – cultureel erfgoed
+Validation report for geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed - Erfgoed – cultureel erfgoed
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting

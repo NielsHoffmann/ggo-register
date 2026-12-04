@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning",
+  "indicator": "geonovum-labs.ggo.alert.drinkwater-bescherming-winning",
   "resultType": "alert",
   "theme": "drinkwater",
   "healthFunction": "omgevingsverordening",

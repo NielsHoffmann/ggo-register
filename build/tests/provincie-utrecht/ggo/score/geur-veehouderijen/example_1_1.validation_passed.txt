@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.score.geur-veehouderijen - Geurhinder – veehouderijen
+Validation report for geonovum-labs.ggo.score.geur-veehouderijen - Geurhinder – veehouderijen
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting

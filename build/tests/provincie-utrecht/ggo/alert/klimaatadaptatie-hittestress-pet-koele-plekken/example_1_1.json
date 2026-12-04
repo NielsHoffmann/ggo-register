@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
+  "indicator": "geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
   "resultType": "alert",
   "theme": "klimaatadaptatie",
   "healthFunction": "bescherming",

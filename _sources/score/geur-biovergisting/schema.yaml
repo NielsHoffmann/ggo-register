@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Geurhinder – biovergisting
 description: Drukt de kwaliteit uit van geurhinder binnen het plangebied als gevolg van biovergisting.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- $ref: bblocks://geonovum-labs.ggo.core.score-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.geur-biovergisting
+      const: geonovum-labs.ggo.score.geur-biovergisting
     resultType:
       const: score
     theme:

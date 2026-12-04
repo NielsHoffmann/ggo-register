@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Groen en gezondheid – openbaar groen
 description: Drukt de kwaliteit uit van de aanwezigheid en/of bereikbaarheid van openbaar groen binnen het plangebied.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.score-result
+- $ref: bblocks://geonovum-labs.ggo.core.score-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.groen-openbaar-groen
+      const: geonovum-labs.ggo.score.groen-openbaar-groen
     resultType:
       const: score
     theme:

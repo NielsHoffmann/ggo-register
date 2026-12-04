@@ -2,11 +2,11 @@ $schema: https://json-schema.org/draft/2020-12/schema
 title: Straling – hoogspanningslijnen
 description: Signaleert overlap van het plangebied met een contour of zone voor elektromagnetische straling rond hoogspanningslijnen.
 allOf:
-- $ref: bblocks://nl.provincie-utrecht.ggo.core.alert-result
+- $ref: bblocks://geonovum-labs.ggo.core.alert-result
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen
+      const: geonovum-labs.ggo.alert.straling-hoogspanningslijnen
     resultType:
       const: alert
     theme:

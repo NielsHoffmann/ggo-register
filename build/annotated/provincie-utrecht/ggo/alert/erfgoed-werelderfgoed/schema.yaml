@@ -6,7 +6,7 @@ allOf:
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed
+      const: geonovum-labs.ggo.alert.erfgoed-werelderfgoed
     resultType:
       const: alert
     theme:
@@ -14,7 +14,7 @@ allOf:
     healthFunction:
       const: omgevingsverordening
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed
+  itemIdentifier: geonovum-labs.ggo.alert.erfgoed-werelderfgoed
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

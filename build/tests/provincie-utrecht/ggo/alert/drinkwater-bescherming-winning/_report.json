@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning - Drinkwater \u2013 bescherming drinkwaterwinning",
+  "title": "Validation report for geonovum-labs.ggo.alert.drinkwater-bescherming-winning - Drinkwater \u2013 bescherming drinkwaterwinning",
   "bblockName": "Drinkwater \u2013 bescherming drinkwaterwinning",
-  "bblockId": "nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning",
+  "bblockId": "geonovum-labs.ggo.alert.drinkwater-bescherming-winning",
   "result": true,
   "items": [
     {

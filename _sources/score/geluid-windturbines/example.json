@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.geluid-windturbines",
+  "indicator": "geonovum-labs.ggo.score.geluid-windturbines",
   "resultType": "score",
   "theme": "geluid",
   "healthFunction": "bescherming",

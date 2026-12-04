@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2 - Luchtkwaliteit – NO₂
+Validation report for geonovum-labs.ggo.score.luchtkwaliteit-no2 - Luchtkwaliteit – NO₂
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting

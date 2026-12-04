@@ -1,5 +1,5 @@
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied",
+  "indicator": "geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied",
   "resultType": "alert",
   "theme": "woningbouw",
   "healthFunction": "omgevingsverordening",

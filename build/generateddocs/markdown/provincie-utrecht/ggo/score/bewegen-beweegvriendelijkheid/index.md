@@ -1,7 +1,7 @@
 
 # Bewegen – beweegvriendelijkheid (Schema)
 
-`nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid` *v0.1*
+`geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid` *v0.1*
 
 GGO-score voor beweegvriendelijkheid.
 
@@ -17,7 +17,7 @@ GGO-score voor beweegvriendelijkheid.
 
 Drukt uit in hoeverre de ruimtelijke inrichting uitnodigt tot bewegen.
 
-Dit blok profileert `nl.provincie-utrecht.ggo.core.score-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De Utrechtse kwaliteitsniveaus 6, 8 en 10 zijn richtinggevend; indicatorspecifieke drempels en rekenformules moeten inhoudelijk worden vastgesteld.
+Dit blok profileert `geonovum-labs.ggo.core.score-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De Utrechtse kwaliteitsniveaus 6, 8 en 10 zijn richtinggevend; indicatorspecifieke drempels en rekenformules moeten inhoudelijk worden vastgesteld.
 
 Bronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
 
@@ -28,7 +28,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 #### json
 ```json
 {
-  "indicator": "nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid",
+  "indicator": "geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid",
   "resultType": "score",
   "theme": "bewegen",
   "healthFunction": "bevordering",
@@ -47,7 +47,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 ```jsonld
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid",
+  "indicator": "geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid",
   "resultType": "score",
   "theme": "bewegen",
   "healthFunction": "bevordering",
@@ -69,7 +69,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 [] ns1:areaType "buiten-centrum" ;
     ns1:calculatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bevordering" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid" ;
+    ns1:indicator "geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid" ;
     ns1:method "Fictief voorbeeld voor Bewegen – beweegvriendelijkheid; vervang door de vastgestelde GGO-rekenformule." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:qualityLevel "basis" ;
@@ -92,7 +92,7 @@ allOf:
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid
+      const: geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid
     resultType:
       const: score
     theme:
@@ -100,7 +100,7 @@ allOf:
     healthFunction:
       const: bevordering
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid
+  itemIdentifier: geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'

@@ -4,7 +4,7 @@
 [] ns1:areaType "buiten-centrum" ;
     ns1:calculatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bescherming" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2" ;
+    ns1:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
     ns1:method "Fictief voorbeeld voor Luchtkwaliteit – NO₂; vervang door de vastgestelde GGO-rekenformule." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:qualityLevel "basis" ;

@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress - Klimaatadaptatie \u2013 hittestress",
+  "title": "Validation report for geonovum-labs.ggo.score.klimaatadaptatie-hittestress - Klimaatadaptatie \u2013 hittestress",
   "bblockName": "Klimaatadaptatie \u2013 hittestress",
-  "bblockId": "nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress",
+  "bblockId": "geonovum-labs.ggo.score.klimaatadaptatie-hittestress",
   "result": true,
   "items": [
     {

@@ -1,6 +1,6 @@
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed",
+  "indicator": "geonovum-labs.ggo.alert.erfgoed-werelderfgoed",
   "resultType": "alert",
   "theme": "erfgoed",
   "healthFunction": "omgevingsverordening",

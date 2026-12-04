@@ -1,7 +1,7 @@
 {
-  "title": "Validation report for nl.provincie-utrecht.ggo.score.geur-veehouderijen - Geurhinder \u2013 veehouderijen",
+  "title": "Validation report for geonovum-labs.ggo.score.geur-veehouderijen - Geurhinder \u2013 veehouderijen",
   "bblockName": "Geurhinder \u2013 veehouderijen",
-  "bblockId": "nl.provincie-utrecht.ggo.score.geur-veehouderijen",
+  "bblockId": "geonovum-labs.ggo.score.geur-veehouderijen",
   "result": true,
   "items": [
     {

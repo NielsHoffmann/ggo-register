@@ -4,7 +4,7 @@
 [] ns1:areaType "buiten-centrum" ;
     ns1:calculatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bescherming" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico" ;
+    ns1:indicator "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico" ;
     ns1:method "Fictief voorbeeld voor Externe veiligheid – plaatsgebonden risico; vervang door de vastgestelde GGO-rekenformule." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:qualityLevel "basis" ;

@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden - Geluid – stiltegebieden
+Validation report for geonovum-labs.ggo.alert.geluid-stiltegebieden - Geluid – stiltegebieden
 === Files ===
 Using example.json from test resources
 JSON-LD context is present - uplifting

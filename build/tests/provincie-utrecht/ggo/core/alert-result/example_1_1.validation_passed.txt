@@ -1,4 +1,4 @@
-Validation report for nl.provincie-utrecht.ggo.core.alert-result - GGO-alert-resultaat
+Validation report for geonovum-labs.ggo.core.alert-result - GGO-alert-resultaat
 === Files ===
 Using example.json from examples
 JSON-LD context is present - uplifting

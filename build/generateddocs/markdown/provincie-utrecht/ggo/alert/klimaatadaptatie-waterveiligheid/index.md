@@ -1,7 +1,7 @@
 
 # Klimaatadaptatie – waterveiligheid (Schema)
 
-`nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid` *v0.1*
+`geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid` *v0.1*
 
 GGO-alert voor waterveiligheid.
 
@@ -17,7 +17,7 @@ GGO-alert voor waterveiligheid.
 
 Signaleert overlap van het plangebied met gebieden of zones waar waterveiligheid aandacht vereist.
 
-Dit blok profileert `nl.provincie-utrecht.ggo.core.alert-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De concrete activeringsregel, juridische grondslag en bronlaag moeten per implementatie en versie worden vastgesteld.
+Dit blok profileert `geonovum-labs.ggo.core.alert-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De concrete activeringsregel, juridische grondslag en bronlaag moeten per implementatie en versie worden vastgesteld.
 
 Bronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
 
@@ -28,7 +28,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 #### json
 ```json
 {
-  "indicator": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid",
+  "indicator": "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid",
   "resultType": "alert",
   "theme": "klimaatadaptatie",
   "healthFunction": "bescherming",
@@ -47,7 +47,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
 ```jsonld
 {
   "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/context.jsonld",
-  "indicator": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid",
+  "indicator": "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid",
   "resultType": "alert",
   "theme": "klimaatadaptatie",
   "healthFunction": "bescherming",
@@ -71,7 +71,7 @@ Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode doo
     ns1:areaType "buiten-centrum" ;
     ns1:evaluatedAt "2026-12-02T14:17:08Z" ;
     ns1:healthFunction "bescherming" ;
-    ns1:indicator "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid" ;
+    ns1:indicator "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid" ;
     ns1:message "Voorbeeldalert voor Klimaatadaptatie – waterveiligheid: voer een inhoudelijke en, waar relevant, juridische beoordeling uit." ;
     ns1:projectAreaId "voorbeeld-plangebied" ;
     ns1:resultType "alert" ;
@@ -93,7 +93,7 @@ allOf:
 - type: object
   properties:
     indicator:
-      const: nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid
+      const: geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid
     resultType:
       const: alert
     theme:
@@ -101,7 +101,7 @@ allOf:
     healthFunction:
       const: bescherming
 x-bblocks-metadata:
-  itemIdentifier: nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid
+  itemIdentifier: geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid
   register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
   version: '0.1'
   dateOfLastChange: '2026-12-04'
