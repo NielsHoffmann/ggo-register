@@ -1,0 +1,16 @@
+@prefix ns1: <http://qudt.org/schema/qudt/> .
+@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] prov:hadPrimarySource [ ] ;
+    sosa:hasMember [ ns1:unit "µg/m³" ;
+            sosa:hasSimpleResult 1.85e+01 ] ;
+    sosa:resultTime "2026-12-04T10:30:00Z" ;
+    ns2:areaType "buiten-centrum" ;
+    ns2:calculatedAt "2026-12-04T11:00:00Z" ;
+    ns2:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
+    ns2:projectAreaId "voorbeeld-plangebied" ;
+    ns2:scenario "feature-demo" .
+

@@ -1,0 +1,24 @@
+{
+  "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
+  "theme": "lucht",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "feature-demo",
+  "observedAt": "2026-12-04T10:30:00Z",
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "observations": [
+    {
+      "value": 18.5,
+      "unit": "\u00b5g/m\u00b3"
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Synthetische observatie voor de GGO-featuredemo",
+      "version": "0.3",
+      "retrievedAt": "2026-12-04T11:00:00Z"
+    }
+  ],
+  "remarks": "De classificatietransformatie vult observationId, metric, count, class, classificationRule en partialScore aan."
+}

@@ -165,6 +165,6 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.transform.luchtkwaliteit-no2
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.2'
+  version: '0.3'
   dateOfLastChange: '2026-12-04'
 x-schema-version: https://json-schema.org/draft/2020-12/schema

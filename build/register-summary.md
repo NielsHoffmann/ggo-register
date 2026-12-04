@@ -1,8 +1,8 @@
 # GGO-indicatoren Provincie Utrecht
 
-OGC Blocks voor GGO-observaties, classificaties, scores en alerts, inclusief uitvoerbare observatie-naar-scoretransformaties.
+OGC Blocks voor GGO-observaties, classificaties, deelscores, scores en alerts, inclusief een volledige luchtkwaliteitsketen.
 
-Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO). Het register modelleert resultaten én de controleerbare keten van geclassificeerde observaties via deelscores naar een indicatorscore.
+Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO), met afzonderlijke blokken voor ruwe observaties, classificatie naar deelscores en aggregatie naar indicatorscores.
 
 ## Building Blocks
 
@@ -11,6 +11,12 @@ Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO). Het regi
 **Type:** schema
 
 Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd.
+
+### `geonovum-labs.ggo.core.raw-observation-set` — GGO-set van ruwe observaties
+
+**Type:** schema
+
+Invoer voor een GGO-classificatietransformatie: numerieke observaties met eenheid en optioneel identificatie, meetgrootheid en gewicht/aantal.
 
 ### `geonovum-labs.ggo.core.classified-observation-set` — GGO-set van geclassificeerde observaties
 
@@ -101,6 +107,18 @@ Ruimtelijke GGO-alert voor bouwen buiten stedelijk gebied.
 **Type:** schema
 
 Ruimtelijke GGO-alert voor de grens van stedelijk gebied.
+
+### `geonovum-labs.ggo.classification.luchtkwaliteit-no2` — Ruwe NO₂-observatie naar deelscore
+
+**Type:** schema
+
+Uitvoerbare transformatie van ruwe jaargemiddelde NO₂ observaties in µg/m³ naar een GGO-klasse en deelscore.
+
+### `geonovum-labs.ggo.classification.luchtkwaliteit-pm10` — Ruwe PM10-observatie naar deelscore
+
+**Type:** schema
+
+Uitvoerbare transformatie van ruwe jaargemiddelde PM10 observaties in µg/m³ naar een GGO-klasse en deelscore.
 
 ### `geonovum-labs.ggo.transform.bewegen-actief-verkeer` — Observaties naar score – Bewegen – actief verkeer
 

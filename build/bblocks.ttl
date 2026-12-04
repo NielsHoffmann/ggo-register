@@ -586,6 +586,98 @@
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
     bblocks:validationPassed true .
 
+<bblocks://geonovum-labs.ggo.classification.luchtkwaliteit-no2> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Ruwe NO₂-observatie naar deelscore" ;
+    dct:abstract "Uitvoerbare transformatie van ruwe jaargemiddelde NO₂ observaties in µg/m³ naar een GGO-klasse en deelscore."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-04T13:34:20+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.classification.luchtkwaliteit-no2> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/classification/luchtkwaliteit-no2/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/classification/luchtkwaliteit-no2/index.json> ] ;
+    dct:hasVersion "0.3" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://nielshoffmann.github.io/ggo-register/> ;
+    skos:prefLabel "Ruwe NO₂-observatie naar deelscore" ;
+    skos:topConceptOf <https://nielshoffmann.github.io/ggo-register/> ;
+    dcat:keyword "bescherming",
+        "classificatie",
+        "deelscore",
+        "ggo",
+        "lucht",
+        "no2",
+        "observatie" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.raw-observation-set> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.raw-observation-set> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://geonovum-labs.ggo.classification.luchtkwaliteit-pm10> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Ruwe PM10-observatie naar deelscore" ;
+    dct:abstract "Uitvoerbare transformatie van ruwe jaargemiddelde PM10 observaties in µg/m³ naar een GGO-klasse en deelscore."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-04T13:34:20+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/classification/luchtkwaliteit-pm10/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.classification.luchtkwaliteit-pm10> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/classification/luchtkwaliteit-pm10/index.md> ] ;
+    dct:hasVersion "0.3" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://nielshoffmann.github.io/ggo-register/> ;
+    skos:prefLabel "Ruwe PM10-observatie naar deelscore" ;
+    skos:topConceptOf <https://nielshoffmann.github.io/ggo-register/> ;
+    dcat:keyword "bescherming",
+        "classificatie",
+        "deelscore",
+        "ggo",
+        "lucht",
+        "observatie",
+        "pm10" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://geonovum-labs.ggo.core.raw-observation-set> ;
+    bblocks:dependsOn <bblocks://geonovum-labs.ggo.core.raw-observation-set> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
 <bblocks://geonovum-labs.ggo.score.bewegen-actief-verkeer> a skos:Concept,
         dcat:Dataset,
         bblocks:BBlock,
@@ -1904,7 +1996,7 @@
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/transform/luchtkwaliteit-no2/index.md> ] ;
-    dct:hasVersion "0.2" ;
+    dct:hasVersion "0.3" ;
     dct:modified "2026-12-04"^^xsd:date ;
     skos:inScheme <https://nielshoffmann.github.io/ggo-register/> ;
     skos:prefLabel "Observaties naar score – Luchtkwaliteit – NO₂" ;
@@ -1950,7 +2042,7 @@
         [ dct:format "text/markdown" ;
             dct:identifier "markdown" ;
             rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/transform/luchtkwaliteit-pm10/index.md> ] ;
-    dct:hasVersion "0.2" ;
+    dct:hasVersion "0.3" ;
     dct:modified "2026-12-04"^^xsd:date ;
     skos:inScheme <https://nielshoffmann.github.io/ggo-register/> ;
     skos:prefLabel "Observaties naar score – Luchtkwaliteit – PM10" ;
@@ -2030,16 +2122,60 @@
     dct:format "text/turtle" ;
     prov:wasAttributedTo _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-04T11:59:16.843876"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-04T11:59:16.596325"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-04T13:59:22.943354"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-04T13:59:22.579735"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
                     dct:format "application/yaml" ;
                     rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
                 [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:0d33f19e384fbe07e5941c7d8887bfdd179d0e5f" ;
+                    dct:hasVersion "git:a5c43587fb3e909d03c4430cae3511585dca011e" ;
                     rdfs:seeAlso <https://nielshoffmann.github.io/ggo-register/build/register.json> ] ;
             prov:wasAssociatedWith _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ] .
+
+<bblocks://geonovum-labs.ggo.core.raw-observation-set> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "GGO-set van ruwe observaties" ;
+    dct:abstract "Invoer voor een GGO-classificatietransformatie: numerieke observaties met eenheid en optioneel identificatie, meetgrootheid en gewicht/aantal."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-04T13:34:20+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/core/raw-observation-set/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.core.raw-observation-set> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/core/raw-observation-set/index.md> ] ;
+    dct:hasVersion "0.3" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://nielshoffmann.github.io/ggo-register/> ;
+    skos:prefLabel "GGO-set van ruwe observaties" ;
+    skos:topConceptOf <https://nielshoffmann.github.io/ggo-register/> ;
+    dcat:keyword "classificatie",
+        "ggo",
+        "observatie",
+        "provenance",
+        "ruwe-waarde",
+        "transformatie" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    bblocks:hasSourceJsonLdContext <https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/context.jsonld> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
 
 <bblocks://geonovum-labs.ggo.core.alert-result> a skos:Concept,
         dcat:Dataset,
@@ -2175,9 +2311,9 @@
         dcat:Catalog,
         bblocks:BBlocksRegister ;
     rdfs:label "Building Blocks - GGO-indicatoren Provincie Utrecht" ;
-    dct:abstract "OGC Blocks voor GGO-observaties, classificaties, scores en alerts, inclusief uitvoerbare observatie-naar-scoretransformaties."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:description "Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO). Het register modelleert resultaten én de controleerbare keten van geclassificeerde observaties via deelscores naar een indicatorscore."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-04T11:59:04.591912"^^xsd:dateTime ;
+    dct:abstract "OGC Blocks voor GGO-observaties, classificaties, deelscores, scores en alerts, inclusief een volledige luchtkwaliteitsketen."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:description "Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO), met afzonderlijke blokken voor ruwe observaties, classificatie naar deelscores en aggregatie naar indicatorscores."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:modified "2026-12-04T13:59:05.019399"^^xsd:dateTime ;
     owl:imports <https://opengeospatial.github.io/bblocks/register.json> ;
     skos:hasTopConcept <bblocks://geonovum-labs.ggo.alert.drinkwater-bescherming-winning>,
         <bblocks://geonovum-labs.ggo.alert.ecologie-natuurgebieden>,
@@ -2192,8 +2328,11 @@
         <bblocks://geonovum-labs.ggo.alert.straling-hoogspanningslijnen>,
         <bblocks://geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied>,
         <bblocks://geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied>,
+        <bblocks://geonovum-labs.ggo.classification.luchtkwaliteit-no2>,
+        <bblocks://geonovum-labs.ggo.classification.luchtkwaliteit-pm10>,
         <bblocks://geonovum-labs.ggo.core.alert-result>,
         <bblocks://geonovum-labs.ggo.core.classified-observation-set>,
+        <bblocks://geonovum-labs.ggo.core.raw-observation-set>,
         <bblocks://geonovum-labs.ggo.core.score-result>,
         <bblocks://geonovum-labs.ggo.score.bewegen-actief-verkeer>,
         <bblocks://geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid>,

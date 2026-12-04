@@ -1,7 +1,7 @@
 
 # Observaties naar score – Luchtkwaliteit – PM10 (Schema)
 
-`geonovum-labs.ggo.transform.luchtkwaliteit-pm10` *v0.2*
+`geonovum-labs.ggo.transform.luchtkwaliteit-pm10` *v0.3*
 
 Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Luchtkwaliteit – PM10.
 
@@ -10,6 +10,8 @@ Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de 
 ## Description
 
 # Observaties naar score – Luchtkwaliteit – PM10
+
+De ruwe meetwaarde wordt eerst geclassificeerd door `geonovum-labs.ggo.classification.luchtkwaliteit-pm10`. De uitvoer daarvan is de invoer van dit aggregatieblok.
 
 Dit blok profileert `geonovum-labs.ggo.core.classified-observation-set` voor `geonovum-labs.ggo.score.luchtkwaliteit-pm10` en publiceert de Python-transformatie `observations-to-score`.
 
@@ -190,7 +192,7 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.transform.luchtkwaliteit-pm10
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.2'
+  version: '0.3'
   dateOfLastChange: '2026-12-04'
 
 ```

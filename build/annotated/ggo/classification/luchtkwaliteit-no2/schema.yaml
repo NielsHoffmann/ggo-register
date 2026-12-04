@@ -1,0 +1,13 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Ruwe NO\u2082-observatie naar deelscore"
+allOf:
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.luchtkwaliteit-no2
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.classification.luchtkwaliteit-no2
+  register: https://nielshoffmann.github.io/ggo-register/build/register.json
+  version: '0.3'
+  dateOfLastChange: '2026-12-04'
