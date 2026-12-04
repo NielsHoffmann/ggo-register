@@ -1,6 +1,9 @@
 name: GGO-indicatoren Provincie Utrecht
-abstract: OGC Building Blocks voor score- en alertindicatoren uit de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO).
-description: Starterregister met twee generieke resultaatmodellen en indicatorspecifieke profielen. Drempels, rekenformules, bronlagen en juridische verwijzingen moeten vóór productie inhoudelijk worden vastgesteld en beheerd.
+abstract: OGC Blocks voor GGO-observaties, classificaties, scores en alerts, inclusief
+  uitvoerbare observatie-naar-scoretransformaties.
+description: Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO).
+  Het register modelleert resultaten én de controleerbare keten van geclassificeerde
+  observaties via deelscores naar een indicatorscore.
 identifier-prefix: geonovum-labs.ggo.
 imports:
 - default
