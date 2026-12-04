@@ -2166,14 +2166,14 @@
     dct:format "text/turtle" ;
     prov:wasAttributedTo _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-12-04T14:34:28.129905"^^xsd:dateTime ;
-            prov:startedAtTime "2026-12-04T14:34:27.716129"^^xsd:dateTime ;
+            prov:endedAtTime "2026-12-04T15:15:25.083308"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-04T15:15:24.796269"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
                     dct:format "application/yaml" ;
                     rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
                 [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:d1cf482235e0080745b144fe4849207a1ae11320" ;
+                    dct:hasVersion "git:4c680def2726b10284a1637e3e4fe611477183b4" ;
                     rdfs:seeAlso <https://nielshoffmann.github.io/ggo-register/build/register.json> ] ;
             prov:wasAssociatedWith _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ] .
 
@@ -2404,7 +2404,7 @@
     rdfs:label "Building Blocks - GGO-indicatoren Provincie Utrecht" ;
     dct:abstract "OGC Blocks voor GGO-observaties als OGC SensorThings API Observations, classificaties, deelscores, scores en alerts."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:description "Register voor de Utrechtse GGO-methodiek met SensorThings Observation-profielen, classificatie naar deelscores en aggregatie naar JSON-FG-compatibele indicatorscores."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-12-04T14:34:08.501029"^^xsd:dateTime ;
+    dct:modified "2026-12-04T15:15:10.930095"^^xsd:dateTime ;
     owl:imports <https://ogcincubator.github.io/bblocks-sta/build/register.json>,
         <https://opengeospatial.github.io/bblocks/register.json> ;
     skos:hasTopConcept <bblocks://geonovum-labs.ggo.alert.drinkwater-bescherming-winning>,

@@ -9,6 +9,7 @@
   "itemClass": "schema",
   "version": "0.2",
   "dateOfLastChange": "2026-12-04",
+  "highlighted": true,
   "scope": "unstable",
   "tags": [
     "ggo",

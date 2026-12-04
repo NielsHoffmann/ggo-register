@@ -3,7 +3,7 @@
   "name": "GGO-indicatoren Provincie Utrecht",
   "abstract": "OGC Blocks voor GGO-observaties als OGC SensorThings API Observations, classificaties, deelscores, scores en alerts.",
   "description": "Register voor de Utrechtse GGO-methodiek met SensorThings Observation-profielen, classificatie naar deelscores en aggregatie naar JSON-FG-compatibele indicatorscores.",
-  "modified": "2026-12-04T14:34:08.501029",
+  "modified": "2026-12-04T15:15:10.930095",
   "tooling": {
     "bblocks-postprocess": {
       "commitId": "6d8842131904bcae9400921982532794e8f2543a",
@@ -1877,6 +1877,7 @@
       "itemClass": "schema",
       "version": "0.4",
       "dateOfLastChange": "2026-12-04",
+      "highlighted": true,
       "scope": "unstable",
       "tags": [
         "ggo",
@@ -2745,6 +2746,7 @@
       "itemClass": "schema",
       "version": "0.2",
       "dateOfLastChange": "2026-12-04",
+      "highlighted": true,
       "scope": "unstable",
       "tags": [
         "ggo",
@@ -2941,6 +2943,7 @@
       "version": "0.4",
       "dateOfLastChange": "2026-12-04",
       "scope": "unstable",
+      "highlighted": true,
       "tags": [
         "ggo",
         "classificatie",
@@ -3017,6 +3020,7 @@
       "itemClass": "schema",
       "version": "0.4",
       "dateOfLastChange": "2026-12-04",
+      "highlighted": true,
       "scope": "unstable",
       "tags": [
         "ggo",
