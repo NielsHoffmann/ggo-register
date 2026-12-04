@@ -1,0 +1,21 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Geurhinder \u2013 biovergisting"
+description: Drukt de kwaliteit uit van geurhinder binnen het plangebied als gevolg
+  van biovergisting.
+allOf:
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.geur-biovergisting
+    resultType:
+      const: score
+    theme:
+      const: geur
+    healthFunction:
+      const: bescherming
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.score.geur-biovergisting
+  register: https://nielshoffmann.github.io/ggo-register/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'

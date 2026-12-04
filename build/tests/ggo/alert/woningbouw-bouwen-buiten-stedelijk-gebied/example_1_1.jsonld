@@ -1,0 +1,14 @@
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/context.jsonld",
+  "indicator": "geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
+  "resultType": "alert",
+  "theme": "woningbouw",
+  "healthFunction": "omgevingsverordening",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Woningbouw \u2013 bouwen buiten stedelijk gebied; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Woningbouw \u2013 bouwen buiten stedelijk gebied: voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}

@@ -1,0 +1,14 @@
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/alert/straling-hoogspanningslijnen/context.jsonld",
+  "indicator": "geonovum-labs.ggo.alert.straling-hoogspanningslijnen",
+  "resultType": "alert",
+  "theme": "straling",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Straling \u2013 hoogspanningslijnen; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Straling \u2013 hoogspanningslijnen: voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}

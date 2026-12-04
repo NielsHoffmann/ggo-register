@@ -1,0 +1,14 @@
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/alert/groen-openbaar-groen/context.jsonld",
+  "indicator": "geonovum-labs.ggo.alert.groen-openbaar-groen",
+  "resultType": "alert",
+  "theme": "groen-en-gezondheid",
+  "healthFunction": "bevordering",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Groen en gezondheid \u2013 openbaar groen; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Groen en gezondheid \u2013 openbaar groen: voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}

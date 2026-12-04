@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Straling \u2013 hoogspanningslijnen",
+  "description": "Signaleert overlap van het plangebied met een contour of zone voor elektromagnetische straling rond hoogspanningslijnen.",
+  "allOf": [
+    {
+      "$ref": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/alert-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "geonovum-labs.ggo.alert.straling-hoogspanningslijnen"
+        },
+        "resultType": {
+          "const": "alert"
+        },
+        "theme": {
+          "const": "straling"
+        },
+        "healthFunction": {
+          "const": "bescherming"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "geonovum-labs.ggo.alert.straling-hoogspanningslijnen",
+    "register": "https://nielshoffmann.github.io/ggo-register/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

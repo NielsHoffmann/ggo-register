@@ -1,0 +1,14 @@
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/score/externe-veiligheid-plaatsgebonden-risico/context.jsonld",
+  "indicator": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+  "resultType": "score",
+  "theme": "externe-veiligheid",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Externe veiligheid \u2013 plaatsgebonden risico; vervang door de vastgestelde GGO-rekenformule."
+}

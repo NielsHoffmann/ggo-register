@@ -1,0 +1,14 @@
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/alert/ecologie-natuurgebieden/context.jsonld",
+  "indicator": "geonovum-labs.ggo.alert.ecologie-natuurgebieden",
+  "resultType": "alert",
+  "theme": "ecologie",
+  "healthFunction": "omgevingsverordening",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Ecologie \u2013 natuurgebieden; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Ecologie \u2013 natuurgebieden: voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}

@@ -1,0 +1,21 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Ecologie \u2013 natuurgebieden"
+description: Signaleert overlap met provinciaal aangeduide natuurgebieden, zoals het
+  Natuurnetwerk Nederland of de groene contour.
+allOf:
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/alert-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.alert.ecologie-natuurgebieden
+    resultType:
+      const: alert
+    theme:
+      const: ecologie
+    healthFunction:
+      const: omgevingsverordening
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.alert.ecologie-natuurgebieden
+  register: https://nielshoffmann.github.io/ggo-register/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'

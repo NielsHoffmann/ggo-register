@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T10:20:12.692317+00:00",
+  "generated": "2026-12-04T10:30:52.965706+00:00",
   "summary": {
     "total": 31,
     "passed": 31,
@@ -18,7 +18,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/core/alert-result/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/alert-result/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/core/alert-result/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -71,8 +71,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/core/alert-result/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/core/alert-result/example_1_1.json",
+            "filename": "build/tests/ggo/core/alert-result/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/alert-result/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -143,7 +143,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/core/score-result/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/score-result/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/core/score-result/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -196,8 +196,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/core/score-result/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/core/score-result/example_1_1.json",
+            "filename": "build/tests/ggo/core/score-result/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/score-result/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -268,7 +268,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/drinkwater-bescherming-winning/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/drinkwater-bescherming-winning/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/drinkwater-bescherming-winning/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -321,8 +321,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/example_1_1.json",
+            "filename": "build/tests/ggo/alert/drinkwater-bescherming-winning/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/drinkwater-bescherming-winning/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -393,7 +393,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/ecologie-natuurgebieden/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/ecologie-natuurgebieden/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/ecologie-natuurgebieden/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -446,8 +446,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/example_1_1.json",
+            "filename": "build/tests/ggo/alert/ecologie-natuurgebieden/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/ecologie-natuurgebieden/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -518,7 +518,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/erfgoed-cultureel-erfgoed/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/erfgoed-cultureel-erfgoed/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/erfgoed-cultureel-erfgoed/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -571,8 +571,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/example_1_1.json",
+            "filename": "build/tests/ggo/alert/erfgoed-cultureel-erfgoed/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/erfgoed-cultureel-erfgoed/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -643,7 +643,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/erfgoed-werelderfgoed/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/erfgoed-werelderfgoed/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/erfgoed-werelderfgoed/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -696,8 +696,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/example_1_1.json",
+            "filename": "build/tests/ggo/alert/erfgoed-werelderfgoed/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/erfgoed-werelderfgoed/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -768,7 +768,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/externe-veiligheid-risico-en-aandachtsgebieden/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/externe-veiligheid-risico-en-aandachtsgebieden/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/externe-veiligheid-risico-en-aandachtsgebieden/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -821,8 +821,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/example_1_1.json",
+            "filename": "build/tests/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -893,7 +893,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/geluid-stiltegebieden/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/geluid-stiltegebieden/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/geluid-stiltegebieden/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -946,8 +946,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/geluid-stiltegebieden/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/geluid-stiltegebieden/example_1_1.json",
+            "filename": "build/tests/ggo/alert/geluid-stiltegebieden/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/geluid-stiltegebieden/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1018,7 +1018,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/groen-openbaar-groen/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/groen-openbaar-groen/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/groen-openbaar-groen/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -1071,8 +1071,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/groen-openbaar-groen/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/groen-openbaar-groen/example_1_1.json",
+            "filename": "build/tests/ggo/alert/groen-openbaar-groen/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/groen-openbaar-groen/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1143,7 +1143,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/klimaatadaptatie-hittestress-pet-koele-plekken/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/klimaatadaptatie-hittestress-pet-koele-plekken/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/klimaatadaptatie-hittestress-pet-koele-plekken/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -1196,8 +1196,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/example_1_1.json",
+            "filename": "build/tests/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1268,7 +1268,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/klimaatadaptatie-waterveiligheid/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/klimaatadaptatie-waterveiligheid/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/klimaatadaptatie-waterveiligheid/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -1321,8 +1321,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/example_1_1.json",
+            "filename": "build/tests/ggo/alert/klimaatadaptatie-waterveiligheid/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/klimaatadaptatie-waterveiligheid/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1393,7 +1393,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/recreatie-recreatiegebieden/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/recreatie-recreatiegebieden/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/recreatie-recreatiegebieden/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -1446,8 +1446,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/example_1_1.json",
+            "filename": "build/tests/ggo/alert/recreatie-recreatiegebieden/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/recreatie-recreatiegebieden/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1518,7 +1518,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/straling-hoogspanningslijnen/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/straling-hoogspanningslijnen/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/straling-hoogspanningslijnen/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -1571,8 +1571,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/example_1_1.json",
+            "filename": "build/tests/ggo/alert/straling-hoogspanningslijnen/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/straling-hoogspanningslijnen/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1643,7 +1643,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/woningbouw-bouwen-buiten-stedelijk-gebied/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/woningbouw-bouwen-buiten-stedelijk-gebied/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/woningbouw-bouwen-buiten-stedelijk-gebied/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -1696,8 +1696,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/example_1_1.json",
+            "filename": "build/tests/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1768,7 +1768,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/alert/woningbouw-grens-stedelijk-gebied/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/woningbouw-grens-stedelijk-gebied/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/alert/woningbouw-grens-stedelijk-gebied/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -1821,8 +1821,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/example_1_1.json",
+            "filename": "build/tests/ggo/alert/woningbouw-grens-stedelijk-gebied/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/alert/woningbouw-grens-stedelijk-gebied/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -1893,7 +1893,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/bewegen-actief-verkeer/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/bewegen-actief-verkeer/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/bewegen-actief-verkeer/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -1946,8 +1946,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/bewegen-actief-verkeer/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/bewegen-actief-verkeer/example_1_1.json",
+            "filename": "build/tests/ggo/score/bewegen-actief-verkeer/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/bewegen-actief-verkeer/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2018,7 +2018,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/bewegen-beweegvriendelijkheid/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/bewegen-beweegvriendelijkheid/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/bewegen-beweegvriendelijkheid/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -2071,8 +2071,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/example_1_1.json",
+            "filename": "build/tests/ggo/score/bewegen-beweegvriendelijkheid/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/bewegen-beweegvriendelijkheid/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2143,7 +2143,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/externe-veiligheid-plaatsgebonden-risico/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/externe-veiligheid-plaatsgebonden-risico/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/externe-veiligheid-plaatsgebonden-risico/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -2196,8 +2196,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/example_1_1.json",
+            "filename": "build/tests/ggo/score/externe-veiligheid-plaatsgebonden-risico/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/externe-veiligheid-plaatsgebonden-risico/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2268,7 +2268,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/geluid-industrie/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-industrie/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/geluid-industrie/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -2321,8 +2321,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/geluid-industrie/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/geluid-industrie/example_1_1.json",
+            "filename": "build/tests/ggo/score/geluid-industrie/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/geluid-industrie/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2393,7 +2393,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/geluid-luchtvaart/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-luchtvaart/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/geluid-luchtvaart/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -2446,8 +2446,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/geluid-luchtvaart/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/geluid-luchtvaart/example_1_1.json",
+            "filename": "build/tests/ggo/score/geluid-luchtvaart/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/geluid-luchtvaart/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2518,7 +2518,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/geluid-spoorwegverkeer/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-spoorwegverkeer/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/geluid-spoorwegverkeer/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -2571,8 +2571,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/example_1_1.json",
+            "filename": "build/tests/ggo/score/geluid-spoorwegverkeer/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/geluid-spoorwegverkeer/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2643,7 +2643,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/geluid-wegverkeer/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-wegverkeer/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/geluid-wegverkeer/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -2696,8 +2696,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/geluid-wegverkeer/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/geluid-wegverkeer/example_1_1.json",
+            "filename": "build/tests/ggo/score/geluid-wegverkeer/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/geluid-wegverkeer/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2768,7 +2768,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/geluid-windturbines/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-windturbines/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/geluid-windturbines/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -2821,8 +2821,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/geluid-windturbines/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/geluid-windturbines/example_1_1.json",
+            "filename": "build/tests/ggo/score/geluid-windturbines/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/geluid-windturbines/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -2893,7 +2893,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/geur-bedrijven/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-bedrijven/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/geur-bedrijven/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -2946,8 +2946,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/geur-bedrijven/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/geur-bedrijven/example_1_1.json",
+            "filename": "build/tests/ggo/score/geur-bedrijven/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/geur-bedrijven/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -3018,7 +3018,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/geur-biovergisting/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-biovergisting/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/geur-biovergisting/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -3071,8 +3071,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/geur-biovergisting/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/geur-biovergisting/example_1_1.json",
+            "filename": "build/tests/ggo/score/geur-biovergisting/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/geur-biovergisting/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -3143,7 +3143,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/geur-veehouderijen/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-veehouderijen/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/geur-veehouderijen/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -3196,8 +3196,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/geur-veehouderijen/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/geur-veehouderijen/example_1_1.json",
+            "filename": "build/tests/ggo/score/geur-veehouderijen/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/geur-veehouderijen/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -3268,7 +3268,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/groen-openbaar-groen/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/groen-openbaar-groen/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/groen-openbaar-groen/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -3321,8 +3321,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/groen-openbaar-groen/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/groen-openbaar-groen/example_1_1.json",
+            "filename": "build/tests/ggo/score/groen-openbaar-groen/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/groen-openbaar-groen/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -3393,7 +3393,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/klimaatadaptatie-hittestress/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/klimaatadaptatie-hittestress/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/klimaatadaptatie-hittestress/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -3446,8 +3446,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/example_1_1.json",
+            "filename": "build/tests/ggo/score/klimaatadaptatie-hittestress/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/klimaatadaptatie-hittestress/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -3518,7 +3518,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/luchtkwaliteit-no2/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-no2/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/luchtkwaliteit-no2/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -3571,8 +3571,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-no2/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-no2/example_1_1.json",
+            "filename": "build/tests/ggo/score/luchtkwaliteit-no2/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/luchtkwaliteit-no2/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -3643,7 +3643,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/luchtkwaliteit-pm10/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm10/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/luchtkwaliteit-pm10/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -3696,8 +3696,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/example_1_1.json",
+            "filename": "build/tests/ggo/score/luchtkwaliteit-pm10/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/luchtkwaliteit-pm10/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"
@@ -3768,7 +3768,7 @@
             "type": "TEST_RESOURCE",
             "requireFail": false,
             "filename": "_sources/score/luchtkwaliteit-pm25/tests/example.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm25/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/score/luchtkwaliteit-pm25/tests/example.json",
             "language": "json"
           },
           "result": true,
@@ -3821,8 +3821,8 @@
           "source": {
             "type": "EXAMPLE",
             "requireFail": false,
-            "filename": "build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/example_1_1.json",
-            "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/example_1_1.json",
+            "filename": "build/tests/ggo/score/luchtkwaliteit-pm25/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/score/luchtkwaliteit-pm25/example_1_1.json",
             "exampleIndex": 1,
             "snippetIndex": 1,
             "language": "application/json"

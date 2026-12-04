@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Klimaatadaptatie \u2013 waterveiligheid",
+  "description": "Signaleert overlap van het plangebied met gebieden of zones waar waterveiligheid aandacht vereist.",
+  "allOf": [
+    {
+      "$ref": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/alert-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid"
+        },
+        "resultType": {
+          "const": "alert"
+        },
+        "theme": {
+          "const": "klimaatadaptatie"
+        },
+        "healthFunction": {
+          "const": "bescherming"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid",
+    "register": "https://nielshoffmann.github.io/ggo-register/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

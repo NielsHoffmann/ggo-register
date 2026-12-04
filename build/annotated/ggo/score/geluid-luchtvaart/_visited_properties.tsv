@@ -1,0 +1,25 @@
+path	@id	schema
+/indicator	https://data.provincie-utrecht.nl/def/ggo#indicator	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/resultType	https://data.provincie-utrecht.nl/def/ggo#resultType	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/theme	https://data.provincie-utrecht.nl/def/ggo#theme	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/healthFunction	https://data.provincie-utrecht.nl/def/ggo#healthFunction	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/projectAreaId	https://data.provincie-utrecht.nl/def/ggo#projectAreaId	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/areaType	https://data.provincie-utrecht.nl/def/ggo#areaType	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/scenario	https://data.provincie-utrecht.nl/def/ggo#scenario	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/score	https://data.provincie-utrecht.nl/def/ggo#score	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/qualityLevel	https://data.provincie-utrecht.nl/def/ggo#qualityLevel	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/calculatedAt	https://data.provincie-utrecht.nl/def/ggo#calculatedAt	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/method	https://data.provincie-utrecht.nl/def/ggo#method	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations	https://data.provincie-utrecht.nl/def/ggo#observations	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/metric		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/value		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/unit		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/class		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/count		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/percentage		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/sourceData	https://data.provincie-utrecht.nl/def/ggo#sourceData	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/sourceData/title		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/sourceData/uri		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/sourceData/version		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/sourceData/retrievedAt		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/remarks	https://data.provincie-utrecht.nl/def/ggo#remarks	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml

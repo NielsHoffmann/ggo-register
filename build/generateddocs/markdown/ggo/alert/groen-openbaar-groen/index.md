@@ -1,0 +1,151 @@
+
+# Groen en gezondheid – openbaar groen (Schema)
+
+`geonovum-labs.ggo.alert.groen-openbaar-groen` *v0.1*
+
+GGO-alert voor openbaar groen in het gebied.
+
+[*Status*](http://www.opengis.net/def/status): Under development
+
+## Description
+
+# Groen en gezondheid – openbaar groen
+
+**Type:** alert-indicator  
+**Thema:** groen-en-gezondheid  
+**Functie:** bevordering
+
+Signaleert dat openbaar groen binnen het plangebied aandacht vereist naast de berekende groenscore.
+
+Dit blok profileert `geonovum-labs.ggo.core.alert-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De concrete activeringsregel, juridische grondslag en bronlaag moeten per implementatie en versie worden vastgesteld.
+
+Bronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
+
+## Examples
+
+### Fictief resultaat: Groen en gezondheid – openbaar groen
+Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode door projectspecifieke GGO-resultaten.
+#### json
+```json
+{
+  "indicator": "geonovum-labs.ggo.alert.groen-openbaar-groen",
+  "resultType": "alert",
+  "theme": "groen-en-gezondheid",
+  "healthFunction": "bevordering",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Groen en gezondheid – openbaar groen; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Groen en gezondheid – openbaar groen: voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}
+
+```
+
+#### jsonld
+```jsonld
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/alert/groen-openbaar-groen/context.jsonld",
+  "indicator": "geonovum-labs.ggo.alert.groen-openbaar-groen",
+  "resultType": "alert",
+  "theme": "groen-en-gezondheid",
+  "healthFunction": "bevordering",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Groen en gezondheid \u2013 openbaar groen; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Groen en gezondheid \u2013 openbaar groen: voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}
+```
+
+#### ttl
+```ttl
+@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] ns1:active true ;
+    ns1:alertRule "Fictieve regel voor Groen en gezondheid – openbaar groen; vervang door de vastgestelde GGO-alertregel." ;
+    ns1:areaType "buiten-centrum" ;
+    ns1:evaluatedAt "2026-12-02T14:17:08Z" ;
+    ns1:healthFunction "bevordering" ;
+    ns1:indicator "geonovum-labs.ggo.alert.groen-openbaar-groen" ;
+    ns1:message "Voorbeeldalert voor Groen en gezondheid – openbaar groen: voer een inhoudelijke en, waar relevant, juridische beoordeling uit." ;
+    ns1:projectAreaId "voorbeeld-plangebied" ;
+    ns1:resultType "alert" ;
+    ns1:scenario "voorbeeldvariant" ;
+    ns1:theme "groen-en-gezondheid" .
+
+
+```
+
+## Schema
+
+```yaml
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Groen en gezondheid \u2013 openbaar groen"
+description: Signaleert dat openbaar groen binnen het plangebied aandacht vereist
+  naast de berekende groenscore.
+allOf:
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/alert-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.alert.groen-openbaar-groen
+    resultType:
+      const: alert
+    theme:
+      const: groen-en-gezondheid
+    healthFunction:
+      const: bevordering
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.alert.groen-openbaar-groen
+  register: https://nielshoffmann.github.io/ggo-register/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'
+
+```
+
+Links to the schema:
+
+* YAML version: [schema.yaml](https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/alert/groen-openbaar-groen/schema.json)
+* JSON version: [schema.json](https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/alert/groen-openbaar-groen/schema.yaml)
+
+
+# JSON-LD Context
+
+```jsonld
+{
+  "@context": {
+    "indicator": "https://data.provincie-utrecht.nl/def/ggo#indicator",
+    "resultType": "https://data.provincie-utrecht.nl/def/ggo#resultType",
+    "theme": "https://data.provincie-utrecht.nl/def/ggo#theme",
+    "healthFunction": "https://data.provincie-utrecht.nl/def/ggo#healthFunction",
+    "projectAreaId": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId",
+    "areaType": "https://data.provincie-utrecht.nl/def/ggo#areaType",
+    "scenario": "https://data.provincie-utrecht.nl/def/ggo#scenario",
+    "active": "https://data.provincie-utrecht.nl/def/ggo#active",
+    "evaluatedAt": "https://data.provincie-utrecht.nl/def/ggo#evaluatedAt",
+    "alertRule": "https://data.provincie-utrecht.nl/def/ggo#alertRule",
+    "message": "https://data.provincie-utrecht.nl/def/ggo#message",
+    "intersections": "https://data.provincie-utrecht.nl/def/ggo#intersections",
+    "sourceData": "https://data.provincie-utrecht.nl/def/ggo#sourceData",
+    "remarks": "https://data.provincie-utrecht.nl/def/ggo#remarks",
+    "@version": 1.1
+  }
+}
+```
+
+You can find the full JSON-LD context here:
+[context.jsonld](https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/alert/groen-openbaar-groen/context.jsonld)
+
+
+# For developers
+
+The source code for this Building Block can be found in the following repository:
+
+* URL: [https://github.com/NielsHoffmann/ggo-register](https://github.com/NielsHoffmann/ggo-register)
+* Path: `_sources/alert/groen-openbaar-groen`
+

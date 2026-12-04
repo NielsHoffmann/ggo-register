@@ -1,0 +1,151 @@
+
+# Geurhinder – biovergisting (Schema)
+
+`geonovum-labs.ggo.score.geur-biovergisting` *v0.1*
+
+GGO-score voor geurhinder door biovergisting.
+
+[*Status*](http://www.opengis.net/def/status): Under development
+
+## Description
+
+# Geurhinder – biovergisting
+
+**Type:** score-indicator  
+**Thema:** geur  
+**Functie:** bescherming
+
+Drukt de kwaliteit uit van geurhinder binnen het plangebied als gevolg van biovergisting.
+
+Dit blok profileert `geonovum-labs.ggo.core.score-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De Utrechtse kwaliteitsniveaus 6, 8 en 10 zijn richtinggevend; indicatorspecifieke drempels en rekenformules moeten inhoudelijk worden vastgesteld.
+
+Bronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
+
+## Examples
+
+### Fictief resultaat: Geurhinder – biovergisting
+Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode door projectspecifieke GGO-resultaten.
+#### json
+```json
+{
+  "indicator": "geonovum-labs.ggo.score.geur-biovergisting",
+  "resultType": "score",
+  "theme": "geur",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Geurhinder – biovergisting; vervang door de vastgestelde GGO-rekenformule."
+}
+
+```
+
+#### jsonld
+```jsonld
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/score/geur-biovergisting/context.jsonld",
+  "indicator": "geonovum-labs.ggo.score.geur-biovergisting",
+  "resultType": "score",
+  "theme": "geur",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Geurhinder \u2013 biovergisting; vervang door de vastgestelde GGO-rekenformule."
+}
+```
+
+#### ttl
+```ttl
+@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] ns1:areaType "buiten-centrum" ;
+    ns1:calculatedAt "2026-12-02T14:17:08Z" ;
+    ns1:healthFunction "bescherming" ;
+    ns1:indicator "geonovum-labs.ggo.score.geur-biovergisting" ;
+    ns1:method "Fictief voorbeeld voor Geurhinder – biovergisting; vervang door de vastgestelde GGO-rekenformule." ;
+    ns1:projectAreaId "voorbeeld-plangebied" ;
+    ns1:qualityLevel "basis" ;
+    ns1:resultType "score" ;
+    ns1:scenario "voorbeeldvariant" ;
+    ns1:score 8 ;
+    ns1:theme "geur" .
+
+
+```
+
+## Schema
+
+```yaml
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Geurhinder \u2013 biovergisting"
+description: Drukt de kwaliteit uit van geurhinder binnen het plangebied als gevolg
+  van biovergisting.
+allOf:
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.geur-biovergisting
+    resultType:
+      const: score
+    theme:
+      const: geur
+    healthFunction:
+      const: bescherming
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.score.geur-biovergisting
+  register: https://nielshoffmann.github.io/ggo-register/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'
+
+```
+
+Links to the schema:
+
+* YAML version: [schema.yaml](https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/score/geur-biovergisting/schema.json)
+* JSON version: [schema.json](https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/score/geur-biovergisting/schema.yaml)
+
+
+# JSON-LD Context
+
+```jsonld
+{
+  "@context": {
+    "indicator": "https://data.provincie-utrecht.nl/def/ggo#indicator",
+    "resultType": "https://data.provincie-utrecht.nl/def/ggo#resultType",
+    "theme": "https://data.provincie-utrecht.nl/def/ggo#theme",
+    "healthFunction": "https://data.provincie-utrecht.nl/def/ggo#healthFunction",
+    "projectAreaId": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId",
+    "areaType": "https://data.provincie-utrecht.nl/def/ggo#areaType",
+    "scenario": "https://data.provincie-utrecht.nl/def/ggo#scenario",
+    "score": "https://data.provincie-utrecht.nl/def/ggo#score",
+    "qualityLevel": "https://data.provincie-utrecht.nl/def/ggo#qualityLevel",
+    "calculatedAt": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt",
+    "method": "https://data.provincie-utrecht.nl/def/ggo#method",
+    "observations": "https://data.provincie-utrecht.nl/def/ggo#observations",
+    "sourceData": "https://data.provincie-utrecht.nl/def/ggo#sourceData",
+    "remarks": "https://data.provincie-utrecht.nl/def/ggo#remarks",
+    "@version": 1.1
+  }
+}
+```
+
+You can find the full JSON-LD context here:
+[context.jsonld](https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/score/geur-biovergisting/context.jsonld)
+
+
+# For developers
+
+The source code for this Building Block can be found in the following repository:
+
+* URL: [https://github.com/NielsHoffmann/ggo-register](https://github.com/NielsHoffmann/ggo-register)
+* Path: `_sources/score/geur-biovergisting`
+

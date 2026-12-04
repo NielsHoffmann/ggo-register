@@ -1,0 +1,21 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Geluid \u2013 industrie"
+description: Drukt de kwaliteit uit van geluidbelasting binnen het plangebied als
+  gevolg van industrie.
+allOf:
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.geluid-industrie
+    resultType:
+      const: score
+    theme:
+      const: geluid
+    healthFunction:
+      const: bescherming
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.score.geluid-industrie
+  register: https://nielshoffmann.github.io/ggo-register/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'

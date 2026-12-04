@@ -1,0 +1,14 @@
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/alert-result/context.jsonld",
+  "indicator": "geonovum-labs.ggo.alert.geluid-stiltegebieden",
+  "resultType": "alert",
+  "theme": "geluid",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve ruimtelijke overlaptest; vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert: beoordeel de gevolgen voor het relevante beschermde gebied."
+}
