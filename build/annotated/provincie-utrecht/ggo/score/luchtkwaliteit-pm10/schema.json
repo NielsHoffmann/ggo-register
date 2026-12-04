@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Luchtkwaliteit \u2013 PM10",
+  "description": "Drukt de luchtkwaliteit uit aan de hand van PM10-concentratieklassen en de daaraan blootgestelde woningen of populatie.",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10"
+        },
+        "resultType": {
+          "const": "score"
+        },
+        "theme": {
+          "const": "lucht"
+        },
+        "healthFunction": {
+          "const": "bescherming"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10",
+    "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

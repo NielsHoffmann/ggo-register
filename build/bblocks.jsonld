@@ -1,0 +1,2778 @@
+{
+  "@context": [
+    {
+      "@base": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master"
+    },
+    {
+      "bblocks": "https://www.opengis.net/def/bblocks/",
+      "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+      "skos": "http://www.w3.org/2004/02/skos/core#",
+      "dct": "http://purl.org/dc/terms/",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+      "prof": "http://www.w3.org/ns/dx/prof/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "modspec": "http://www.opengis.net/def/ont/modspec/",
+      "void": "http://rdfs.org/ns/void#",
+      "foaf": "http://xmlns.com/foaf/0.1/",
+      "role": "http://www.w3.org/ns/dx/prof/role/",
+      "shacl": "https://www.w3.org/TR/shacl/",
+      "owl": "http://www.w3.org/2002/07/owl#",
+      "iana": "http://www.iana.org/assignments/",
+      "linkrel": "http://www.iana.org/assignments/relation/",
+      "oa": "http://www.w3.org/ns/oa#",
+      "baseURL": "@id",
+      "name": "rdfs:label",
+      "abstract": {
+        "@id": "dct:abstract",
+        "@type": "https://www.w3.org/ns/iana/media-types/text/markdown"
+      },
+      "description": {
+        "@id": "dct:description",
+        "@type": "https://www.w3.org/ns/iana/media-types/text/markdown"
+      },
+      "status": {
+        "@id": "bblocks:status",
+        "@type": "@id",
+        "@context": {
+          "@base": "http://www.opengis.net/def/status/"
+        }
+      },
+      "dateTimeAddition": {
+        "@id": "dct:created",
+        "@type": "xsd:dateTime"
+      },
+      "version": "dct:hasVersion",
+      "dateOfLastChange": {
+        "@id": "dct:modified",
+        "@type": "xsd:date"
+      },
+      "modified": {
+        "@id": "dct:modified",
+        "@type": "xsd:dateTime"
+      },
+      "scope": {
+        "@id": "bblocks:scope",
+        "@type": "@id",
+        "@context": {
+          "@base": "http://www.opengis.net/def/bblocks/scope/"
+        }
+      },
+      "sources": {
+        "@id": "dct:source",
+        "@context": {
+          "title": "rdfs:label",
+          "link": "@id"
+        }
+      },
+      "license": {
+        "@id": "dct:license",
+        "@context": {
+          "name": "rdfs:label",
+          "url": {
+            "@id": "rdfs:seeAlso",
+            "@type": "@id"
+          }
+        }
+      },
+      "schema": {
+        "@id": "prof:hasResource",
+        "@type": "@id"
+      },
+      "ldContext": {
+        "@id": "prof:hasResource",
+        "@type": "@id"
+      },
+      "sourceLdContext": {
+        "@id": "bblocks:hasSourceJsonLdContext",
+        "@type": "@id"
+      },
+      "documentation": {
+        "@id": "dct:description",
+        "@type": "@id",
+        "@container": "@index",
+        "@index": "dct:identifier",
+        "@context": {
+          "mediatype": "dct:format",
+          "url": {
+            "@id": "rdfs:isDefinedBy",
+            "@type": "@id"
+          }
+        }
+      },
+      "rdfs:isDefinedBy": {
+        "@type": "@id"
+      },
+      "hasConcepts": {
+        "@reverse": "skos:inScheme"
+      },
+      "dependsOn": {
+        "@id": "bblocks:dependsOn",
+        "@type": "@id"
+      },
+      "isProfileOf": {
+        "@id": "prof:isProfileOf",
+        "@type": "@id"
+      },
+      "isDescribedBy": {
+        "@id": "http://www.iana.org/assignments/relation/describedby",
+        "@type": "@id"
+      },
+      "hasFormat": {
+        "@id": "dct:hasFormat",
+        "@type": "@id"
+      },
+      "seeAlso": {
+        "@id": "rdfs:seeAlso",
+        "@type": "@id"
+      },
+      "tags": "dcat:keyword",
+      "shaclShapes": {
+        "@id": "prof:hasResource",
+        "@type": "@id"
+      },
+      "validationReport": {
+        "@id": "bblocks:hasValidationReport",
+        "@type": "@id"
+      },
+      "validationPassed": "bblocks:validationPassed",
+      "imports": {
+        "@id": "owl:imports",
+        "@type": "@id"
+      },
+      "conformanceClasses": {
+        "@id": "modspec:class",
+        "@type": "@id"
+      },
+      "requirementClasses": {
+        "@id": "modspec:requirementsClass",
+        "@type": "@id"
+      },
+      "sparqlEndpoint": {
+        "@id": "void:sparqlEndpoint",
+        "@type": "@id"
+      },
+      "viewerURL": {
+        "@id": "foaf:homepage",
+        "@type": "@id"
+      },
+      "dct:conformsTo": {
+        "@type": "@id"
+      },
+      "prof:hasRole": {
+        "@type": "@id"
+      },
+      "prof:hasArtifact": {
+        "@type": "@id"
+      },
+      "rdfs:seeAlso": {
+        "@type": "@id"
+      },
+      "ontology": {
+        "@id": "prof:hasResource",
+        "@type": "@id"
+      },
+      "links": {
+        "@id": "prof:hasResource",
+        "@context": "https://opengeospatial.github.io/bblocks/annotated-schemas/ogc-utils/json-link/context.jsonld"
+      },
+      "concept": {
+        "@id": "skos:closeMatch",
+        "@type": "@id"
+      },
+      "rdfType": {
+        "@id": "rdfs:subClassOf",
+        "@type": "@id"
+      },
+      "resources": {
+        "@id": "prof:hasResource",
+        "@context": {
+          "role": {
+            "@id": "prof:hasRole",
+            "@type": "@id"
+          },
+          "constraints": "role:constraints",
+          "example": "role:example",
+          "guidance": "role:guidance",
+          "mapping": "role:mapping",
+          "schema": "role:schema",
+          "specification": "role:specification",
+          "validation": "role:validation",
+          "vocabulary": "role:vocabulary",
+          "data": "role:data",
+          "requirements": "role:requirements",
+          "terms": "role:terms",
+          "references": "role:references",
+          "ref": {
+            "@id": "prof:hasArtifact",
+            "@type": "@id"
+          },
+          "format": "dct:format",
+          "conformsTo": {
+            "@id": "dct:conformsTo",
+            "@type": "@id"
+          }
+        }
+      }
+    }
+  ],
+  "metaRegistry": "https://w3id.org/ogc/bblocks/meta-register.json",
+  "name": "Building Blocks - GGO-indicatoren Provincie Utrecht",
+  "abstract": "OGC Building Blocks voor score- en alertindicatoren uit de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO).",
+  "description": "Starterregister met twee generieke resultaatmodellen en indicatorspecifieke profielen. Drempels, rekenformules, bronlagen en juridische verwijzingen moeten v\u00f3\u00f3r productie inhoudelijk worden vastgesteld en beheerd.",
+  "modified": "2026-12-04T10:20:02.854215",
+  "tooling": {
+    "bblocks-postprocess": {
+      "commitId": "37a9b257ed733ba83384c39cce75f5160c78a041",
+      "shortCommitId": "37a9b25",
+      "date": "2026-12-03T17:32:06+00:00"
+    }
+  },
+  "gitRepository": "https://github.com/NielsHoffmann/ggo-register",
+  "gitHubRepository": "https://github.com/NielsHoffmann/ggo-register/blob/master/",
+  "baseURL": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/",
+  "viewerURL": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/",
+  "validationReport": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/report.html",
+  "validationReportJson": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/report.json",
+  "imports": [
+    "https://opengeospatial.github.io/bblocks/register.json"
+  ],
+  "viewer": {
+    "showImported": 0
+  },
+  "remoteCacheDir": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/_cache",
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
+      "type": "application/json",
+      "title": "This Building Blocks Register in JSON format"
+    },
+    {
+      "rel": "self",
+      "href": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/bblocks.ttl",
+      "type": "text/turtle",
+      "title": "This Building Blocks Register in RDF Turtle format"
+    },
+    {
+      "rel": "self",
+      "href": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/bblocks.jsonld",
+      "type": "application/ld+json",
+      "title": "This Building Blocks Register in JSON-LD format"
+    }
+  ],
+  "@type": [
+    "skos:ConceptScheme",
+    "dcat:Catalog",
+    "bblocks:BBlocksRegister"
+  ],
+  "skos:prefLabel": "Building Blocks - GGO-indicatoren Provincie Utrecht",
+  "hasConcepts": [
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.core.alert-result",
+      "name": "GGO-alert-resultaat",
+      "abstract": "Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "signalering",
+        "gebiedsontwikkeling",
+        "utrecht"
+      ],
+      "shaclShapes": null,
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/alert-result/schema.yaml",
+      "sourceLdContext": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/alert-result/context.jsonld",
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/alert-result/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/core/alert-result/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/core/alert-result/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/core/alert-result/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.core.alert-result"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.core.alert-result",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "GGO-alert-resultaat",
+      "openAPIDocument": null,
+      "ontology": null,
+      "dependsOn": null,
+      "isProfileOf": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.core.score-result",
+      "name": "GGO-score-resultaat",
+      "abstract": "Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor \u00e9\u00e9n indicator en \u00e9\u00e9n plangebied.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "gezondheid",
+        "gebiedsontwikkeling",
+        "utrecht"
+      ],
+      "shaclShapes": null,
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/score-result/schema.yaml",
+      "sourceLdContext": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/score-result/context.jsonld",
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/score-result/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/core/score-result/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/core/score-result/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/core/score-result/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.core.score-result"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.core.score-result",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "GGO-score-resultaat",
+      "openAPIDocument": null,
+      "ontology": null,
+      "dependsOn": null,
+      "isProfileOf": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning",
+      "name": "Drinkwater \u2013 bescherming drinkwaterwinning",
+      "abstract": "Ruimtelijke GGO-alert voor bescherming van drinkwaterwinning.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "drinkwater",
+        "omgevingsverordening",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/drinkwater-bescherming-winning/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/drinkwater-bescherming-winning/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Drinkwater \u2013 bescherming drinkwaterwinning",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden",
+      "name": "Ecologie \u2013 natuurgebieden",
+      "abstract": "Ruimtelijke GGO-alert voor natuurgebieden.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "ecologie",
+        "omgevingsverordening",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/ecologie-natuurgebieden/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/ecologie-natuurgebieden/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Ecologie \u2013 natuurgebieden",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed",
+      "name": "Erfgoed \u2013 cultureel erfgoed",
+      "abstract": "Ruimtelijke GGO-alert voor cultureel erfgoed.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "erfgoed",
+        "omgevingsverordening",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/erfgoed-cultureel-erfgoed/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/erfgoed-cultureel-erfgoed/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Erfgoed \u2013 cultureel erfgoed",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed",
+      "name": "Erfgoed \u2013 werelderfgoed",
+      "abstract": "Ruimtelijke GGO-alert voor werelderfgoed.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "erfgoed",
+        "omgevingsverordening",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/erfgoed-werelderfgoed/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/erfgoed-werelderfgoed/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Erfgoed \u2013 werelderfgoed",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden",
+      "name": "Externe veiligheid \u2013 risico- en aandachtsgebieden",
+      "abstract": "GGO-alert voor risico- en aandachtsgebieden.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "externe-veiligheid",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/externe-veiligheid-risico-en-aandachtsgebieden/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/externe-veiligheid-risico-en-aandachtsgebieden/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Externe veiligheid \u2013 risico- en aandachtsgebieden",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+      "name": "Geluid \u2013 stiltegebieden",
+      "abstract": "GGO-alert voor stiltegebieden.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "geluid",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/geluid-stiltegebieden/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/geluid-stiltegebieden/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/geluid-stiltegebieden/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/geluid-stiltegebieden/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/geluid-stiltegebieden/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geluid \u2013 stiltegebieden",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.groen-openbaar-groen",
+      "name": "Groen en gezondheid \u2013 openbaar groen",
+      "abstract": "GGO-alert voor openbaar groen in het gebied.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "groen-en-gezondheid",
+        "bevordering",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/groen-openbaar-groen/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/groen-openbaar-groen/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/groen-openbaar-groen/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/groen-openbaar-groen/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/groen-openbaar-groen/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.groen-openbaar-groen"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.groen-openbaar-groen",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Groen en gezondheid \u2013 openbaar groen",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
+      "name": "Klimaatadaptatie \u2013 hittestress (PET en koele plekken)",
+      "abstract": "GGO-alert voor PET-hittestress en koele plekken.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "klimaatadaptatie",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/klimaatadaptatie-hittestress-pet-koele-plekken/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/klimaatadaptatie-hittestress-pet-koele-plekken/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Klimaatadaptatie \u2013 hittestress (PET en koele plekken)",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid",
+      "name": "Klimaatadaptatie \u2013 waterveiligheid",
+      "abstract": "GGO-alert voor waterveiligheid.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "klimaatadaptatie",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/klimaatadaptatie-waterveiligheid/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/klimaatadaptatie-waterveiligheid/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Klimaatadaptatie \u2013 waterveiligheid",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden",
+      "name": "Recreatie \u2013 recreatiegebieden",
+      "abstract": "Ruimtelijke GGO-alert voor recreatiegebieden.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "recreatie",
+        "omgevingsverordening",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/recreatie-recreatiegebieden/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/recreatie-recreatiegebieden/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Recreatie \u2013 recreatiegebieden",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen",
+      "name": "Straling \u2013 hoogspanningslijnen",
+      "abstract": "GGO-alert voor elektromagnetische straling bij hoogspanningslijnen.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "straling",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/straling-hoogspanningslijnen/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/straling-hoogspanningslijnen/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Straling \u2013 hoogspanningslijnen",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
+      "name": "Woningbouw \u2013 bouwen buiten stedelijk gebied",
+      "abstract": "Ruimtelijke GGO-alert voor bouwen buiten stedelijk gebied.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "woningbouw",
+        "omgevingsverordening",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/woningbouw-bouwen-buiten-stedelijk-gebied/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/woningbouw-bouwen-buiten-stedelijk-gebied/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Woningbouw \u2013 bouwen buiten stedelijk gebied",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied",
+      "name": "Woningbouw \u2013 grens stedelijk gebied",
+      "abstract": "Ruimtelijke GGO-alert voor de grens van stedelijk gebied.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "alert",
+        "woningbouw",
+        "omgevingsverordening",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/woningbouw-grens-stedelijk-gebied/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/alert/woningbouw-grens-stedelijk-gebied/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Woningbouw \u2013 grens stedelijk gebied",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer",
+      "name": "Bewegen \u2013 actief verkeer",
+      "abstract": "GGO-score voor actief verkeer.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "bewegen",
+        "bevordering",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/bewegen-actief-verkeer/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/bewegen-actief-verkeer/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/bewegen-actief-verkeer/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/bewegen-actief-verkeer/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/bewegen-actief-verkeer/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Bewegen \u2013 actief verkeer",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid",
+      "name": "Bewegen \u2013 beweegvriendelijkheid",
+      "abstract": "GGO-score voor beweegvriendelijkheid.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "bewegen",
+        "bevordering",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/bewegen-beweegvriendelijkheid/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/bewegen-beweegvriendelijkheid/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Bewegen \u2013 beweegvriendelijkheid",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+      "name": "Externe veiligheid \u2013 plaatsgebonden risico",
+      "abstract": "GGO-score voor plaatsgebonden risico.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "externe-veiligheid",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/externe-veiligheid-plaatsgebonden-risico/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/externe-veiligheid-plaatsgebonden-risico/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Externe veiligheid \u2013 plaatsgebonden risico",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-industrie",
+      "name": "Geluid \u2013 industrie",
+      "abstract": "GGO-score voor geluidbelasting door industrie.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "geluid",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-industrie/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-industrie/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/geluid-industrie/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-industrie/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-industrie/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-industrie"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-industrie",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geluid \u2013 industrie",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-luchtvaart",
+      "name": "Geluid \u2013 luchtvaart",
+      "abstract": "GGO-score voor geluidbelasting door luchtvaart.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "geluid",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-luchtvaart/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-luchtvaart/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/geluid-luchtvaart/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-luchtvaart/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-luchtvaart/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-luchtvaart"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-luchtvaart",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geluid \u2013 luchtvaart",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer",
+      "name": "Geluid \u2013 spoorwegverkeer",
+      "abstract": "GGO-score voor geluidbelasting door spoorwegverkeer.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "geluid",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-spoorwegverkeer/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-spoorwegverkeer/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geluid \u2013 spoorwegverkeer",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+      "name": "Geluid \u2013 wegverkeer",
+      "abstract": "GGO-score voor geluidbelasting door wegverkeer.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "geluid",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-wegverkeer/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-wegverkeer/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/geluid-wegverkeer/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-wegverkeer/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-wegverkeer/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-wegverkeer"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geluid \u2013 wegverkeer",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-windturbines",
+      "name": "Geluid \u2013 windturbines",
+      "abstract": "GGO-score voor geluidbelasting door windturbines.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "geluid",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-windturbines/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geluid-windturbines/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/geluid-windturbines/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-windturbines/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-windturbines/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-windturbines"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-windturbines",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geluid \u2013 windturbines",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geur-bedrijven",
+      "name": "Geurhinder \u2013 bedrijven",
+      "abstract": "GGO-score voor geurhinder door bedrijven.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "geur",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-bedrijven/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-bedrijven/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/geur-bedrijven/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-bedrijven/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geur-bedrijven/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-bedrijven"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geur-bedrijven",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geurhinder \u2013 bedrijven",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geur-biovergisting",
+      "name": "Geurhinder \u2013 biovergisting",
+      "abstract": "GGO-score voor geurhinder door biovergisting.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "geur",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-biovergisting/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-biovergisting/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/geur-biovergisting/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-biovergisting/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geur-biovergisting/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-biovergisting"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geur-biovergisting",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geurhinder \u2013 biovergisting",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.geur-veehouderijen",
+      "name": "Geurhinder \u2013 veehouderijen",
+      "abstract": "GGO-score voor geurhinder door veehouderijen.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "geur",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-veehouderijen/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/geur-veehouderijen/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/geur-veehouderijen/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-veehouderijen/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geur-veehouderijen/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-veehouderijen"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geur-veehouderijen",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Geurhinder \u2013 veehouderijen",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.groen-openbaar-groen",
+      "name": "Groen en gezondheid \u2013 openbaar groen",
+      "abstract": "GGO-score voor openbaar groen in het gebied.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "groen-en-gezondheid",
+        "bevordering",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/groen-openbaar-groen/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/groen-openbaar-groen/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/groen-openbaar-groen/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/groen-openbaar-groen/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/groen-openbaar-groen/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.groen-openbaar-groen"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.groen-openbaar-groen",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Groen en gezondheid \u2013 openbaar groen",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress",
+      "name": "Klimaatadaptatie \u2013 hittestress",
+      "abstract": "GGO-score voor hittestress.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "klimaatadaptatie",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/klimaatadaptatie-hittestress/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/klimaatadaptatie-hittestress/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Klimaatadaptatie \u2013 hittestress",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2",
+      "name": "Luchtkwaliteit \u2013 NO\u2082",
+      "abstract": "GGO-score voor stikstofdioxide (NO\u2082).",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "lucht",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-no2/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-no2/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-no2/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/luchtkwaliteit-no2/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-no2/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Luchtkwaliteit \u2013 NO\u2082",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10",
+      "name": "Luchtkwaliteit \u2013 PM10",
+      "abstract": "GGO-score voor fijnstof PM10.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "lucht",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm10/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm10/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Luchtkwaliteit \u2013 PM10",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    },
+    {
+      "itemIdentifier": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25",
+      "name": "Luchtkwaliteit \u2013 PM2,5",
+      "abstract": "GGO-score voor fijnstof PM2,5.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-02T14:17:08Z",
+      "itemClass": "schema",
+      "version": "0.1",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "score",
+        "lucht",
+        "bescherming",
+        "utrecht"
+      ],
+      "isProfileOf": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "shaclShapes": null,
+      "dependsOn": [
+        "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+      ],
+      "schema": [
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/schema.yaml",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/yaml",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        },
+        {
+          "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/schema.json",
+          "prof:hasRole": "role:schema",
+          "dct:format": "application/json",
+          "dct:conformsTo": "https://json-schema.org/draft/2020-12/schema"
+        }
+      ],
+      "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm25/schema.yaml",
+      "ldContext": {
+        "prof:hasArtifact": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/context.jsonld",
+        "prof:hasRole": "role:mapping",
+        "dct:format": "application/ld+json",
+        "dct:conformsTo": "https://www.w3.org/TR/json-ld11/"
+      },
+      "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/resolvedProperties.json",
+      "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm25/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25"
+        }
+      },
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25",
+      "@type": [
+        "bblocks:Schema",
+        "skos:Concept",
+        "dcat:Dataset",
+        "bblocks:BBlock"
+      ],
+      "skos:prefLabel": "Luchtkwaliteit \u2013 PM2,5",
+      "openAPIDocument": null,
+      "ontology": null,
+      "isDescribedBy": null,
+      "skos:topConceptOf": {
+        "@id": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/"
+      }
+    }
+  ],
+  "skos:hasTopConcept": [
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.core.alert-result"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.core.score-result"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.groen-openbaar-groen"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-industrie"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-luchtvaart"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-wegverkeer"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geluid-windturbines"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geur-bedrijven"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geur-biovergisting"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.geur-veehouderijen"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.groen-openbaar-groen"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10"
+    },
+    {
+      "@id": "bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25"
+    }
+  ]
+}

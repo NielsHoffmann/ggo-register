@@ -1,0 +1,227 @@
+{
+  "x-defs": {
+    "nl.provincie-utrecht.ggo.core.score-result": {
+      "title": "GGO-score-resultaat",
+      "description": "Resultaat van \u00e9\u00e9n GGO-score-indicator voor \u00e9\u00e9n plangebied. Scores worden per indicator bepaald; er is geen totaalscore over indicatoren.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "indicator",
+        "resultType",
+        "theme",
+        "healthFunction",
+        "projectAreaId",
+        "areaType",
+        "score",
+        "qualityLevel",
+        "calculatedAt",
+        "method"
+      ],
+      "properties": {
+        "indicator": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Volledige identifier van het indicatorspecifieke OGC Block.",
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#indicator"
+        },
+        "resultType": {
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#resultType",
+          "enum": [
+            "score"
+          ]
+        },
+        "theme": {
+          "type": "string",
+          "minLength": 1,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#theme"
+        },
+        "healthFunction": {
+          "enum": [
+            "bescherming",
+            "bevordering"
+          ],
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#healthFunction"
+        },
+        "projectAreaId": {
+          "type": "string",
+          "minLength": 1,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId"
+        },
+        "areaType": {
+          "type": "string",
+          "enum": [
+            "centrum-stedelijk",
+            "buiten-centrum",
+            "groenstedelijk",
+            "centrum-dorps",
+            "industrie",
+            "bedrijven",
+            "kantoren-en-publiek-intensieve-voorzieningen",
+            "landelijk-gebied-stedelijk-uitloopgebied",
+            "landelijk-gebied-agrarisch",
+            "landelijk-gebied-verweving-van-functies",
+            "landelijk-gebied-hoofdfunctie-natuur"
+          ],
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#areaType"
+        },
+        "scenario": {
+          "type": "string",
+          "description": "Bijvoorbeeld uitgangssituatie, planvariant A of voorkeursalternatief.",
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#scenario"
+        },
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#score"
+        },
+        "qualityLevel": {
+          "enum": [
+            "onder-minimum",
+            "minimum",
+            "tussen-minimum-en-basis",
+            "basis",
+            "tussen-basis-en-optimum",
+            "optimum"
+          ],
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#qualityLevel"
+        },
+        "calculatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt"
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#method"
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "metric"
+            ],
+            "properties": {
+              "metric": {
+                "type": "string"
+              },
+              "value": {
+                "oneOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "integer"
+                  },
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "boolean"
+                  }
+                ]
+              },
+              "unit": {
+                "type": "string"
+              },
+              "class": {
+                "type": "string"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "percentage": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              }
+            }
+          },
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#observations"
+        },
+        "sourceData": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title"
+            ],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "uri": {
+                "type": "string",
+                "format": "uri"
+              },
+              "version": {
+                "type": "string"
+              },
+              "retrievedAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          },
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#sourceData"
+        },
+        "remarks": {
+          "type": "string",
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#remarks"
+        }
+      },
+      "x-bblocks-metadata": {
+        "itemIdentifier": "nl.provincie-utrecht.ggo.core.score-result",
+        "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
+        "version": "0.1",
+        "dateOfLastChange": "2026-12-04"
+      },
+      "x-schema-source": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.json",
+      "x-schema-version": "https://json-schema.org/draft/2020-12/schema"
+    }
+  },
+  "title": "Geluid \u2013 wegverkeer",
+  "description": "Drukt de kwaliteit uit van geluidbelasting op woningen binnen het plangebied als gevolg van wegverkeer.",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/schema-oas3.0.json#/x-defs/nl.provincie-utrecht.ggo.core.score-result"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "enum": [
+            "nl.provincie-utrecht.ggo.score.geluid-wegverkeer"
+          ]
+        },
+        "resultType": {
+          "enum": [
+            "score"
+          ]
+        },
+        "theme": {
+          "enum": [
+            "geluid"
+          ]
+        },
+        "healthFunction": {
+          "enum": [
+            "bescherming"
+          ]
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+    "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-12-04"
+  },
+  "x-schema-version": "https://json-schema.org/draft/2020-12/schema"
+}

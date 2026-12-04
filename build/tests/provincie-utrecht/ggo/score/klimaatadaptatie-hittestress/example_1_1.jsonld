@@ -1,0 +1,14 @@
+{
+  "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/context.jsonld",
+  "indicator": "nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress",
+  "resultType": "score",
+  "theme": "klimaatadaptatie",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Klimaatadaptatie \u2013 hittestress; vervang door de vastgestelde GGO-rekenformule."
+}

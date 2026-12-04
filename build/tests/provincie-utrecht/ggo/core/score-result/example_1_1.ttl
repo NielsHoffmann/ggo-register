@@ -1,0 +1,15 @@
+@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] ns1:areaType "buiten-centrum" ;
+    ns1:calculatedAt "2026-12-02T14:17:08Z" ;
+    ns1:healthFunction "bescherming" ;
+    ns1:indicator "nl.provincie-utrecht.ggo.score.geluid-wegverkeer" ;
+    ns1:method "Fictieve voorbeeldberekening; vervang door de vastgestelde GGO-rekenformule." ;
+    ns1:projectAreaId "voorbeeld-plangebied" ;
+    ns1:qualityLevel "basis" ;
+    ns1:resultType "score" ;
+    ns1:scenario "voorbeeldvariant" ;
+    ns1:score 8 ;
+    ns1:theme "geluid" .
+

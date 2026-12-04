@@ -1,0 +1,14 @@
+{
+  "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/context.jsonld",
+  "indicator": "nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken",
+  "resultType": "alert",
+  "theme": "klimaatadaptatie",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "active": true,
+  "evaluatedAt": "2026-12-02T14:17:08Z",
+  "alertRule": "Fictieve regel voor Klimaatadaptatie \u2013 hittestress (PET en koele plekken); vervang door de vastgestelde GGO-alertregel.",
+  "message": "Voorbeeldalert voor Klimaatadaptatie \u2013 hittestress (PET en koele plekken): voer een inhoudelijke en, waar relevant, juridische beoordeling uit."
+}

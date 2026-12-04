@@ -1,0 +1,68 @@
+
+
+{
+  "itemIdentifier": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25",
+  "name": "Luchtkwaliteit \u2013 PM2,5",
+  "abstract": "GGO-score voor fijnstof PM2,5.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-02T14:17:08Z",
+  "itemClass": "schema",
+  "version": "0.1",
+  "dateOfLastChange": "2026-12-04",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "score",
+    "lucht",
+    "bescherming",
+    "utrecht"
+  ],
+  "isProfileOf": [
+    "nl.provincie-utrecht.ggo.core.score-result"
+  ],
+  "shaclShapes": {},
+  "dependsOn": [
+    "nl.provincie-utrecht.ggo.core.score-result"
+  ],
+  "schema": {
+    "application/yaml": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/schema.yaml",
+    "application/json": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/schema.json"
+  },
+  "sourceSchema": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm25/schema.yaml",
+  "ldContext": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/context.jsonld",
+  "resolvedSchemaProperties": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/resolvedProperties.json",
+  "sourceFiles": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm25/",
+  "validationPassed": true,
+  "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/",
+  "description": "# Luchtkwaliteit \u2013 PM2,5\n\n**Type:** score-indicator  \n**Thema:** lucht  \n**Functie:** bescherming\n\nDrukt de luchtkwaliteit uit aan de hand van PM2,5-concentratieklassen en de daaraan blootgestelde woningen of populatie.\n\nDit blok profileert `nl.provincie-utrecht.ggo.core.score-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De Utrechtse kwaliteitsniveaus 6, 8 en 10 zijn richtinggevend; indicatorspecifieke drempels en rekenformules moeten inhoudelijk worden vastgesteld.\n\nBronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).\n",
+  "examples": [
+    {
+      "title": "Fictief resultaat: Luchtkwaliteit \u2013 PM2,5",
+      "content": "Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode door projectspecifieke GGO-resultaten.",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/score/luchtkwaliteit-pm25/example.json",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/example_1_1.json",
+          "sizeBytes": 455,
+          "code": "{\n  \"indicator\": \"nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25\",\n  \"resultType\": \"score\",\n  \"theme\": \"lucht\",\n  \"healthFunction\": \"bescherming\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"voorbeeldvariant\",\n  \"score\": 8,\n  \"qualityLevel\": \"basis\",\n  \"calculatedAt\": \"2026-12-02T14:17:08Z\",\n  \"method\": \"Fictief voorbeeld voor Luchtkwaliteit \u2013 PM2,5; vervang door de vastgestelde GGO-rekenformule.\"\n}\n"
+        },
+        {
+          "language": "jsonld",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/example_1_1.jsonld",
+          "sizeBytes": 621,
+          "code": "{\n  \"@context\": \"https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/context.jsonld\",\n  \"indicator\": \"nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25\",\n  \"resultType\": \"score\",\n  \"theme\": \"lucht\",\n  \"healthFunction\": \"bescherming\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"voorbeeldvariant\",\n  \"score\": 8,\n  \"qualityLevel\": \"basis\",\n  \"calculatedAt\": \"2026-12-02T14:17:08Z\",\n  \"method\": \"Fictief voorbeeld voor Luchtkwaliteit \\u2013 PM2,5; vervang door de vastgestelde GGO-rekenformule.\"\n}"
+        },
+        {
+          "language": "ttl",
+          "url": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/example_1_1.ttl",
+          "sizeBytes": 608,
+          "code": "@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] ns1:areaType \"buiten-centrum\" ;\n    ns1:calculatedAt \"2026-12-02T14:17:08Z\" ;\n    ns1:healthFunction \"bescherming\" ;\n    ns1:indicator \"nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25\" ;\n    ns1:method \"Fictief voorbeeld voor Luchtkwaliteit \u2013 PM2,5; vervang door de vastgestelde GGO-rekenformule.\" ;\n    ns1:projectAreaId \"voorbeeld-plangebied\" ;\n    ns1:qualityLevel \"basis\" ;\n    ns1:resultType \"score\" ;\n    ns1:scenario \"voorbeeldvariant\" ;\n    ns1:score 8 ;\n    ns1:theme \"lucht\" .\n\n"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: \"Luchtkwaliteit \\u2013 PM2,5\"\ndescription: Drukt de luchtkwaliteit uit aan de hand van PM2,5-concentratieklassen\n  en de daaraan blootgestelde woningen of populatie.\nallOf:\n- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.yaml\n- type: object\n  properties:\n    indicator:\n      const: nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25\n    resultType:\n      const: score\n    theme:\n      const: lucht\n    healthFunction:\n      const: bescherming\nx-bblocks-metadata:\n  itemIdentifier: nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25\n  register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-04'\n",
+  "gitRepository": "https://github.com/NielsHoffmann/ggo-register",
+  "gitPath": "_sources/score/luchtkwaliteit-pm25"
+}

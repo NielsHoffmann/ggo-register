@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Straling \u2013 hoogspanningslijnen",
+  "description": "Signaleert overlap van het plangebied met een contour of zone voor elektromagnetische straling rond hoogspanningslijnen.",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen"
+        },
+        "resultType": {
+          "const": "alert"
+        },
+        "theme": {
+          "const": "straling"
+        },
+        "healthFunction": {
+          "const": "bescherming"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen",
+    "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

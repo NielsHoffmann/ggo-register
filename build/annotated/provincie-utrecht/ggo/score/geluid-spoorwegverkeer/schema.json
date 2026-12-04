@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Geluid \u2013 spoorwegverkeer",
+  "description": "Drukt de kwaliteit uit van geluidbelasting op woningen binnen het plangebied als gevolg van spoorwegverkeer.",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer"
+        },
+        "resultType": {
+          "const": "score"
+        },
+        "theme": {
+          "const": "geluid"
+        },
+        "healthFunction": {
+          "const": "bescherming"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer",
+    "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

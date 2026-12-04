@@ -1,0 +1,21 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Drinkwater \u2013 bescherming drinkwaterwinning"
+description: Signaleert overlap met gebieden of zones voor de bescherming van drinkwaterwinning
+  en grondwatervoorraden.
+allOf:
+- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning
+    resultType:
+      const: alert
+    theme:
+      const: drinkwater
+    healthFunction:
+      const: omgevingsverordening
+x-bblocks-metadata:
+  itemIdentifier: nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning
+  register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'

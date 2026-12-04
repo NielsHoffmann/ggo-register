@@ -1,0 +1,14 @@
+{
+  "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/context.jsonld",
+  "indicator": "nl.provincie-utrecht.ggo.score.geluid-wegverkeer",
+  "resultType": "score",
+  "theme": "geluid",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Geluid \u2013 wegverkeer; vervang door de vastgestelde GGO-rekenformule."
+}

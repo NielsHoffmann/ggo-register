@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Geurhinder \u2013 biovergisting",
+  "description": "Drukt de kwaliteit uit van geurhinder binnen het plangebied als gevolg van biovergisting.",
+  "allOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "nl.provincie-utrecht.ggo.score.geur-biovergisting"
+        },
+        "resultType": {
+          "const": "score"
+        },
+        "theme": {
+          "const": "geur"
+        },
+        "healthFunction": {
+          "const": "bescherming"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "nl.provincie-utrecht.ggo.score.geur-biovergisting",
+    "register": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

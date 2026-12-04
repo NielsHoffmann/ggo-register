@@ -1,0 +1,151 @@
+
+# Luchtkwaliteit – PM10 (Schema)
+
+`nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10` *v0.1*
+
+GGO-score voor fijnstof PM10.
+
+[*Status*](http://www.opengis.net/def/status): Under development
+
+## Description
+
+# Luchtkwaliteit – PM10
+
+**Type:** score-indicator  
+**Thema:** lucht  
+**Functie:** bescherming
+
+Drukt de luchtkwaliteit uit aan de hand van PM10-concentratieklassen en de daaraan blootgestelde woningen of populatie.
+
+Dit blok profileert `nl.provincie-utrecht.ggo.core.score-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De Utrechtse kwaliteitsniveaus 6, 8 en 10 zijn richtinggevend; indicatorspecifieke drempels en rekenformules moeten inhoudelijk worden vastgesteld.
+
+Bronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
+
+## Examples
+
+### Fictief resultaat: Luchtkwaliteit – PM10
+Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode door projectspecifieke GGO-resultaten.
+#### json
+```json
+{
+  "indicator": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10",
+  "resultType": "score",
+  "theme": "lucht",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Luchtkwaliteit – PM10; vervang door de vastgestelde GGO-rekenformule."
+}
+
+```
+
+#### jsonld
+```jsonld
+{
+  "@context": "https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/context.jsonld",
+  "indicator": "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10",
+  "resultType": "score",
+  "theme": "lucht",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Luchtkwaliteit \u2013 PM10; vervang door de vastgestelde GGO-rekenformule."
+}
+```
+
+#### ttl
+```ttl
+@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] ns1:areaType "buiten-centrum" ;
+    ns1:calculatedAt "2026-12-02T14:17:08Z" ;
+    ns1:healthFunction "bescherming" ;
+    ns1:indicator "nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10" ;
+    ns1:method "Fictief voorbeeld voor Luchtkwaliteit – PM10; vervang door de vastgestelde GGO-rekenformule." ;
+    ns1:projectAreaId "voorbeeld-plangebied" ;
+    ns1:qualityLevel "basis" ;
+    ns1:resultType "score" ;
+    ns1:scenario "voorbeeldvariant" ;
+    ns1:score 8 ;
+    ns1:theme "lucht" .
+
+
+```
+
+## Schema
+
+```yaml
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Luchtkwaliteit \u2013 PM10"
+description: Drukt de luchtkwaliteit uit aan de hand van PM10-concentratieklassen
+  en de daaraan blootgestelde woningen of populatie.
+allOf:
+- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10
+    resultType:
+      const: score
+    theme:
+      const: lucht
+    healthFunction:
+      const: bescherming
+x-bblocks-metadata:
+  itemIdentifier: nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10
+  register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'
+
+```
+
+Links to the schema:
+
+* YAML version: [schema.yaml](https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/schema.json)
+* JSON version: [schema.json](https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/schema.yaml)
+
+
+# JSON-LD Context
+
+```jsonld
+{
+  "@context": {
+    "indicator": "https://data.provincie-utrecht.nl/def/ggo#indicator",
+    "resultType": "https://data.provincie-utrecht.nl/def/ggo#resultType",
+    "theme": "https://data.provincie-utrecht.nl/def/ggo#theme",
+    "healthFunction": "https://data.provincie-utrecht.nl/def/ggo#healthFunction",
+    "projectAreaId": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId",
+    "areaType": "https://data.provincie-utrecht.nl/def/ggo#areaType",
+    "scenario": "https://data.provincie-utrecht.nl/def/ggo#scenario",
+    "score": "https://data.provincie-utrecht.nl/def/ggo#score",
+    "qualityLevel": "https://data.provincie-utrecht.nl/def/ggo#qualityLevel",
+    "calculatedAt": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt",
+    "method": "https://data.provincie-utrecht.nl/def/ggo#method",
+    "observations": "https://data.provincie-utrecht.nl/def/ggo#observations",
+    "sourceData": "https://data.provincie-utrecht.nl/def/ggo#sourceData",
+    "remarks": "https://data.provincie-utrecht.nl/def/ggo#remarks",
+    "@version": 1.1
+  }
+}
+```
+
+You can find the full JSON-LD context here:
+[context.jsonld](https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/context.jsonld)
+
+
+# For developers
+
+The source code for this Building Block can be found in the following repository:
+
+* URL: [https://github.com/NielsHoffmann/ggo-register](https://github.com/NielsHoffmann/ggo-register)
+* Path: `_sources/score/luchtkwaliteit-pm10`
+

@@ -1,0 +1,21 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Groen en gezondheid \u2013 openbaar groen"
+description: Signaleert dat openbaar groen binnen het plangebied aandacht vereist
+  naast de berekende groenscore.
+allOf:
+- $ref: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: nl.provincie-utrecht.ggo.alert.groen-openbaar-groen
+    resultType:
+      const: alert
+    theme:
+      const: groen-en-gezondheid
+    healthFunction:
+      const: bevordering
+x-bblocks-metadata:
+  itemIdentifier: nl.provincie-utrecht.ggo.alert.groen-openbaar-groen
+  register: https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2026-12-04'

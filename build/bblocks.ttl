@@ -1,0 +1,1454 @@
+@prefix bblocks: <https://www.opengis.net/def/bblocks/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iana: <http://www.iana.org/assignments/> .
+@prefix linkrel: <http://www.iana.org/assignments/relation/> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prof: <http://www.w3.org/ns/dx/prof/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix role: <http://www.w3.org/ns/dx/prof/role/> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Drinkwater – bescherming drinkwaterwinning" ;
+    dct:abstract "Ruimtelijke GGO-alert voor bescherming van drinkwaterwinning."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Drinkwater – bescherming drinkwaterwinning" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "drinkwater",
+        "ggo",
+        "omgevingsverordening",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/drinkwater-bescherming-winning/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Ecologie – natuurgebieden" ;
+    dct:abstract "Ruimtelijke GGO-alert voor natuurgebieden."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Ecologie – natuurgebieden" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "ecologie",
+        "ggo",
+        "omgevingsverordening",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/ecologie-natuurgebieden/schema.json> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Erfgoed – cultureel erfgoed" ;
+    dct:abstract "Ruimtelijke GGO-alert voor cultureel erfgoed."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Erfgoed – cultureel erfgoed" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "erfgoed",
+        "ggo",
+        "omgevingsverordening",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-cultureel-erfgoed/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Erfgoed – werelderfgoed" ;
+    dct:abstract "Ruimtelijke GGO-alert voor werelderfgoed."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Erfgoed – werelderfgoed" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "erfgoed",
+        "ggo",
+        "omgevingsverordening",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/erfgoed-werelderfgoed/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Externe veiligheid – risico- en aandachtsgebieden" ;
+    dct:abstract "GGO-alert voor risico- en aandachtsgebieden."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Externe veiligheid – risico- en aandachtsgebieden" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "bescherming",
+        "externe-veiligheid",
+        "ggo",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/externe-veiligheid-risico-en-aandachtsgebieden/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geluid – stiltegebieden" ;
+    dct:abstract "GGO-alert voor stiltegebieden."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/geluid-stiltegebieden/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/geluid-stiltegebieden/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geluid – stiltegebieden" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "bescherming",
+        "geluid",
+        "ggo",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/geluid-stiltegebieden/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.groen-openbaar-groen> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Groen en gezondheid – openbaar groen" ;
+    dct:abstract "GGO-alert voor openbaar groen in het gebied."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/groen-openbaar-groen/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.groen-openbaar-groen> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/groen-openbaar-groen/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Groen en gezondheid – openbaar groen" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "bevordering",
+        "ggo",
+        "groen-en-gezondheid",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/groen-openbaar-groen/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Klimaatadaptatie – hittestress (PET en koele plekken)" ;
+    dct:abstract "GGO-alert voor PET-hittestress en koele plekken."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Klimaatadaptatie – hittestress (PET en koele plekken)" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "bescherming",
+        "ggo",
+        "klimaatadaptatie",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-hittestress-pet-koele-plekken/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Klimaatadaptatie – waterveiligheid" ;
+    dct:abstract "GGO-alert voor waterveiligheid."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Klimaatadaptatie – waterveiligheid" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "bescherming",
+        "ggo",
+        "klimaatadaptatie",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/klimaatadaptatie-waterveiligheid/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Recreatie – recreatiegebieden" ;
+    dct:abstract "Ruimtelijke GGO-alert voor recreatiegebieden."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Recreatie – recreatiegebieden" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "ggo",
+        "omgevingsverordening",
+        "recreatie",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/recreatie-recreatiegebieden/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Straling – hoogspanningslijnen" ;
+    dct:abstract "GGO-alert voor elektromagnetische straling bij hoogspanningslijnen."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Straling – hoogspanningslijnen" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "bescherming",
+        "ggo",
+        "straling",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/straling-hoogspanningslijnen/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Woningbouw – bouwen buiten stedelijk gebied" ;
+    dct:abstract "Ruimtelijke GGO-alert voor bouwen buiten stedelijk gebied."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Woningbouw – bouwen buiten stedelijk gebied" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "ggo",
+        "omgevingsverordening",
+        "utrecht",
+        "woningbouw" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-bouwen-buiten-stedelijk-gebied/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Woningbouw – grens stedelijk gebied" ;
+    dct:abstract "Ruimtelijke GGO-alert voor de grens van stedelijk gebied."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Woningbouw – grens stedelijk gebied" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "ggo",
+        "omgevingsverordening",
+        "utrecht",
+        "woningbouw" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/alert/woningbouw-grens-stedelijk-gebied/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.alert-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Bewegen – actief verkeer" ;
+    dct:abstract "GGO-score voor actief verkeer."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/bewegen-actief-verkeer/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/bewegen-actief-verkeer/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Bewegen – actief verkeer" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bevordering",
+        "bewegen",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-actief-verkeer/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Bewegen – beweegvriendelijkheid" ;
+    dct:abstract "GGO-score voor beweegvriendelijkheid."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Bewegen – beweegvriendelijkheid" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bevordering",
+        "bewegen",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/bewegen-beweegvriendelijkheid/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Externe veiligheid – plaatsgebonden risico" ;
+    dct:abstract "GGO-score voor plaatsgebonden risico."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Externe veiligheid – plaatsgebonden risico" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "externe-veiligheid",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/externe-veiligheid-plaatsgebonden-risico/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.geluid-industrie> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geluid – industrie" ;
+    dct:abstract "GGO-score voor geluidbelasting door industrie."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-industrie> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-industrie/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-industrie/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geluid – industrie" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "geluid",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-industrie/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.geluid-luchtvaart> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geluid – luchtvaart" ;
+    dct:abstract "GGO-score voor geluidbelasting door luchtvaart."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-luchtvaart/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-luchtvaart> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-luchtvaart/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geluid – luchtvaart" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "geluid",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-luchtvaart/schema.json> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geluid – spoorwegverkeer" ;
+    dct:abstract "GGO-score voor geluidbelasting door spoorwegverkeer."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geluid – spoorwegverkeer" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "geluid",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-spoorwegverkeer/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.geluid-wegverkeer> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geluid – wegverkeer" ;
+    dct:abstract "GGO-score voor geluidbelasting door wegverkeer."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-wegverkeer> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-wegverkeer/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-wegverkeer/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geluid – wegverkeer" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "geluid",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-wegverkeer/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.geluid-windturbines> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geluid – windturbines" ;
+    dct:abstract "GGO-score voor geluidbelasting door windturbines."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geluid-windturbines/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geluid-windturbines> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geluid-windturbines/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geluid – windturbines" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "geluid",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geluid-windturbines/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.geur-bedrijven> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geurhinder – bedrijven" ;
+    dct:abstract "GGO-score voor geurhinder door bedrijven."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-bedrijven> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-bedrijven/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geur-bedrijven/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geurhinder – bedrijven" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "geur",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-bedrijven/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.geur-biovergisting> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geurhinder – biovergisting" ;
+    dct:abstract "GGO-score voor geurhinder door biovergisting."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geur-biovergisting/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-biovergisting> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-biovergisting/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geurhinder – biovergisting" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "geur",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-biovergisting/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.geur-veehouderijen> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Geurhinder – veehouderijen" ;
+    dct:abstract "GGO-score voor geurhinder door veehouderijen."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/geur-veehouderijen/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.geur-veehouderijen> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/geur-veehouderijen/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Geurhinder – veehouderijen" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "geur",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/geur-veehouderijen/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.groen-openbaar-groen> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Groen en gezondheid – openbaar groen" ;
+    dct:abstract "GGO-score voor openbaar groen in het gebied."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.groen-openbaar-groen> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/groen-openbaar-groen/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/groen-openbaar-groen/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Groen en gezondheid – openbaar groen" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bevordering",
+        "ggo",
+        "groen-en-gezondheid",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/context.jsonld> ;
+            prof:hasRole role:mapping ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/groen-openbaar-groen/schema.yaml> ;
+            prof:hasRole role:schema ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Klimaatadaptatie – hittestress" ;
+    dct:abstract "GGO-score voor hittestress."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Klimaatadaptatie – hittestress" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "ggo",
+        "klimaatadaptatie",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/klimaatadaptatie-hittestress/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Luchtkwaliteit – NO₂" ;
+    dct:abstract "GGO-score voor stikstofdioxide (NO₂)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-no2/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/luchtkwaliteit-no2/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Luchtkwaliteit – NO₂" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "ggo",
+        "lucht",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-no2/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Luchtkwaliteit – PM10" ;
+    dct:abstract "GGO-score voor fijnstof PM10."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Luchtkwaliteit – PM10" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "ggo",
+        "lucht",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm10/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "Luchtkwaliteit – PM2,5" ;
+    dct:abstract "GGO-score voor fijnstof PM2,5."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "Luchtkwaliteit – PM2,5" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "bescherming",
+        "ggo",
+        "lucht",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/score/luchtkwaliteit-pm25/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    prof:isProfileOf <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:dependsOn <bblocks://nl.provincie-utrecht.ggo.core.score-result> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/bblocks.ttl> a prov:Entity ;
+    dct:format "text/turtle" ;
+    prov:wasAttributedTo _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ;
+    prov:wasGeneratedBy [ a prov:Activity ;
+            prov:endedAtTime "2026-12-04T10:20:13.000790"^^xsd:dateTime ;
+            prov:startedAtTime "2026-12-04T10:20:12.721125"^^xsd:dateTime ;
+            prov:used [ a prov:Entity ;
+                    dct:format "application/yaml" ;
+                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
+                [ a prov:Entity ;
+                    dct:format "application/json" ;
+                    dct:hasVersion "git:591eaf93626e82bb37e18f70700609777017c3fd" ;
+                    rdfs:seeAlso <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json> ] ;
+            prov:wasAssociatedWith _:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c ] .
+
+<bblocks://nl.provincie-utrecht.ggo.core.alert-result> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "GGO-alert-resultaat" ;
+    dct:abstract "Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/core/alert-result/index.json> ],
+        [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.core.alert-result> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/core/alert-result/index.md> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "GGO-alert-resultaat" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "alert",
+        "gebiedsontwikkeling",
+        "ggo",
+        "signalering",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/alert-result/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/alert-result/context.jsonld> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<bblocks://nl.provincie-utrecht.ggo.core.score-result> a skos:Concept,
+        dcat:Dataset,
+        bblocks:BBlock,
+        bblocks:Schema ;
+    rdfs:label "GGO-score-resultaat" ;
+    dct:abstract "Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor één indicator en één plangebied."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:created "2026-12-02T14:17:08+00:00"^^xsd:dateTime ;
+    dct:description [ dct:format "text/html" ;
+            dct:identifier "bblocks-viewer" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/bblock/nl.provincie-utrecht.ggo.core.score-result> ],
+        [ dct:format "text/markdown" ;
+            dct:identifier "markdown" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/markdown/provincie-utrecht/ggo/core/score-result/index.md> ],
+        [ dct:format "application/json" ;
+            dct:identifier "json-full" ;
+            rdfs:isDefinedBy <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/generateddocs/json-full/provincie-utrecht/ggo/core/score-result/index.json> ] ;
+    dct:hasVersion "0.1" ;
+    dct:modified "2026-12-04"^^xsd:date ;
+    skos:inScheme <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    skos:prefLabel "GGO-score-resultaat" ;
+    skos:topConceptOf <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    dcat:keyword "gebiedsontwikkeling",
+        "gezondheid",
+        "ggo",
+        "score",
+        "utrecht" ;
+    prof:hasResource [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.json> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://json-schema.org/draft/2020-12/schema> ;
+            dct:format "application/yaml" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/schema.yaml> ;
+            prof:hasRole role:schema ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/annotated/provincie-utrecht/ggo/core/score-result/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
+    bblocks:hasSourceJsonLdContext <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/_sources/core/score-result/context.jsonld> ;
+    bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
+    bblocks:status <http://www.opengis.net/def/status/under-development> ;
+    bblocks:validationPassed true .
+
+<https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> a skos:ConceptScheme,
+        dcat:Catalog,
+        bblocks:BBlocksRegister ;
+    rdfs:label "Building Blocks - GGO-indicatoren Provincie Utrecht" ;
+    dct:abstract "OGC Building Blocks voor score- en alertindicatoren uit de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO)."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:description "Starterregister met twee generieke resultaatmodellen en indicatorspecifieke profielen. Drempels, rekenformules, bronlagen en juridische verwijzingen moeten vóór productie inhoudelijk worden vastgesteld en beheerd."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
+    dct:modified "2026-12-04T10:20:02.854215"^^xsd:dateTime ;
+    owl:imports <https://opengeospatial.github.io/bblocks/register.json> ;
+    skos:hasTopConcept <bblocks://nl.provincie-utrecht.ggo.alert.drinkwater-bescherming-winning>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.ecologie-natuurgebieden>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-cultureel-erfgoed>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.erfgoed-werelderfgoed>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.geluid-stiltegebieden>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.groen-openbaar-groen>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.klimaatadaptatie-waterveiligheid>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.recreatie-recreatiegebieden>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.straling-hoogspanningslijnen>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied>,
+        <bblocks://nl.provincie-utrecht.ggo.alert.woningbouw-grens-stedelijk-gebied>,
+        <bblocks://nl.provincie-utrecht.ggo.core.alert-result>,
+        <bblocks://nl.provincie-utrecht.ggo.core.score-result>,
+        <bblocks://nl.provincie-utrecht.ggo.score.bewegen-actief-verkeer>,
+        <bblocks://nl.provincie-utrecht.ggo.score.bewegen-beweegvriendelijkheid>,
+        <bblocks://nl.provincie-utrecht.ggo.score.externe-veiligheid-plaatsgebonden-risico>,
+        <bblocks://nl.provincie-utrecht.ggo.score.geluid-industrie>,
+        <bblocks://nl.provincie-utrecht.ggo.score.geluid-luchtvaart>,
+        <bblocks://nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer>,
+        <bblocks://nl.provincie-utrecht.ggo.score.geluid-wegverkeer>,
+        <bblocks://nl.provincie-utrecht.ggo.score.geluid-windturbines>,
+        <bblocks://nl.provincie-utrecht.ggo.score.geur-bedrijven>,
+        <bblocks://nl.provincie-utrecht.ggo.score.geur-biovergisting>,
+        <bblocks://nl.provincie-utrecht.ggo.score.geur-veehouderijen>,
+        <bblocks://nl.provincie-utrecht.ggo.score.groen-openbaar-groen>,
+        <bblocks://nl.provincie-utrecht.ggo.score.klimaatadaptatie-hittestress>,
+        <bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-no2>,
+        <bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm10>,
+        <bblocks://nl.provincie-utrecht.ggo.score.luchtkwaliteit-pm25> ;
+    skos:prefLabel "Building Blocks - GGO-indicatoren Provincie Utrecht" ;
+    prof:hasResource [ rdfs:label "This Building Blocks Register in JSON format" ;
+            dct:type "application/json" ;
+            iana:relation linkrel:self ;
+            oa:hasTarget <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/register.json> ],
+        [ rdfs:label "This Building Blocks Register in RDF Turtle format" ;
+            dct:type "text/turtle" ;
+            iana:relation linkrel:self ;
+            oa:hasTarget <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/bblocks.ttl> ],
+        [ rdfs:label "This Building Blocks Register in JSON-LD format" ;
+            dct:type "application/ld+json" ;
+            iana:relation linkrel:self ;
+            oa:hasTarget <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/bblocks.jsonld> ] ;
+    foaf:homepage <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/> ;
+    bblocks:hasValidationReport <https://raw.githubusercontent.com/NielsHoffmann/ggo-register/master/build/tests/report.html> .
+
+_:cb17caf309480aef05445dd7a46743acf217e15b3127bcd675b9d6d47f4e1a1c58c a prov:Agent,
+        schema:SoftwareApplication ;
+    rdfs:label "OGC-NA tools" ;
+    dct:hasVersion "0.6.2" ;
+    rdfs:seeAlso <https://github.com/opengeospatial/ogc-na-tools> .
+

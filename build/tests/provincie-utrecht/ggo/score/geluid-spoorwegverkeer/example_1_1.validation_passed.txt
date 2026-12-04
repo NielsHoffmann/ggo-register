@@ -1,0 +1,12 @@
+Validation report for nl.provincie-utrecht.ggo.score.geluid-spoorwegverkeer - Geluid – spoorwegverkeer
+=== Files ===
+Using example.json from examples
+JSON-LD context is present - uplifting
+Output JSON-LD example_1_1.jsonld created
+Output Turtle example_1_1.ttl created
+=== End Files ===
+
+=== JSON Schema ===
+Validation passed
+=== End JSON Schema ===
+
