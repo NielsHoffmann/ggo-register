@@ -1,0 +1,17 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Observaties naar score \u2013 Klimaatadaptatie \u2013 hittestress"
+allOf:
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.klimaatadaptatie-hittestress
+    theme:
+      const: klimaatadaptatie
+    healthFunction:
+      const: bescherming
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.transform.klimaatadaptatie-hittestress
+  register: https://nielshoffmann.github.io/ggo-register/build/register.json
+  version: '0.2'
+  dateOfLastChange: '2026-12-04'

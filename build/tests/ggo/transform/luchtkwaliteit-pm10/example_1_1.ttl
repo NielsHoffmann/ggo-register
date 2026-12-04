@@ -1,0 +1,38 @@
+@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<file:///github/workspace/luchtkwaliteit-pm10-obs-1> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-optimale-kwaliteit" ;
+    sosa:observedProperty "luchtkwaliteit-pm10" ;
+    ns1:count 10 ;
+    ns1:observationClass "klasse-optimale-kwaliteit" ;
+    ns1:partialScore 10 .
+
+<file:///github/workspace/luchtkwaliteit-pm10-obs-2> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-basiskwaliteit" ;
+    sosa:observedProperty "luchtkwaliteit-pm10" ;
+    ns1:count 20 ;
+    ns1:observationClass "klasse-basiskwaliteit" ;
+    ns1:partialScore 8 .
+
+<file:///github/workspace/luchtkwaliteit-pm10-obs-3> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-minimale-kwaliteit" ;
+    sosa:observedProperty "luchtkwaliteit-pm10" ;
+    ns1:count 10 ;
+    ns1:observationClass "klasse-minimale-kwaliteit" ;
+    ns1:partialScore 6 .
+
+[] prov:hadPrimarySource [ ],
+        "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html" ;
+    sosa:hasMember <file:///github/workspace/luchtkwaliteit-pm10-obs-1>,
+        <file:///github/workspace/luchtkwaliteit-pm10-obs-2>,
+        <file:///github/workspace/luchtkwaliteit-pm10-obs-3> ;
+    sosa:resultTime "2026-12-04T10:30:00Z" ;
+    ns1:aggregationMethod "weighted-mean-by-count" ;
+    ns1:areaType "buiten-centrum" ;
+    ns1:calculatedAt "2026-12-04T11:00:00Z" ;
+    ns1:healthFunction "bescherming" ;
+    ns1:indicator "geonovum-labs.ggo.score.luchtkwaliteit-pm10" ;
+    ns1:projectAreaId "voorbeeld-plangebied" ;
+    ns1:scenario "voorbeeldvariant" ;
+    ns1:theme "lucht" .
+

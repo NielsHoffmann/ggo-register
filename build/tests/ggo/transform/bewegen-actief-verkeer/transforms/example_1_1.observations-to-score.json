@@ -1,0 +1,48 @@
+{
+  "indicator": "geonovum-labs.ggo.score.bewegen-actief-verkeer",
+  "resultType": "score",
+  "theme": "bewegen",
+  "healthFunction": "bevordering",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "score": 8.0,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
+  "observations": [
+    {
+      "observationId": "bewegen-actief-verkeer-obs-1",
+      "metric": "bewegen-actief-verkeer",
+      "class": "klasse-optimale-kwaliteit",
+      "count": 10,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#bewegen-actief-verkeer-optimale-kwaliteit",
+      "partialScore": 10
+    },
+    {
+      "observationId": "bewegen-actief-verkeer-obs-2",
+      "metric": "bewegen-actief-verkeer",
+      "class": "klasse-basiskwaliteit",
+      "count": 20,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#bewegen-actief-verkeer-basiskwaliteit",
+      "partialScore": 8
+    },
+    {
+      "observationId": "bewegen-actief-verkeer-obs-3",
+      "metric": "bewegen-actief-verkeer",
+      "class": "klasse-minimale-kwaliteit",
+      "count": 10,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#bewegen-actief-verkeer-minimale-kwaliteit",
+      "partialScore": 6
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Technische beschrijving GGO",
+      "uri": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
+      "version": "geraadpleegde publieke versie",
+      "retrievedAt": "2026-12-04T11:00:00Z"
+    }
+  ],
+  "scenario": "voorbeeldvariant",
+  "remarks": "Fictieve aantallen; klasse, deelscore en classificatieregel maken de observatie-naar-scorekoppeling expliciet."
+}

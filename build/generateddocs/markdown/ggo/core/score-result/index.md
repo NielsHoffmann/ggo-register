@@ -1,7 +1,7 @@
 
 # GGO-score-resultaat (Schema)
 
-`geonovum-labs.ggo.core.score-result` *v0.1*
+`geonovum-labs.ggo.core.score-result` *v0.2*
 
 Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor één indicator en één plangebied.
 
@@ -11,9 +11,9 @@ Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor é�
 
 # GGO-score-resultaat
 
-Generiek resultaatmodel voor een afzonderlijke GGO-indicator met een score van **0 tot en met 10**. De Utrechtse methodiek onderscheidt een minimale kwaliteit (score 6), basiskwaliteit (score 8) en optimale kwaliteit (score 10). Scores worden per indicator vastgesteld; dit blok bevat bewust geen totaalscore.
+Generiek resultaatmodel voor één GGO-indicator met een score van **0 tot en met 10**. De methodiek onderscheidt minimale kwaliteit (6), basiskwaliteit (8) en optimale kwaliteit (10). Scores worden per indicator vastgesteld; dit blok bevat bewust geen totaalscore.
 
-Het veld `areaType` bevat de elf Utrechtse gebiedstypen. `observations` kan de onderliggende klassen, aantallen, percentages of concentraties vastleggen. De exacte indicatorformules en drempels horen in de implementatie of in een volgende, inhoudelijk vastgestelde versie van het indicatorspecifieke profiel.
+De eigenschap `observations` bewaart nu de volledige herleidingsketen van iedere bijdrage aan de score: `observationId`, de waargenomen `class`, de toegepaste `classificationRule`, `partialScore` en `count`. De blokken onder `transform/` zetten een `geonovum-labs.ggo.core.classified-observation-set` om in dit resultaatmodel.
 
 Bronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
 
@@ -187,6 +187,25 @@ properties:
           type: number
           minimum: 0
           maximum: 100
+        observationId:
+          type: string
+          minLength: 1
+          description: Stabiele identificatie van de bronobservatie binnen de berekening.
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#observationId
+        classificationRule:
+          type: string
+          minLength: 1
+          description: Identificatie of verwijzing van de toegepaste rij/regel uit
+            de classificatietabel.
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#classificationRule
+        partialScore:
+          type: number
+          minimum: 0
+          maximum: 11
+          description: De scoreklasse die de classificatieregel aan deze observatie
+            toekent; 11 is toegestaan als interne bovengrens en wordt in het eindresultaat
+            begrensd op 10.
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#partialScore
     x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#observations
   sourceData:
     type: array
@@ -213,7 +232,7 @@ properties:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.core.score-result
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.1'
+  version: '0.2'
   dateOfLastChange: '2026-12-04'
 
 ```
@@ -240,7 +259,14 @@ Links to the schema:
     "qualityLevel": "https://data.provincie-utrecht.nl/def/ggo#qualityLevel",
     "calculatedAt": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt",
     "method": "https://data.provincie-utrecht.nl/def/ggo#method",
-    "observations": "https://data.provincie-utrecht.nl/def/ggo#observations",
+    "observations": {
+      "@context": {
+        "observationId": "https://data.provincie-utrecht.nl/def/ggo#observationId",
+        "classificationRule": "https://data.provincie-utrecht.nl/def/ggo#classificationRule",
+        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
+      },
+      "@id": "https://data.provincie-utrecht.nl/def/ggo#observations"
+    },
     "sourceData": "https://data.provincie-utrecht.nl/def/ggo#sourceData",
     "remarks": "https://data.provincie-utrecht.nl/def/ggo#remarks",
     "@version": 1.1

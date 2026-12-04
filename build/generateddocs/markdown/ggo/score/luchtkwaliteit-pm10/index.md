@@ -1,7 +1,7 @@
 
 # Luchtkwaliteit – PM10 (Schema)
 
-`geonovum-labs.ggo.score.luchtkwaliteit-pm10` *v0.1*
+`geonovum-labs.ggo.score.luchtkwaliteit-pm10` *v0.2*
 
 GGO-score voor fijnstof PM10.
 
@@ -103,7 +103,7 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.score.luchtkwaliteit-pm10
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.1'
+  version: '0.2'
   dateOfLastChange: '2026-12-04'
 
 ```
@@ -130,7 +130,14 @@ Links to the schema:
     "qualityLevel": "https://data.provincie-utrecht.nl/def/ggo#qualityLevel",
     "calculatedAt": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt",
     "method": "https://data.provincie-utrecht.nl/def/ggo#method",
-    "observations": "https://data.provincie-utrecht.nl/def/ggo#observations",
+    "observations": {
+      "@context": {
+        "observationId": "https://data.provincie-utrecht.nl/def/ggo#observationId",
+        "classificationRule": "https://data.provincie-utrecht.nl/def/ggo#classificationRule",
+        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
+      },
+      "@id": "https://data.provincie-utrecht.nl/def/ggo#observations"
+    },
     "sourceData": "https://data.provincie-utrecht.nl/def/ggo#sourceData",
     "remarks": "https://data.provincie-utrecht.nl/def/ggo#remarks",
     "@version": 1.1

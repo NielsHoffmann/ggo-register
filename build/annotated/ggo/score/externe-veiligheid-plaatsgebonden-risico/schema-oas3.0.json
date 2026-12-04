@@ -138,6 +138,25 @@
                 "type": "number",
                 "minimum": 0,
                 "maximum": 100
+              },
+              "observationId": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Stabiele identificatie van de bronobservatie binnen de berekening.",
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#observationId"
+              },
+              "classificationRule": {
+                "type": "string",
+                "minLength": 1,
+                "description": "Identificatie of verwijzing van de toegepaste rij/regel uit de classificatietabel.",
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#classificationRule"
+              },
+              "partialScore": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 11,
+                "description": "De scoreklasse die de classificatieregel aan deze observatie toekent; 11 is toegestaan als interne bovengrens en wordt in het eindresultaat begrensd op 10.",
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
               }
             }
           },
@@ -178,7 +197,7 @@
       "x-bblocks-metadata": {
         "itemIdentifier": "geonovum-labs.ggo.core.score-result",
         "register": "https://nielshoffmann.github.io/ggo-register/build/register.json",
-        "version": "0.1",
+        "version": "0.2",
         "dateOfLastChange": "2026-12-04"
       },
       "x-schema-source": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.json",
@@ -220,7 +239,7 @@
   "x-bblocks-metadata": {
     "itemIdentifier": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico",
     "register": "https://nielshoffmann.github.io/ggo-register/build/register.json",
-    "version": "0.1",
+    "version": "0.2",
     "dateOfLastChange": "2026-12-04"
   },
   "x-schema-version": "https://json-schema.org/draft/2020-12/schema"

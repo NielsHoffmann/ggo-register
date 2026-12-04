@@ -1,0 +1,48 @@
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/transform/geluid-windturbines/context.jsonld",
+  "indicator": "geonovum-labs.ggo.score.geluid-windturbines",
+  "theme": "geluid",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "observedAt": "2026-12-04T10:30:00Z",
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "classificationSource": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
+  "aggregationMethod": "weighted-mean-by-count",
+  "observations": [
+    {
+      "observationId": "geluid-windturbines-obs-1",
+      "metric": "geluid-windturbines",
+      "class": "klasse-optimale-kwaliteit",
+      "count": 10,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#geluid-windturbines-optimale-kwaliteit",
+      "partialScore": 10
+    },
+    {
+      "observationId": "geluid-windturbines-obs-2",
+      "metric": "geluid-windturbines",
+      "class": "klasse-basiskwaliteit",
+      "count": 20,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#geluid-windturbines-basiskwaliteit",
+      "partialScore": 8
+    },
+    {
+      "observationId": "geluid-windturbines-obs-3",
+      "metric": "geluid-windturbines",
+      "class": "klasse-minimale-kwaliteit",
+      "count": 10,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#geluid-windturbines-minimale-kwaliteit",
+      "partialScore": 6
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Technische beschrijving GGO",
+      "uri": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
+      "version": "geraadpleegde publieke versie",
+      "retrievedAt": "2026-12-04T11:00:00Z"
+    }
+  ],
+  "remarks": "Fictieve aantallen; klasse, deelscore en classificatieregel maken de observatie-naar-scorekoppeling expliciet."
+}

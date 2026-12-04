@@ -118,7 +118,7 @@ x-defs:
     x-bblocks-metadata:
       itemIdentifier: geonovum-labs.ggo.core.alert-result
       register: https://nielshoffmann.github.io/ggo-register/build/register.json
-      version: '0.1'
+      version: '0.2'
       dateOfLastChange: '2026-12-04'
     x-schema-source: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/alert-result/schema.yaml
     x-schema-version: https://json-schema.org/draft/2020-12/schema
@@ -144,6 +144,6 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.alert.straling-hoogspanningslijnen
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.1'
+  version: '0.2'
   dateOfLastChange: '2026-12-04'
 x-schema-version: https://json-schema.org/draft/2020-12/schema

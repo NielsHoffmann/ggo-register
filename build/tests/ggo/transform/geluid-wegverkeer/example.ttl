@@ -1,0 +1,45 @@
+@prefix ns1: <http://qudt.org/schema/qudt/> .
+@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<file:///github/workspace/weg-obs-1> ns1:unit "dB" ;
+    prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/publiek/documenten/Tygron/Handleiding%20GGO/Technische%20beschrijving%20data%20icm%20GGO%20indicatoren.htm#3.1-row-40-45" ;
+    sosa:hasSimpleResult 4.25e+01 ;
+    sosa:observedProperty "Lden" ;
+    ns2:count 10 ;
+    ns2:observationClass "40-45" ;
+    ns2:partialScore 9 .
+
+<file:///github/workspace/weg-obs-2> ns1:unit "dB" ;
+    prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/publiek/documenten/Tygron/Handleiding%20GGO/Technische%20beschrijving%20data%20icm%20GGO%20indicatoren.htm#3.1-row-45-50" ;
+    sosa:hasSimpleResult 4.75e+01 ;
+    sosa:observedProperty "Lden" ;
+    ns2:count 20 ;
+    ns2:observationClass "45-50" ;
+    ns2:partialScore 7.5e+00 .
+
+<file:///github/workspace/weg-obs-3> ns1:unit "dB" ;
+    prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/publiek/documenten/Tygron/Handleiding%20GGO/Technische%20beschrijving%20data%20icm%20GGO%20indicatoren.htm#3.1-row-50-55" ;
+    sosa:hasSimpleResult 5.25e+01 ;
+    sosa:observedProperty "Lden" ;
+    ns2:count 10 ;
+    ns2:observationClass "50-55" ;
+    ns2:partialScore 6 .
+
+[] prov:hadPrimarySource [ ],
+        "https://geo.provincie-utrecht.nl/publiek/documenten/Tygron/Handleiding%20GGO/Technische%20beschrijving%20data%20icm%20GGO%20indicatoren.htm" ;
+    sosa:hasMember <file:///github/workspace/weg-obs-1>,
+        <file:///github/workspace/weg-obs-2>,
+        <file:///github/workspace/weg-obs-3> ;
+    sosa:resultTime "2026-12-04T10:30:00Z" ;
+    ns2:aggregationMethod "weighted-mean-by-count" ;
+    ns2:areaType "buiten-centrum" ;
+    ns2:calculatedAt "2026-12-04T11:00:00Z" ;
+    ns2:healthFunction "bescherming" ;
+    ns2:indicator "geonovum-labs.ggo.score.geluid-wegverkeer" ;
+    ns2:projectAreaId "voorbeeld-plangebied" ;
+    ns2:scenario "voorbeeldvariant" ;
+    ns2:theme "geluid" .
+

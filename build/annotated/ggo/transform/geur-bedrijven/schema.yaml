@@ -1,0 +1,17 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Observaties naar score \u2013 Geurhinder \u2013 bedrijven"
+allOf:
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.geur-bedrijven
+    theme:
+      const: geur
+    healthFunction:
+      const: bescherming
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.transform.geur-bedrijven
+  register: https://nielshoffmann.github.io/ggo-register/build/register.json
+  version: '0.2'
+  dateOfLastChange: '2026-12-04'

@@ -1,0 +1,26 @@
+@prefix ns1: <http://qudt.org/schema/qudt/> .
+@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<file:///github/workspace/obs-1> ns1:unit "µg/m³" ;
+    prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#voorbeeldregel" ;
+    sosa:hasSimpleResult 1.8e+01 ;
+    sosa:observedProperty "NO2" ;
+    ns2:count 1 ;
+    ns2:observationClass "voorbeeldklasse" ;
+    ns2:partialScore 8 .
+
+[] prov:hadPrimarySource "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html" ;
+    sosa:hasMember <file:///github/workspace/obs-1> ;
+    sosa:resultTime "2026-12-04T10:30:00Z" ;
+    ns2:aggregationMethod "weighted-mean-by-count" ;
+    ns2:areaType "buiten-centrum" ;
+    ns2:calculatedAt "2026-12-04T11:00:00Z" ;
+    ns2:healthFunction "bescherming" ;
+    ns2:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
+    ns2:projectAreaId "voorbeeld-plangebied" ;
+    ns2:scenario "voorbeeldvariant" ;
+    ns2:theme "lucht" .
+

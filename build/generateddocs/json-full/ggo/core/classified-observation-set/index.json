@@ -1,0 +1,64 @@
+
+
+{
+  "itemIdentifier": "geonovum-labs.ggo.core.classified-observation-set",
+  "name": "GGO-set van geclassificeerde observaties",
+  "abstract": "Invoer voor een GGO-scoretransformatie: observaties met klasse, toegepaste classificatieregel, deelscore en gewicht/aantal.",
+  "status": "under-development",
+  "dateTimeAddition": "2026-12-04T11:04:36Z",
+  "itemClass": "schema",
+  "version": "0.2",
+  "dateOfLastChange": "2026-12-04",
+  "scope": "unstable",
+  "tags": [
+    "ggo",
+    "observatie",
+    "classificatie",
+    "score",
+    "transformatie",
+    "provenance"
+  ],
+  "shaclShapes": {},
+  "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/context.jsonld",
+  "schema": {
+    "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml",
+    "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.json"
+  },
+  "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/core/classified-observation-set/schema.yaml",
+  "sourceLdContext": "https://nielshoffmann.github.io/ggo-register/_sources/core/classified-observation-set/context.jsonld",
+  "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/resolvedProperties.json",
+  "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/core/classified-observation-set/",
+  "validationPassed": true,
+  "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/core/classified-observation-set/",
+  "description": "# GGO-set van geclassificeerde observaties\n\nDit blok maakt de ontbrekende tussenlaag expliciet tussen een gemeten of getelde observatie en een GGO-score.\nIedere invoerobservatie bevat:\n\n- `observationId`: herleidbare bronobservatie;\n- `class`: de klasse uit de indicatorspecifieke tabel;\n- `classificationRule`: de rij of regel die de classificatie motiveert;\n- `partialScore`: de scoreklasse die de tabel aan die observatie toekent;\n- `count`: het aantal objecten waarop de observatie betrekking heeft.\n\nDe bijbehorende transformatieblokken berekenen de indicatorscore als gewogen gemiddelde van de deelscores en bewaren deze gegevens in het score-resultaat. De bron voor de classificatie is de [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).\n",
+  "examples": [
+    {
+      "title": "Geclassificeerde voorbeeldobservatie",
+      "content": "Fictief voorbeeld dat de expliciete herkomst van een deelscore toont.",
+      "snippets": [
+        {
+          "language": "json",
+          "ref": "https://nielshoffmann.github.io/ggo-register/_sources/core/classified-observation-set/example.json",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/classified-observation-set/example_1_1.json",
+          "sizeBytes": 810,
+          "code": "{\n  \"indicator\": \"geonovum-labs.ggo.score.luchtkwaliteit-no2\",\n  \"theme\": \"lucht\",\n  \"healthFunction\": \"bescherming\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"voorbeeldvariant\",\n  \"observedAt\": \"2026-12-04T10:30:00Z\",\n  \"calculatedAt\": \"2026-12-04T11:00:00Z\",\n  \"classificationSource\": \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html\",\n  \"aggregationMethod\": \"weighted-mean-by-count\",\n  \"observations\": [\n    {\n      \"observationId\": \"obs-1\",\n      \"metric\": \"NO2\",\n      \"value\": 18.0,\n      \"unit\": \"\u00b5g/m\u00b3\",\n      \"class\": \"voorbeeldklasse\",\n      \"count\": 1,\n      \"classificationRule\": \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#voorbeeldregel\",\n      \"partialScore\": 8\n    }\n  ]\n}\n"
+        },
+        {
+          "language": "jsonld",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/classified-observation-set/example_1_1.jsonld",
+          "sizeBytes": 946,
+          "code": "{\n  \"@context\": \"https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/context.jsonld\",\n  \"indicator\": \"geonovum-labs.ggo.score.luchtkwaliteit-no2\",\n  \"theme\": \"lucht\",\n  \"healthFunction\": \"bescherming\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"voorbeeldvariant\",\n  \"observedAt\": \"2026-12-04T10:30:00Z\",\n  \"calculatedAt\": \"2026-12-04T11:00:00Z\",\n  \"classificationSource\": \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html\",\n  \"aggregationMethod\": \"weighted-mean-by-count\",\n  \"observations\": [\n    {\n      \"observationId\": \"obs-1\",\n      \"metric\": \"NO2\",\n      \"value\": 18.0,\n      \"unit\": \"\\u00b5g/m\\u00b3\",\n      \"class\": \"voorbeeldklasse\",\n      \"count\": 1,\n      \"classificationRule\": \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#voorbeeldregel\",\n      \"partialScore\": 8\n    }\n  ]\n}"
+        },
+        {
+          "language": "ttl",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/classified-observation-set/example_1_1.ttl",
+          "sizeBytes": 1142,
+          "code": "@prefix ns1: <http://qudt.org/schema/qudt/> .\n@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix sosa: <http://www.w3.org/ns/sosa/> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<file:///github/workspace/obs-1> ns1:unit \"\u00b5g/m\u00b3\" ;\n    prov:wasDerivedFrom \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#voorbeeldregel\" ;\n    sosa:hasSimpleResult 1.8e+01 ;\n    sosa:observedProperty \"NO2\" ;\n    ns2:count 1 ;\n    ns2:observationClass \"voorbeeldklasse\" ;\n    ns2:partialScore 8 .\n\n[] prov:hadPrimarySource \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html\" ;\n    sosa:hasMember <file:///github/workspace/obs-1> ;\n    sosa:resultTime \"2026-12-04T10:30:00Z\" ;\n    ns2:aggregationMethod \"weighted-mean-by-count\" ;\n    ns2:areaType \"buiten-centrum\" ;\n    ns2:calculatedAt \"2026-12-04T11:00:00Z\" ;\n    ns2:healthFunction \"bescherming\" ;\n    ns2:indicator \"geonovum-labs.ggo.score.luchtkwaliteit-no2\" ;\n    ns2:projectAreaId \"voorbeeld-plangebied\" ;\n    ns2:scenario \"voorbeeldvariant\" ;\n    ns2:theme \"lucht\" .\n\n"
+        }
+      ]
+    }
+  ],
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: GGO-set van geclassificeerde observaties\ndescription: Een expliciete en herleidbare koppeling tussen bronobservaties, classificatieregels\n  uit een indicatortabel en deelscores.\ntype: object\nadditionalProperties: false\nrequired:\n- indicator\n- theme\n- healthFunction\n- projectAreaId\n- areaType\n- observedAt\n- calculatedAt\n- classificationSource\n- aggregationMethod\n- observations\nproperties:\n  indicator:\n    type: string\n    minLength: 1\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#indicator\n  theme:\n    type: string\n    minLength: 1\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#theme\n  healthFunction:\n    enum:\n    - bescherming\n    - bevordering\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#healthFunction\n  projectAreaId:\n    type: string\n    minLength: 1\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#projectAreaId\n  areaType:\n    type: string\n    enum:\n    - centrum-stedelijk\n    - buiten-centrum\n    - groenstedelijk\n    - centrum-dorps\n    - industrie\n    - bedrijven\n    - kantoren-en-publiek-intensieve-voorzieningen\n    - landelijk-gebied-stedelijk-uitloopgebied\n    - landelijk-gebied-agrarisch\n    - landelijk-gebied-verweving-van-functies\n    - landelijk-gebied-hoofdfunctie-natuur\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#areaType\n  scenario:\n    type: string\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#scenario\n  observedAt:\n    type: string\n    format: date-time\n    x-jsonld-id: http://www.w3.org/ns/sosa/resultTime\n  calculatedAt:\n    type: string\n    format: date-time\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#calculatedAt\n  classificationSource:\n    type: string\n    format: uri\n    description: Bron van de indicatorspecifieke classificatietabel.\n    x-jsonld-id: http://www.w3.org/ns/prov#hadPrimarySource\n  aggregationMethod:\n    const: weighted-mean-by-count\n    description: \"Eindscore = som(aantal \\xD7 deelscore) / som(aantal), daarna begrensd\n      op 0\\u201310.\"\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#aggregationMethod\n  observations:\n    type: array\n    minItems: 1\n    items:\n      type: object\n      additionalProperties: false\n      required:\n      - observationId\n      - metric\n      - class\n      - count\n      - classificationRule\n      - partialScore\n      properties:\n        observationId:\n          type: string\n          minLength: 1\n          x-jsonld-id: '@id'\n        metric:\n          type: string\n          minLength: 1\n          x-jsonld-id: http://www.w3.org/ns/sosa/observedProperty\n        value:\n          oneOf:\n          - type: number\n          - type: string\n          x-jsonld-id: http://www.w3.org/ns/sosa/hasSimpleResult\n        unit:\n          type: string\n          x-jsonld-id: http://qudt.org/schema/qudt/unit\n        class:\n          type: string\n          minLength: 1\n          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#observationClass\n        count:\n          type: integer\n          minimum: 0\n          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#count\n        classificationRule:\n          type: string\n          minLength: 1\n          x-jsonld-id: http://www.w3.org/ns/prov#wasDerivedFrom\n        partialScore:\n          type: number\n          minimum: 0\n          maximum: 11\n          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#partialScore\n    x-jsonld-id: http://www.w3.org/ns/sosa/hasMember\n    x-jsonld-container: '@set'\n  sourceData:\n    type: array\n    items:\n      type: object\n      additionalProperties: false\n      required:\n      - title\n      properties:\n        title:\n          type: string\n        uri:\n          type: string\n          format: uri\n        version:\n          type: string\n        retrievedAt:\n          type: string\n          format: date-time\n    x-jsonld-id: http://www.w3.org/ns/prov#hadPrimarySource\n  remarks:\n    type: string\nx-bblocks-metadata:\n  itemIdentifier: geonovum-labs.ggo.core.classified-observation-set\n  register: https://nielshoffmann.github.io/ggo-register/build/register.json\n  version: '0.2'\n  dateOfLastChange: '2026-12-04'\n",
+  "gitRepository": "https://github.com/NielsHoffmann/ggo-register",
+  "gitPath": "_sources/core/classified-observation-set"
+}

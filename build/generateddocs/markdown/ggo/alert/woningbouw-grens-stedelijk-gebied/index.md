@@ -1,7 +1,7 @@
 
 # Woningbouw – grens stedelijk gebied (Schema)
 
-`geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied` *v0.1*
+`geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied` *v0.2*
 
 Ruimtelijke GGO-alert voor de grens van stedelijk gebied.
 
@@ -103,7 +103,7 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.1'
+  version: '0.2'
   dateOfLastChange: '2026-12-04'
 
 ```

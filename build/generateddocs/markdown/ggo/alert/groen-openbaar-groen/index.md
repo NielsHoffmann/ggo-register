@@ -1,7 +1,7 @@
 
 # Groen en gezondheid – openbaar groen (Schema)
 
-`geonovum-labs.ggo.alert.groen-openbaar-groen` *v0.1*
+`geonovum-labs.ggo.alert.groen-openbaar-groen` *v0.2*
 
 GGO-alert voor openbaar groen in het gebied.
 
@@ -103,7 +103,7 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.alert.groen-openbaar-groen
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.1'
+  version: '0.2'
   dateOfLastChange: '2026-12-04'
 
 ```

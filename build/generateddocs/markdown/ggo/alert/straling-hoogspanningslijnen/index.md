@@ -1,7 +1,7 @@
 
 # Straling – hoogspanningslijnen (Schema)
 
-`geonovum-labs.ggo.alert.straling-hoogspanningslijnen` *v0.1*
+`geonovum-labs.ggo.alert.straling-hoogspanningslijnen` *v0.2*
 
 GGO-alert voor elektromagnetische straling bij hoogspanningslijnen.
 
@@ -103,7 +103,7 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.alert.straling-hoogspanningslijnen
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.1'
+  version: '0.2'
   dateOfLastChange: '2026-12-04'
 
 ```

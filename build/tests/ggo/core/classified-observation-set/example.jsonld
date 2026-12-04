@@ -1,0 +1,25 @@
+{
+  "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/context.jsonld",
+  "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
+  "theme": "lucht",
+  "healthFunction": "bescherming",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "observedAt": "2026-12-04T10:30:00Z",
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "classificationSource": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
+  "aggregationMethod": "weighted-mean-by-count",
+  "observations": [
+    {
+      "observationId": "obs-1",
+      "metric": "NO2",
+      "value": 18.0,
+      "unit": "\u00b5g/m\u00b3",
+      "class": "voorbeeldklasse",
+      "count": 1,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#voorbeeldregel",
+      "partialScore": 8
+    }
+  ]
+}

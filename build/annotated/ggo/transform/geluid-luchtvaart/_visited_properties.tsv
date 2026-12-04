@@ -1,0 +1,26 @@
+path	@id	schema
+/indicator	https://data.provincie-utrecht.nl/def/ggo#indicator	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/theme	https://data.provincie-utrecht.nl/def/ggo#theme	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/healthFunction	https://data.provincie-utrecht.nl/def/ggo#healthFunction	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/projectAreaId	https://data.provincie-utrecht.nl/def/ggo#projectAreaId	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/areaType	https://data.provincie-utrecht.nl/def/ggo#areaType	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/scenario	https://data.provincie-utrecht.nl/def/ggo#scenario	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observedAt	http://www.w3.org/ns/sosa/resultTime	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/calculatedAt	https://data.provincie-utrecht.nl/def/ggo#calculatedAt	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/classificationSource	http://www.w3.org/ns/prov#hadPrimarySource	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/aggregationMethod	https://data.provincie-utrecht.nl/def/ggo#aggregationMethod	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations	http://www.w3.org/ns/sosa/hasMember	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/observationId	@id	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/metric	http://www.w3.org/ns/sosa/observedProperty	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/value	http://www.w3.org/ns/sosa/hasSimpleResult	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/unit	http://qudt.org/schema/qudt/unit	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/class	https://data.provincie-utrecht.nl/def/ggo#observationClass	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/count	https://data.provincie-utrecht.nl/def/ggo#count	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/classificationRule	http://www.w3.org/ns/prov#wasDerivedFrom	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/partialScore	https://data.provincie-utrecht.nl/def/ggo#partialScore	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData	http://www.w3.org/ns/prov#hadPrimarySource	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData/title		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData/uri		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData/version		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData/retrievedAt		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/remarks		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml

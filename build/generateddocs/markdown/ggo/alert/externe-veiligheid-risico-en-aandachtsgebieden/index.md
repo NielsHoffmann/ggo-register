@@ -1,7 +1,7 @@
 
 # Externe veiligheid – risico- en aandachtsgebieden (Schema)
 
-`geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden` *v0.1*
+`geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden` *v0.2*
 
 GGO-alert voor risico- en aandachtsgebieden.
 
@@ -103,7 +103,7 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.1'
+  version: '0.2'
   dateOfLastChange: '2026-12-04'
 
 ```

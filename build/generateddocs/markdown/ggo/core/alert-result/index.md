@@ -1,7 +1,7 @@
 
 # GGO-alert-resultaat (Schema)
 
-`geonovum-labs.ggo.core.alert-result` *v0.1*
+`geonovum-labs.ggo.core.alert-result` *v0.2*
 
 Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd.
 
@@ -198,7 +198,7 @@ properties:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.core.alert-result
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.1'
+  version: '0.2'
   dateOfLastChange: '2026-12-04'
 
 ```

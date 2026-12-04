@@ -17,6 +17,9 @@ path	@id	schema
 /observations/class		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
 /observations/count		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
 /observations/percentage		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/observationId	https://data.provincie-utrecht.nl/def/ggo#observationId	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/classificationRule	https://data.provincie-utrecht.nl/def/ggo#classificationRule	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
+/observations/partialScore	https://data.provincie-utrecht.nl/def/ggo#partialScore	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
 /sourceData	https://data.provincie-utrecht.nl/def/ggo#sourceData	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
 /sourceData/title		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml
 /sourceData/uri		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.yaml

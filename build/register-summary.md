@@ -1,8 +1,8 @@
 # GGO-indicatoren Provincie Utrecht
 
-OGC Building Blocks voor score- en alertindicatoren uit de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO).
+OGC Blocks voor GGO-observaties, classificaties, scores en alerts, inclusief uitvoerbare observatie-naar-scoretransformaties.
 
-Starterregister met twee generieke resultaatmodellen en indicatorspecifieke profielen. Drempels, rekenformules, bronlagen en juridische verwijzingen moeten vóór productie inhoudelijk worden vastgesteld en beheerd.
+Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO). Het register modelleert resultaten én de controleerbare keten van geclassificeerde observaties via deelscores naar een indicatorscore.
 
 ## Building Blocks
 
@@ -11,6 +11,12 @@ Starterregister met twee generieke resultaatmodellen en indicatorspecifieke prof
 **Type:** schema
 
 Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd.
+
+### `geonovum-labs.ggo.core.classified-observation-set` — GGO-set van geclassificeerde observaties
+
+**Type:** schema
+
+Invoer voor een GGO-scoretransformatie: observaties met klasse, toegepaste classificatieregel, deelscore en gewicht/aantal.
 
 ### `geonovum-labs.ggo.core.score-result` — GGO-score-resultaat
 
@@ -95,6 +101,102 @@ Ruimtelijke GGO-alert voor bouwen buiten stedelijk gebied.
 **Type:** schema
 
 Ruimtelijke GGO-alert voor de grens van stedelijk gebied.
+
+### `geonovum-labs.ggo.transform.bewegen-actief-verkeer` — Observaties naar score – Bewegen – actief verkeer
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Bewegen – actief verkeer.
+
+### `geonovum-labs.ggo.transform.bewegen-beweegvriendelijkheid` — Observaties naar score – Bewegen – beweegvriendelijkheid
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Bewegen – beweegvriendelijkheid.
+
+### `geonovum-labs.ggo.transform.externe-veiligheid-plaatsgebonden-risico` — Observaties naar score – Externe veiligheid – plaatsgebonden risico
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Externe veiligheid – plaatsgebonden risico.
+
+### `geonovum-labs.ggo.transform.geluid-industrie` — Observaties naar score – Geluid – industrie
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Geluid – industrie.
+
+### `geonovum-labs.ggo.transform.geluid-luchtvaart` — Observaties naar score – Geluid – luchtvaart
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Geluid – luchtvaart.
+
+### `geonovum-labs.ggo.transform.geluid-spoorwegverkeer` — Observaties naar score – Geluid – spoorwegverkeer
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Geluid – spoorwegverkeer.
+
+### `geonovum-labs.ggo.transform.geluid-wegverkeer` — Observaties naar score – Geluid – wegverkeer
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Geluid – wegverkeer.
+
+### `geonovum-labs.ggo.transform.geluid-windturbines` — Observaties naar score – Geluid – windturbines
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Geluid – windturbines.
+
+### `geonovum-labs.ggo.transform.geur-bedrijven` — Observaties naar score – Geurhinder – bedrijven
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Geurhinder – bedrijven.
+
+### `geonovum-labs.ggo.transform.geur-biovergisting` — Observaties naar score – Geurhinder – biovergisting
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Geurhinder – biovergisting.
+
+### `geonovum-labs.ggo.transform.geur-veehouderijen` — Observaties naar score – Geurhinder – veehouderijen
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Geurhinder – veehouderijen.
+
+### `geonovum-labs.ggo.transform.groen-openbaar-groen` — Observaties naar score – Groen en gezondheid – openbaar groen
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Groen en gezondheid – openbaar groen.
+
+### `geonovum-labs.ggo.transform.klimaatadaptatie-hittestress` — Observaties naar score – Klimaatadaptatie – hittestress
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Klimaatadaptatie – hittestress.
+
+### `geonovum-labs.ggo.transform.luchtkwaliteit-no2` — Observaties naar score – Luchtkwaliteit – NO₂
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Luchtkwaliteit – NO₂.
+
+### `geonovum-labs.ggo.transform.luchtkwaliteit-pm10` — Observaties naar score – Luchtkwaliteit – PM10
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Luchtkwaliteit – PM10.
+
+### `geonovum-labs.ggo.transform.luchtkwaliteit-pm25` — Observaties naar score – Luchtkwaliteit – PM2,5
+
+**Type:** schema
+
+Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Luchtkwaliteit – PM2,5.
 
 ### `geonovum-labs.ggo.score.bewegen-actief-verkeer` — Bewegen – actief verkeer
 

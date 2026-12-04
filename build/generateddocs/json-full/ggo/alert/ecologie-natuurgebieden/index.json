@@ -7,7 +7,7 @@
   "status": "under-development",
   "dateTimeAddition": "2026-12-02T14:17:08Z",
   "itemClass": "schema",
-  "version": "0.1",
+  "version": "0.2",
   "dateOfLastChange": "2026-12-04",
   "scope": "unstable",
   "tags": [
@@ -62,7 +62,7 @@
       ]
     }
   ],
-  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: \"Ecologie \\u2013 natuurgebieden\"\ndescription: Signaleert overlap met provinciaal aangeduide natuurgebieden, zoals het\n  Natuurnetwerk Nederland of de groene contour.\nallOf:\n- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/alert-result/schema.yaml\n- type: object\n  properties:\n    indicator:\n      const: geonovum-labs.ggo.alert.ecologie-natuurgebieden\n    resultType:\n      const: alert\n    theme:\n      const: ecologie\n    healthFunction:\n      const: omgevingsverordening\nx-bblocks-metadata:\n  itemIdentifier: geonovum-labs.ggo.alert.ecologie-natuurgebieden\n  register: https://nielshoffmann.github.io/ggo-register/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-04'\n",
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: \"Ecologie \\u2013 natuurgebieden\"\ndescription: Signaleert overlap met provinciaal aangeduide natuurgebieden, zoals het\n  Natuurnetwerk Nederland of de groene contour.\nallOf:\n- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/alert-result/schema.yaml\n- type: object\n  properties:\n    indicator:\n      const: geonovum-labs.ggo.alert.ecologie-natuurgebieden\n    resultType:\n      const: alert\n    theme:\n      const: ecologie\n    healthFunction:\n      const: omgevingsverordening\nx-bblocks-metadata:\n  itemIdentifier: geonovum-labs.ggo.alert.ecologie-natuurgebieden\n  register: https://nielshoffmann.github.io/ggo-register/build/register.json\n  version: '0.2'\n  dateOfLastChange: '2026-12-04'\n",
   "gitRepository": "https://github.com/NielsHoffmann/ggo-register",
   "gitPath": "_sources/alert/ecologie-natuurgebieden"
 }
