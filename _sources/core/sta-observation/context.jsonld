@@ -1,0 +1,36 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "iot": "http://www.opengis.net/def/iot_sensing/OGC-STA/",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "ggo": "https://data.provincie-utrecht.nl/def/ggo#",
+    "@iot.id": "@id",
+    "@iot.selfLink": {
+      "@id": "ggo:staSelfLink",
+      "@type": "@id"
+    },
+    "phenomenonTime": "sosa:phenomenonTime",
+    "resultTime": "sosa:resultTime",
+    "result": "sosa:hasSimpleResult",
+    "Datastream@iot.navigationLink": {
+      "@id": "ggo:datastreamLink",
+      "@type": "@id"
+    },
+    "FeatureOfInterest@iot.navigationLink": {
+      "@id": "ggo:featureOfInterestLink",
+      "@type": "@id"
+    },
+    "Datastream": "ggo:datastream",
+    "ObservedProperty": "sosa:observedProperty",
+    "unitOfMeasurement": "qudt:hasUnit",
+    "symbol": "qudt:symbol",
+    "definition": {
+      "@id": "rdfs:isDefinedBy",
+      "@type": "@id"
+    },
+    "parameters": "ggo:observationParameters",
+    "ggo:count": "ggo:count",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  }
+}

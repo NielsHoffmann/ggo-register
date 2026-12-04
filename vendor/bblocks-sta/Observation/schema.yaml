@@ -1,0 +1,37 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Local validation fixture for ogc.api.sta.Observation
+description: Compact fixture for local tests; the imported OGC Building Block is normative.
+type: object
+required:
+- phenomenonTime
+- resultTime
+- result
+properties:
+  '@iot.id':
+    oneOf:
+    - type: string
+    - type: integer
+  '@iot.selfLink':
+    type: string
+    format: uri
+  phenomenonTime:
+    type: string
+    minLength: 1
+  resultTime:
+    type: string
+    format: date-time
+  result: {}
+  resultQuality: {}
+  validTime:
+    type: string
+  parameters:
+    type: object
+  Datastream@iot.navigationLink:
+    type: string
+  FeatureOfInterest@iot.navigationLink:
+    type: string
+  Datastream:
+    type: object
+  FeatureOfInterest:
+    type: object
+additionalProperties: true

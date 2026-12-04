@@ -1,0 +1,260 @@
+{
+  "x-defs": {
+    "ogc.api.sta.Observation": {
+      "title": "Observation object",
+      "description": "Schema for Sensor things API 1.3 Observation",
+      "type": "object",
+      "properties": {
+        "@iot.id": {
+          "description": "The Id of the observation",
+          "x-jsonld-id": "@id",
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "number"
+            }
+          ]
+        },
+        "@iot.selfLink": {
+          "type": "string",
+          "description": "The direct link to the entity",
+          "x-jsonld-id": "http://www.opengis.net/def/rel/iana/1.0/self"
+        },
+        "parameters": {
+          "type": "object"
+        },
+        "phenomenonTime": {
+          "type": "string",
+          "description": "The time when the observation happened. or Time Interval string (e.g., 2010-12-23T10:20:00.00-07:00 or 2010-12-23T10:20:00.00-07:00/2010-12-23T12:20:00.00-07:00)",
+          "x-jsonld-id": "https://www.w3.org/TR/vocab-ssn/#phenomenonTime"
+        },
+        "result": {
+          "description": "The estimated value of the observed property. Type depends on the observationType defined in the associated Datastream",
+          "x-jsonld-id": "https://www.w3.org/TR/vocab-ssn/#hasSimpleResult"
+        },
+        "resultQuality": {
+          "type": "string",
+          "description": "A description of the quality of the result. Type DQ_Element.",
+          "x-jsonld-id": "https://www.w3.org/TR/vocab-ssn/#resultQuality"
+        },
+        "resultTime": {
+          "type": "string",
+          "description": "The time the result was generated. TM_Instant (ISO 8601 Time string)",
+          "x-jsonld-id": "https://www.w3.org/TR/vocab-ssn/#resultTime"
+        },
+        "validTime": {
+          "type": "string",
+          "description": "The time period during which the result can be used. TM_Period (ISO 8601 Time Interval string)",
+          "x-jsonld-id": "https://schemas.opengis.org/sta/def/core#validTime"
+        },
+        "Datastream@iot.navigationLink": {
+          "type": "string",
+          "description": "Reference link to the DataStream Definition.",
+          "x-jsonld-id": "https://www.w3.org/TR/vocab-ssn/#isMemberOf"
+        },
+        "FeatureOfInterest@iot.navigationLink": {
+          "type": "string",
+          "description": "Reference link to the FeatureOfInterest.",
+          "x-jsonld-id": "https://www.w3.org/TR/vocab-ssn/#hasFeatureOfInterest"
+        }
+      },
+      "x-jsonld-prefixes": {
+        "orel": "http://www.opengis.net/def/rel/",
+        "sosa": "https://www.w3.org/TR/vocab-ssn/#",
+        "sta": "https://schemas.opengis.org/sta/def/core#",
+        "rel": "http://www.iana.org/assignments/relation/"
+      },
+      "x-bblocks-metadata": {
+        "itemIdentifier": "ogc.api.sta.Observation",
+        "register": "https://ogcincubator.github.io/bblocks-sta/build/register.json",
+        "version": "0.1",
+        "dateOfLastChange": "2025-03-21"
+      },
+      "x-schema-source": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Observation/schema.json",
+      "x-schema-version": "http://json-schema.org/draft-04/schema#"
+    }
+  },
+  "title": "GGO-profiel van OGC SensorThings API Observation",
+  "description": "Een SensorThings Observation die zelfstandig alle gegevens bevat die de GGO-classificatie nodig heeft.",
+  "allOf": [
+    {
+      "$ref": "http://localhost:9090/register/build-local/annotated/ggo/core/sta-observation/schema-oas3.0.json#/x-defs/ogc.api.sta.Observation"
+    },
+    {
+      "type": "object",
+      "required": [
+        "@iot.id",
+        "@iot.selfLink",
+        "phenomenonTime",
+        "resultTime",
+        "result",
+        "Datastream@iot.navigationLink",
+        "FeatureOfInterest@iot.navigationLink",
+        "Datastream"
+      ],
+      "properties": {
+        "@iot.id": {
+          "oneOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "x-jsonld-id": "@id"
+        },
+        "@iot.selfLink": {
+          "type": "string",
+          "format": "uri",
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#staSelfLink",
+          "x-jsonld-type": "@id"
+        },
+        "phenomenonTime": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SensorThings TimeInstant of TimePeriod.",
+          "x-jsonld-id": "http://www.w3.org/ns/sosa/phenomenonTime"
+        },
+        "resultTime": {
+          "type": "string",
+          "format": "date-time",
+          "x-jsonld-id": "http://www.w3.org/ns/sosa/resultTime"
+        },
+        "result": {
+          "type": "number",
+          "minimum": 0,
+          "x-jsonld-id": "http://www.w3.org/ns/sosa/hasSimpleResult"
+        },
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "ggo:count": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 1,
+              "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#count"
+            }
+          },
+          "additionalProperties": true,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#observationParameters"
+        },
+        "Datastream@iot.navigationLink": {
+          "type": "string",
+          "minLength": 1,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#datastreamLink",
+          "x-jsonld-type": "@id"
+        },
+        "FeatureOfInterest@iot.navigationLink": {
+          "type": "string",
+          "minLength": 1,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#featureOfInterestLink",
+          "x-jsonld-type": "@id"
+        },
+        "Datastream": {
+          "type": "object",
+          "required": [
+            "@iot.id",
+            "unitOfMeasurement",
+            "ObservedProperty"
+          ],
+          "properties": {
+            "@iot.id": {
+              "oneOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ],
+              "x-jsonld-id": "@id"
+            },
+            "unitOfMeasurement": {
+              "type": "object",
+              "required": [
+                "name",
+                "symbol",
+                "definition"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "symbol": {
+                  "type": "string",
+                  "minLength": 1,
+                  "x-jsonld-id": "http://qudt.org/schema/qudt/symbol"
+                },
+                "definition": {
+                  "type": "string",
+                  "format": "uri",
+                  "x-jsonld-id": "http://www.w3.org/2000/01/rdf-schema#isDefinedBy",
+                  "x-jsonld-type": "@id"
+                }
+              },
+              "additionalProperties": true,
+              "x-jsonld-id": "http://qudt.org/schema/qudt/hasUnit"
+            },
+            "ObservedProperty": {
+              "type": "object",
+              "required": [
+                "@iot.id",
+                "name",
+                "definition"
+              ],
+              "properties": {
+                "@iot.id": {
+                  "oneOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "integer"
+                    }
+                  ],
+                  "x-jsonld-id": "@id"
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": {
+                  "type": "string"
+                },
+                "definition": {
+                  "type": "string",
+                  "format": "uri",
+                  "x-jsonld-id": "http://www.w3.org/2000/01/rdf-schema#isDefinedBy",
+                  "x-jsonld-type": "@id"
+                }
+              },
+              "additionalProperties": true,
+              "x-jsonld-id": "http://www.w3.org/ns/sosa/observedProperty"
+            }
+          },
+          "additionalProperties": true,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#datastream"
+        }
+      },
+      "additionalProperties": true
+    }
+  ],
+  "x-jsonld-prefixes": {
+    "ggo": "https://data.provincie-utrecht.nl/def/ggo#",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "iot": "http://www.opengis.net/def/iot_sensing/OGC-STA/"
+  },
+  "x-bblocks-metadata": {
+    "itemIdentifier": "geonovum-labs.ggo.core.sta-observation",
+    "register": "http://localhost:9090/register/build-local/register.json",
+    "version": "0.4",
+    "dateOfLastChange": "2026-12-04"
+  },
+  "x-schema-version": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "http://localhost:9090/register/build-local/annotated/ggo/transform/bewegen-beweegvriendelijkheid/context.jsonld",
+  "indicator": "geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid",
+  "theme": "bewegen",
+  "healthFunction": "bevordering",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "observedAt": "2026-12-04T10:30:00Z",
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "classificationSource": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
+  "aggregationMethod": "weighted-mean-by-count",
+  "observations": [
+    {
+      "observationId": "bewegen-beweegvriendelijkheid-obs-1",
+      "metric": "bewegen-beweegvriendelijkheid",
+      "class": "klasse-optimale-kwaliteit",
+      "count": 10,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#bewegen-beweegvriendelijkheid-optimale-kwaliteit",
+      "partialScore": 10
+    },
+    {
+      "observationId": "bewegen-beweegvriendelijkheid-obs-2",
+      "metric": "bewegen-beweegvriendelijkheid",
+      "class": "klasse-basiskwaliteit",
+      "count": 20,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#bewegen-beweegvriendelijkheid-basiskwaliteit",
+      "partialScore": 8
+    },
+    {
+      "observationId": "bewegen-beweegvriendelijkheid-obs-3",
+      "metric": "bewegen-beweegvriendelijkheid",
+      "class": "klasse-minimale-kwaliteit",
+      "count": 10,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#bewegen-beweegvriendelijkheid-minimale-kwaliteit",
+      "partialScore": 6
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Technische beschrijving GGO",
+      "uri": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
+      "version": "geraadpleegde publieke versie",
+      "retrievedAt": "2026-12-04T11:00:00Z"
+    }
+  ],
+  "remarks": "Fictieve aantallen; klasse, deelscore en classificatieregel maken de observatie-naar-scorekoppeling expliciet."
+}

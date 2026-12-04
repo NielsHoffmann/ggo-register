@@ -1,0 +1,36 @@
+path	@id	schema
+/indicator	https://data.provincie-utrecht.nl/def/ggo#indicator	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/resultType	https://data.provincie-utrecht.nl/def/ggo#resultType	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/theme	https://data.provincie-utrecht.nl/def/ggo#theme	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/healthFunction	https://data.provincie-utrecht.nl/def/ggo#healthFunction	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/projectAreaId	https://data.provincie-utrecht.nl/def/ggo#projectAreaId	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/areaType	https://data.provincie-utrecht.nl/def/ggo#areaType	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/scenario	https://data.provincie-utrecht.nl/def/ggo#scenario	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/score	https://data.provincie-utrecht.nl/def/ggo#score	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/qualityLevel	https://data.provincie-utrecht.nl/def/ggo#qualityLevel	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/calculatedAt	https://data.provincie-utrecht.nl/def/ggo#calculatedAt	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/method	https://data.provincie-utrecht.nl/def/ggo#method	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations	https://data.provincie-utrecht.nl/def/ggo#observations	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/metric		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/value		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/unit		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/class		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/count		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/percentage		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/observationId	https://data.provincie-utrecht.nl/def/ggo#observationId	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/classificationRule	https://data.provincie-utrecht.nl/def/ggo#classificationRule	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/partialScore	https://data.provincie-utrecht.nl/def/ggo#partialScore	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/staObservationId	https://data.provincie-utrecht.nl/def/ggo#staObservationId	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/staSelfLink	https://data.provincie-utrecht.nl/def/ggo#staSelfLink	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/phenomenonTime	http://www.w3.org/ns/sosa/phenomenonTime	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/resultTime	http://www.w3.org/ns/sosa/resultTime	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/datastreamId	https://data.provincie-utrecht.nl/def/ggo#datastreamId	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/datastreamLink	https://data.provincie-utrecht.nl/def/ggo#datastreamLink	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/featureOfInterestLink	http://www.w3.org/ns/sosa/hasFeatureOfInterest	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/observations/unitDefinition	http://qudt.org/schema/qudt/unit	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/sourceData	https://data.provincie-utrecht.nl/def/ggo#sourceData	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/sourceData/title		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/sourceData/uri		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/sourceData/version		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/sourceData/retrievedAt		http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+/remarks	https://data.provincie-utrecht.nl/def/ggo#remarks	http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml

@@ -1,0 +1,13 @@
+{
+  "indicator": "geonovum-labs.ggo.score.groen-openbaar-groen",
+  "resultType": "score",
+  "theme": "groen-en-gezondheid",
+  "healthFunction": "bevordering",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Groen en gezondheid \u2013 openbaar groen; vervang door de vastgestelde GGO-rekenformule."
+}

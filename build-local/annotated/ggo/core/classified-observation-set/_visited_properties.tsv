@@ -1,0 +1,34 @@
+path	@id	schema
+/indicator	https://data.provincie-utrecht.nl/def/ggo#indicator	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/theme	https://data.provincie-utrecht.nl/def/ggo#theme	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/healthFunction	https://data.provincie-utrecht.nl/def/ggo#healthFunction	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/projectAreaId	https://data.provincie-utrecht.nl/def/ggo#projectAreaId	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/areaType	https://data.provincie-utrecht.nl/def/ggo#areaType	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/scenario	https://data.provincie-utrecht.nl/def/ggo#scenario	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observedAt	http://www.w3.org/ns/sosa/resultTime	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/calculatedAt	https://data.provincie-utrecht.nl/def/ggo#calculatedAt	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/classificationSource	http://www.w3.org/ns/prov#hadPrimarySource	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/aggregationMethod	https://data.provincie-utrecht.nl/def/ggo#aggregationMethod	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations	http://www.w3.org/ns/sosa/hasMember	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/observationId	@id	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/metric	http://www.w3.org/ns/sosa/observedProperty	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/value	http://www.w3.org/ns/sosa/hasSimpleResult	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/unit	http://qudt.org/schema/qudt/unit	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/class	https://data.provincie-utrecht.nl/def/ggo#observationClass	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/count	https://data.provincie-utrecht.nl/def/ggo#count	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/classificationRule	http://www.w3.org/ns/prov#wasDerivedFrom	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/partialScore	https://data.provincie-utrecht.nl/def/ggo#partialScore	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/staObservationId	https://data.provincie-utrecht.nl/def/ggo#staObservationId	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/staSelfLink	https://data.provincie-utrecht.nl/def/ggo#staSelfLink	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/phenomenonTime	http://www.w3.org/ns/sosa/phenomenonTime	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/resultTime	http://www.w3.org/ns/sosa/resultTime	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/datastreamId	https://data.provincie-utrecht.nl/def/ggo#datastreamId	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/datastreamLink	https://data.provincie-utrecht.nl/def/ggo#datastreamLink	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/featureOfInterestLink	http://www.w3.org/ns/sosa/hasFeatureOfInterest	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/unitDefinition	http://qudt.org/schema/qudt/unit	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData	http://www.w3.org/ns/prov#hadPrimarySource	/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData/title		/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData/uri		/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData/version		/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/sourceData/retrievedAt		/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+/remarks		/workspace/build-local/annotated/ggo/core/classified-observation-set/schema.yaml

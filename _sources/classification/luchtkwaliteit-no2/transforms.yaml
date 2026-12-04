@@ -1,6 +1,7 @@
 transforms:
-- id: observation-values-to-partial-scores
-  description: Classificeert ruwe NO2-concentraties en voegt per observatie klasse, regelherkomst en deelscore toe.
+- id: sta-observations-to-partial-scores
+  description: Classificeert NO2-resultaten uit ogc.api.sta.Observation en bewaart SensorThings-herkomst naast klasse
+    en deelscore.
   type: python
   inputs:
     mediaTypes:
@@ -8,6 +9,37 @@ transforms:
   outputs:
     mediaTypes:
     - application/json
-  code: "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-no2'\nif data.get(\"indicator\") != expected_indicator: raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\naccepted_units = {\"µg/m³\", \"μg/m³\", \"µg/m3\", \"μg/m3\", \"ug/m³\", \"ug/m3\"}\nrules = [('lt-10', None, 10, 10), ('10-20', 10, 20, 8), ('20-40', 20, 40, 6), ('gte-40', 40, None, 0)]\nsource = 'https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html'\nclassified = []\nfor index, item in enumerate(data.get(\"observations\") or [], start=1):\n    value = item.get(\"value\")\n    if not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0: raise ValueError(\"Iedere observatie moet een niet-negatieve numerieke value bevatten\")\n    if item.get(\"unit\") not in accepted_units: raise ValueError(\"Ondersteunde eenheid is µg/m³\")\n    match = next((rule for rule in rules if (rule[1] is None or value\
-    \ >= rule[1]) and (rule[2] is None or value < rule[2])), None)\n    if not match: raise ValueError(\"Geen classificatieregel voor waarde \" + str(value))\n    class_id, lower, upper, partial_score = match\n    classified.append({\"observationId\": item.get(\"observationId\") or f\"no2-observation-{index}\", \"metric\": 'NO2', \"value\": value, \"unit\": \"µg/m³\", \"class\": class_id, \"count\": item.get(\"count\", 1), \"classificationRule\": source + \"#luchtkwaliteit-no2-\" + class_id, \"partialScore\": partial_score})\nif not classified: raise ValueError(\"Ten minste één observatie is vereist\")\nresult = {\"indicator\": expected_indicator, \"theme\": \"lucht\", \"healthFunction\": \"bescherming\", \"projectAreaId\": data[\"projectAreaId\"], \"areaType\": data[\"areaType\"], \"observedAt\": data[\"observedAt\"], \"calculatedAt\": data[\"calculatedAt\"], \"classificationSource\": source, \"aggregationMethod\": \"weighted-mean-by-count\", \"observations\": classified, \"sourceData\"\
-    : data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": source}])}\nif data.get(\"scenario\") is not None: result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None: result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)"
+  code: "import json\ndata = json.loads(input_data)\nexpected_indicator = \"geonovum-labs.ggo.score.luchtkwaliteit-no2\"\
+    \nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen\
+    \ \" + expected_indicator)\naccepted_units = {\"µg/m³\", \"μg/m³\", \"µg/m3\", \"μg/m3\", \"ug/m³\", \"ug/m3\"\
+    }\nrules = [('lt-10', None, 10, 10), ('10-20', 10, 20, 8), ('20-40', 20, 40, 6), ('gte-40', 40, None, 0)]\n\
+    source = \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html\"\nclassified =\
+    \ []\nfor index, item in enumerate(data.get(\"observations\") or [], start=1):\n    value = item.get(\"result\"\
+    )\n    if not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0:\n        raise ValueError(\"\
+    Iedere SensorThings Observation moet een niet-negatief numeriek result bevatten\")\n    datastream = item.get(\"\
+    Datastream\") or {}\n    uom = datastream.get(\"unitOfMeasurement\") or {}\n    unit = uom.get(\"symbol\")\n\
+    \    if unit not in accepted_units:\n        raise ValueError(\"Datastream.unitOfMeasurement.symbol moet µg/m³\
+    \ zijn\")\n    observed_property = datastream.get(\"ObservedProperty\") or {}\n    signature = \" \".join(str(observed_property.get(k,\
+    \ \"\")) for k in (\"@iot.id\", \"name\", \"definition\")).lower().replace(\"₂\", \"2\").replace(\"₁₀\", \"\
+    10\")\n    if \"no2\" not in signature.replace(\" \", \"\"):\n        raise ValueError(\"Datastream.ObservedProperty\
+    \ komt niet overeen met NO2\")\n    match = next((rule for rule in rules if (rule[1] is None or value >= rule[1])\
+    \ and (rule[2] is None or value < rule[2])), None)\n    if not match:\n        raise ValueError(\"Geen classificatieregel\
+    \ voor waarde \" + str(value))\n    class_id, lower, upper, partial_score = match\n    sta_id = item.get(\"\
+    @iot.id\")\n    if sta_id is None:\n        raise ValueError(\"@iot.id is verplicht\")\n    parameters = item.get(\"\
+    parameters\") or {}\n    count = parameters.get(\"ggo:count\", 1)\n    if not isinstance(count, int) or isinstance(count,\
+    \ bool) or count < 0:\n        raise ValueError(\"parameters['ggo:count'] moet een niet-negatief geheel getal\
+    \ zijn\")\n    classified.append({\n      \"observationId\": str(sta_id), \"staObservationId\": sta_id, \"staSelfLink\"\
+    : item.get(\"@iot.selfLink\"),\n      \"phenomenonTime\": item.get(\"phenomenonTime\"), \"resultTime\": item.get(\"\
+    resultTime\"),\n      \"datastreamId\": datastream.get(\"@iot.id\"), \"datastreamLink\": item.get(\"Datastream@iot.navigationLink\"\
+    ),\n      \"featureOfInterestLink\": item.get(\"FeatureOfInterest@iot.navigationLink\"),\n      \"metric\":\
+    \ observed_property.get(\"name\") or \"NO2\", \"value\": value, \"unit\": \"µg/m³\",\n      \"unitDefinition\"\
+    : uom.get(\"definition\"), \"class\": class_id, \"count\": count,\n      \"classificationRule\": source + \"\
+    #luchtkwaliteit-no2-\" + class_id, \"partialScore\": partial_score\n    })\nif not classified:\n    raise ValueError(\"\
+    Ten minste één SensorThings Observation is vereist\")\nfirst = classified[0]\nresult = {\"indicator\": expected_indicator,\
+    \ \"theme\": \"lucht\", \"healthFunction\": \"bescherming\",\n \"projectAreaId\": data[\"projectAreaId\"], \"\
+    areaType\": data[\"areaType\"], \"observedAt\": first[\"phenomenonTime\"],\n \"calculatedAt\": data[\"calculatedAt\"\
+    ], \"classificationSource\": source, \"aggregationMethod\": \"weighted-mean-by-count\",\n \"observations\":\
+    \ classified, \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\"\
+    : source}])}\nif data.get(\"scenario\") is not None: result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"\
+    remarks\") is not None: result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False,\
+    \ indent=2)"

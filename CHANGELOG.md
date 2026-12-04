@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 0.4 — 2026-12-04
+
+- `ogc.api.sta.Observation` geïmporteerd en geprofileerd voor GGO.
+- Nieuwe blokken `core.sta-observation` en `core.sta-observation-set`.
+- NO₂- en PM10-classificaties lezen SensorThings `result`, Datastream, ObservedProperty en unitOfMeasurement.
+- SensorThings-identificatie, tijd en navigatielinks blijven behouden tot in het score-resultaat.
+- `core.raw-observation-set` blijft als compatibiliteitsalias, maar verwijst nu naar de STA-set.
+- JSON-FG-eindvoorbeelden en ketenvalidatie toegevoegd.
+- Register: 53 Building Blocks en 19 uitvoerbare transformaties.
+
 ## 0.3 - 2026-12-04
 
 - Nieuw kernblok `geonovum-labs.ggo.core.raw-observation-set`.

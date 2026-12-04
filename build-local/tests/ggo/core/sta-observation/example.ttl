@@ -1,0 +1,20 @@
+@prefix ggo: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<file:///workspace/no2-observation-1> sosa:hasSimpleResult 1.85e+01 ;
+    sosa:phenomenonTime "2026-12-04T10:30:00Z" ;
+    sosa:resultTime "2026-12-04T10:35:00Z" ;
+    ggo:datastream <file:///workspace/no2-jaargemiddelde> ;
+    ggo:datastreamLink <https://example.org/v1.1/Observations('no2-observation-1')/Datastream> ;
+    ggo:featureOfInterestLink <https://example.org/v1.1/Observations('no2-observation-1')/FeatureOfInterest> ;
+    ggo:observationParameters [ ggo:count 1 ] .
+
+<file:///workspace/NO2> rdfs:isDefinedBy <https://dd.eionet.europa.eu/vocabulary/aq/pollutant/8> .
+
+<file:///workspace/no2-jaargemiddelde> qudt:hasUnit [ qudt:symbol "µg/m³" ;
+            rdfs:isDefinedBy <https://qudt.org/vocab/unit/MicroGM-PER-M3> ] ;
+    sosa:observedProperty <file:///workspace/NO2> .
+

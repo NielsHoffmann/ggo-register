@@ -1,0 +1,149 @@
+x-defs:
+  geonovum-labs.ggo.core.alert-result:
+    title: GGO-alert-resultaat
+    description: "Resultaat van \xE9\xE9n GGO-alert-indicator voor \xE9\xE9n plangebied."
+    type: object
+    additionalProperties: false
+    required:
+    - indicator
+    - resultType
+    - theme
+    - healthFunction
+    - projectAreaId
+    - areaType
+    - active
+    - evaluatedAt
+    - alertRule
+    - message
+    properties:
+      indicator:
+        type: string
+        minLength: 1
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#indicator
+      resultType:
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#resultType
+        enum:
+        - alert
+      theme:
+        type: string
+        minLength: 1
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#theme
+      healthFunction:
+        enum:
+        - bescherming
+        - bevordering
+        - omgevingsverordening
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#healthFunction
+      projectAreaId:
+        type: string
+        minLength: 1
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#projectAreaId
+      areaType:
+        type: string
+        enum:
+        - centrum-stedelijk
+        - buiten-centrum
+        - groenstedelijk
+        - centrum-dorps
+        - industrie
+        - bedrijven
+        - kantoren-en-publiek-intensieve-voorzieningen
+        - landelijk-gebied-stedelijk-uitloopgebied
+        - landelijk-gebied-agrarisch
+        - landelijk-gebied-verweving-van-functies
+        - landelijk-gebied-hoofdfunctie-natuur
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#areaType
+      scenario:
+        type: string
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#scenario
+      active:
+        type: boolean
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#active
+      evaluatedAt:
+        type: string
+        format: date-time
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#evaluatedAt
+      alertRule:
+        type: string
+        minLength: 1
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#alertRule
+      message:
+        type: string
+        minLength: 1
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#message
+      intersections:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required:
+          - layer
+          properties:
+            layer:
+              type: string
+            featureId:
+              type: string
+            featureName:
+              type: string
+            overlapAreaM2:
+              type: number
+              minimum: 0
+            overlapPercentage:
+              type: number
+              minimum: 0
+              maximum: 100
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#intersections
+      sourceData:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required:
+          - title
+          properties:
+            title:
+              type: string
+            uri:
+              type: string
+              format: uri
+            version:
+              type: string
+            retrievedAt:
+              type: string
+              format: date-time
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#sourceData
+      remarks:
+        type: string
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#remarks
+    x-bblocks-metadata:
+      itemIdentifier: geonovum-labs.ggo.core.alert-result
+      register: http://localhost:9090/register/build-local/register.json
+      version: '0.2'
+      dateOfLastChange: '2026-12-04'
+    x-schema-source: http://localhost:9090/register/build-local/annotated/ggo/core/alert-result/schema.yaml
+    x-schema-version: https://json-schema.org/draft/2020-12/schema
+title: "Drinkwater \u2013 bescherming drinkwaterwinning"
+description: Signaleert overlap met gebieden of zones voor de bescherming van drinkwaterwinning
+  en grondwatervoorraden.
+allOf:
+- $ref: http://localhost:9090/register/build-local/annotated/ggo/alert/drinkwater-bescherming-winning/schema-oas3.0.yaml#/x-defs/geonovum-labs.ggo.core.alert-result
+- type: object
+  properties:
+    indicator:
+      enum:
+      - geonovum-labs.ggo.alert.drinkwater-bescherming-winning
+    resultType:
+      enum:
+      - alert
+    theme:
+      enum:
+      - drinkwater
+    healthFunction:
+      enum:
+      - omgevingsverordening
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.alert.drinkwater-bescherming-winning
+  register: http://localhost:9090/register/build-local/register.json
+  version: '0.2'
+  dateOfLastChange: '2026-12-04'
+x-schema-version: https://json-schema.org/draft/2020-12/schema

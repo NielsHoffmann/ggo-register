@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Erfgoed \u2013 cultureel erfgoed",
+  "description": "Signaleert overlap met provinciaal aangeduide structuren of gebieden voor cultureel erfgoed.",
+  "allOf": [
+    {
+      "$ref": "http://localhost:9090/register/build-local/annotated/ggo/core/alert-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed"
+        },
+        "resultType": {
+          "const": "alert"
+        },
+        "theme": {
+          "const": "erfgoed"
+        },
+        "healthFunction": {
+          "const": "omgevingsverordening"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed",
+    "register": "http://localhost:9090/register/build-local/register.json",
+    "version": "0.2",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

@@ -1,18 +1,19 @@
 {
-  "name": "GGO-set van ruwe observaties",
-  "abstract": "Invoer voor een GGO-classificatietransformatie: numerieke observaties met eenheid en optioneel identificatie, meetgrootheid en gewicht/aantal.",
+  "name": "GGO-set van ruwe observaties (compatibiliteitsalias)",
+  "abstract": "Compatibiliteitsidentifier voor de SensorThings-gebaseerde observatieset; nieuwe implementaties gebruiken core.sta-observation-set.",
   "status": "under-development",
-  "dateTimeAddition": "2026-12-04T13:34:20Z",
+  "dateTimeAddition": "2026-12-04T15:06:01+01:00",
   "itemClass": "schema",
-  "version": "0.3",
+  "version": "0.4",
   "dateOfLastChange": "2026-12-04",
   "scope": "unstable",
   "tags": [
     "ggo",
-    "observatie",
-    "ruwe-waarde",
-    "classificatie",
-    "transformatie",
-    "provenance"
+    "sensorthings",
+    "compatibiliteit",
+    "observatie-set"
+  ],
+  "isProfileOf": [
+    "geonovum-labs.ggo.core.sta-observation-set"
   ]
 }

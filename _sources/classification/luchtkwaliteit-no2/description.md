@@ -1,14 +1,5 @@
-# Ruwe NO₂-observatie naar deelscore
+# SensorThings NO2-observaties naar GGO-deelscores
 
-Dit blok accepteert `geonovum-labs.ggo.core.raw-observation-set` en levert `geonovum-labs.ggo.core.classified-observation-set`. De bestaande transform `geonovum-labs.ggo.transform.luchtkwaliteit-no2` aggregeert de uitvoer naar een indicatorscore.
+Het blok profileert `geonovum-labs.ggo.core.sta-observation-set`. De transformatie `sta-observations-to-partial-scores` leest `result`, `phenomenonTime`, `resultTime`, de uitgewerkte `Datastream.ObservedProperty`, `Datastream.unitOfMeasurement` en de SensorThings-navigatielinks. De uitvoer voldoet aan `geonovum-labs.ggo.core.classified-observation-set`.
 
-| Regel | Concentratie | Deelscore | Kwaliteitsniveau |
-|---|---:|---:|---|
-| `lt-10` | < 10 µg/m³ | 10 | optimum |
-| `10-20` | 10 tot < 20 µg/m³ | 8 | basis |
-| `20-40` | 20 tot < 40 µg/m³ | 6 | minimum |
-| `gte-40` | ≥ 40 µg/m³ | 0 | onder-minimum |
-
-Een invoer van **18.5 µg/m³** levert klasse **`10-20`** en deelscore **8**.
-
-De grenzen staan in `classification.yaml`. Het blok is `under-development`; laat grenzen en regelidentificaties inhoudelijk vaststellen vóór productiegebruik.
+De klassegrenzen in `classification.yaml` blijven `under-development` tot inhoudelijke vaststelling.

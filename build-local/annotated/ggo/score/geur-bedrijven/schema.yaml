@@ -1,0 +1,21 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Geurhinder \u2013 bedrijven"
+description: Drukt de kwaliteit uit van geurhinder binnen het plangebied als gevolg
+  van bedrijven.
+allOf:
+- $ref: http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.geur-bedrijven
+    resultType:
+      const: score
+    theme:
+      const: geur
+    healthFunction:
+      const: bescherming
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.score.geur-bedrijven
+  register: http://localhost:9090/register/build-local/register.json
+  version: '0.2'
+  dateOfLastChange: '2026-12-04'

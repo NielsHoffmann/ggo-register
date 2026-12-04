@@ -1,10 +1,10 @@
 {
   "name": "Ruwe PM10-observatie naar deelscore",
-  "abstract": "Uitvoerbare transformatie van ruwe jaargemiddelde PM10 observaties in µg/m³ naar een GGO-klasse en deelscore.",
+  "abstract": "Uitvoerbare transformatie van SensorThings jaargemiddelde PM10 observaties in µg/m³ naar een GGO-klasse en deelscore.",
   "status": "under-development",
   "dateTimeAddition": "2026-12-04T13:34:20Z",
   "itemClass": "schema",
-  "version": "0.3",
+  "version": "0.4",
   "dateOfLastChange": "2026-12-04",
   "scope": "unstable",
   "tags": [
@@ -17,6 +17,6 @@
     "pm10"
   ],
   "isProfileOf": [
-    "geonovum-labs.ggo.core.raw-observation-set"
+    "geonovum-labs.ggo.core.sta-observation-set"
   ]
 }

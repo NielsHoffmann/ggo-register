@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Groen en gezondheid \u2013 openbaar groen",
+  "description": "Drukt de kwaliteit uit van de aanwezigheid en/of bereikbaarheid van openbaar groen binnen het plangebied.",
+  "allOf": [
+    {
+      "$ref": "http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "geonovum-labs.ggo.score.groen-openbaar-groen"
+        },
+        "resultType": {
+          "const": "score"
+        },
+        "theme": {
+          "const": "groen-en-gezondheid"
+        },
+        "healthFunction": {
+          "const": "bevordering"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "geonovum-labs.ggo.score.groen-openbaar-groen",
+    "register": "http://localhost:9090/register/build-local/register.json",
+    "version": "0.2",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

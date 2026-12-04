@@ -1,0 +1,6 @@
+examples:
+- title: NO₂ als SensorThings Observation
+  content: Zelfstandige Observation met uitgewerkte Datastream en herleidbare bronlinks.
+  snippets:
+  - language: json
+    ref: example.json

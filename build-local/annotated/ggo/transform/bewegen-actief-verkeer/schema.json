@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Observaties naar score \u2013 Bewegen \u2013 actief verkeer",
+  "allOf": [
+    {
+      "$ref": "http://localhost:9090/register/build-local/annotated/ggo/core/classified-observation-set/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "geonovum-labs.ggo.score.bewegen-actief-verkeer"
+        },
+        "theme": {
+          "const": "bewegen"
+        },
+        "healthFunction": {
+          "const": "bevordering"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "geonovum-labs.ggo.transform.bewegen-actief-verkeer",
+    "register": "http://localhost:9090/register/build-local/register.json",
+    "version": "0.2",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

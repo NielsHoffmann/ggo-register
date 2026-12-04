@@ -1,9 +1,12 @@
 name: GGO-indicatoren Provincie Utrecht
-abstract: OGC Blocks voor GGO-observaties, classificaties, deelscores, scores en alerts, inclusief een volledige luchtkwaliteitsketen.
-description: Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO), met afzonderlijke blokken voor ruwe observaties, classificatie naar deelscores en aggregatie naar indicatorscores.
+abstract: OGC Blocks voor GGO-observaties als OGC SensorThings API Observations, classificaties, deelscores, scores
+  en alerts.
+description: Register voor de Utrechtse GGO-methodiek met SensorThings Observation-profielen, classificatie naar
+  deelscores en aggregatie naar JSON-FG-compatibele indicatorscores.
 identifier-prefix: geonovum-labs.ggo.
 imports:
 - default
+- https://ogcincubator.github.io/bblocks-sta/build/register.json
 schema-oas30-downcompile: true
 viewer:
   show-imported-depth: 0

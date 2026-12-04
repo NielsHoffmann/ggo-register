@@ -1,0 +1,12 @@
+Validation report for geonovum-labs.ggo.transform.geluid-windturbines - Observaties naar score – Geluid – windturbines
+=== Files ===
+Using example.json from test resources
+JSON-LD context is present - uplifting
+Output JSON-LD example.jsonld created
+Output Turtle example.ttl created
+=== End Files ===
+
+=== JSON Schema ===
+Validation passed
+=== End JSON Schema ===
+

@@ -1,0 +1,20 @@
+{
+  "@context": {
+    "ggo": "https://data.provincie-utrecht.nl/def/ggo#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "indicator": "ggo:indicator",
+    "theme": "ggo:theme",
+    "healthFunction": "ggo:healthFunction",
+    "projectAreaId": "ggo:projectAreaId",
+    "areaType": "ggo:areaType",
+    "scenario": "ggo:scenario",
+    "calculatedAt": "ggo:calculatedAt",
+    "observations": {
+      "@id": "sosa:hasMember",
+      "@container": "@set"
+    },
+    "sourceData": "prov:hadPrimarySource",
+    "remarks": "ggo:remarks"
+  }
+}

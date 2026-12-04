@@ -1,0 +1,17 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Observaties naar score \u2013 Luchtkwaliteit \u2013 NO\u2082"
+allOf:
+- $ref: http://localhost:9090/register/build-local/annotated/ggo/core/classified-observation-set/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.luchtkwaliteit-no2
+    theme:
+      const: lucht
+    healthFunction:
+      const: bescherming
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.transform.luchtkwaliteit-no2
+  register: http://localhost:9090/register/build-local/register.json
+  version: '0.4'
+  dateOfLastChange: '2026-12-04'

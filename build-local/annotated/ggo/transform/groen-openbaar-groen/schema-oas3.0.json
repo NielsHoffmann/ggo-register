@@ -1,0 +1,284 @@
+{
+  "x-defs": {
+    "geonovum-labs.ggo.core.classified-observation-set": {
+      "title": "GGO-set van geclassificeerde observaties",
+      "description": "Expliciete koppeling tussen SensorThings Observations, GGO-classificatieregels en deelscores.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "indicator",
+        "theme",
+        "healthFunction",
+        "projectAreaId",
+        "areaType",
+        "observedAt",
+        "calculatedAt",
+        "classificationSource",
+        "aggregationMethod",
+        "observations"
+      ],
+      "properties": {
+        "indicator": {
+          "type": "string",
+          "minLength": 1,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#indicator"
+        },
+        "theme": {
+          "type": "string",
+          "minLength": 1,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#theme"
+        },
+        "healthFunction": {
+          "enum": [
+            "bescherming",
+            "bevordering"
+          ],
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#healthFunction"
+        },
+        "projectAreaId": {
+          "type": "string",
+          "minLength": 1,
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId"
+        },
+        "areaType": {
+          "type": "string",
+          "enum": [
+            "centrum-stedelijk",
+            "buiten-centrum",
+            "groenstedelijk",
+            "centrum-dorps",
+            "industrie",
+            "bedrijven",
+            "kantoren-en-publiek-intensieve-voorzieningen",
+            "landelijk-gebied-stedelijk-uitloopgebied",
+            "landelijk-gebied-agrarisch",
+            "landelijk-gebied-verweving-van-functies",
+            "landelijk-gebied-hoofdfunctie-natuur"
+          ],
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#areaType"
+        },
+        "scenario": {
+          "type": "string",
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#scenario"
+        },
+        "observedAt": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Afgeleid uit phenomenonTime van de eerste Observation; kan een SensorThings TimeInstant of TimePeriod zijn.",
+          "x-jsonld-id": "http://www.w3.org/ns/sosa/resultTime"
+        },
+        "calculatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt"
+        },
+        "classificationSource": {
+          "type": "string",
+          "format": "uri",
+          "description": "Bron van de indicatorspecifieke classificatietabel.",
+          "x-jsonld-id": "http://www.w3.org/ns/prov#hadPrimarySource"
+        },
+        "aggregationMethod": {
+          "description": "Eindscore = som(aantal \u00d7 deelscore) / som(aantal), daarna begrensd op 0\u201310.",
+          "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#aggregationMethod",
+          "enum": [
+            "weighted-mean-by-count"
+          ]
+        },
+        "observations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "observationId",
+              "metric",
+              "class",
+              "count",
+              "classificationRule",
+              "partialScore"
+            ],
+            "properties": {
+              "observationId": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "@id"
+              },
+              "metric": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "http://www.w3.org/ns/sosa/observedProperty"
+              },
+              "value": {
+                "oneOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "string"
+                  }
+                ],
+                "x-jsonld-id": "http://www.w3.org/ns/sosa/hasSimpleResult"
+              },
+              "unit": {
+                "type": "string",
+                "x-jsonld-id": "http://qudt.org/schema/qudt/unit"
+              },
+              "class": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#observationClass"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0,
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#count"
+              },
+              "classificationRule": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "http://www.w3.org/ns/prov#wasDerivedFrom"
+              },
+              "partialScore": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 11,
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
+              },
+              "staObservationId": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ],
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#staObservationId"
+              },
+              "staSelfLink": {
+                "type": "string",
+                "format": "uri",
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#staSelfLink",
+                "x-jsonld-type": "@id"
+              },
+              "phenomenonTime": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "http://www.w3.org/ns/sosa/phenomenonTime"
+              },
+              "resultTime": {
+                "type": "string",
+                "format": "date-time",
+                "x-jsonld-id": "http://www.w3.org/ns/sosa/resultTime"
+              },
+              "datastreamId": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ],
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#datastreamId"
+              },
+              "datastreamLink": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#datastreamLink",
+                "x-jsonld-type": "@id"
+              },
+              "featureOfInterestLink": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest",
+                "x-jsonld-type": "@id"
+              },
+              "unitDefinition": {
+                "type": "string",
+                "format": "uri",
+                "x-jsonld-id": "http://qudt.org/schema/qudt/unit",
+                "x-jsonld-type": "@id"
+              }
+            }
+          },
+          "x-jsonld-id": "http://www.w3.org/ns/sosa/hasMember",
+          "x-jsonld-container": "@set"
+        },
+        "sourceData": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "title"
+            ],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "uri": {
+                "type": "string",
+                "format": "uri"
+              },
+              "version": {
+                "type": "string"
+              },
+              "retrievedAt": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          },
+          "x-jsonld-id": "http://www.w3.org/ns/prov#hadPrimarySource"
+        },
+        "remarks": {
+          "type": "string"
+        }
+      },
+      "x-bblocks-metadata": {
+        "itemIdentifier": "geonovum-labs.ggo.core.classified-observation-set",
+        "register": "http://localhost:9090/register/build-local/register.json",
+        "version": "0.4",
+        "dateOfLastChange": "2026-12-04"
+      },
+      "x-schema-source": "http://localhost:9090/register/build-local/annotated/ggo/core/classified-observation-set/schema.json",
+      "x-schema-version": "https://json-schema.org/draft/2020-12/schema"
+    }
+  },
+  "title": "Observaties naar score \u2013 Groen en gezondheid \u2013 openbaar groen",
+  "allOf": [
+    {
+      "$ref": "http://localhost:9090/register/build-local/annotated/ggo/transform/groen-openbaar-groen/schema-oas3.0.json#/x-defs/geonovum-labs.ggo.core.classified-observation-set"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "enum": [
+            "geonovum-labs.ggo.score.groen-openbaar-groen"
+          ]
+        },
+        "theme": {
+          "enum": [
+            "groen-en-gezondheid"
+          ]
+        },
+        "healthFunction": {
+          "enum": [
+            "bevordering"
+          ]
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "geonovum-labs.ggo.transform.groen-openbaar-groen",
+    "register": "http://localhost:9090/register/build-local/register.json",
+    "version": "0.2",
+    "dateOfLastChange": "2026-12-04"
+  },
+  "x-schema-version": "https://json-schema.org/draft/2020-12/schema"
+}

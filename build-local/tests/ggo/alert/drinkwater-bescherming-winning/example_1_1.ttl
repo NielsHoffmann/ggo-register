@@ -1,0 +1,15 @@
+@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] ns1:active true ;
+    ns1:alertRule "Fictieve regel voor Drinkwater – bescherming drinkwaterwinning; vervang door de vastgestelde GGO-alertregel." ;
+    ns1:areaType "buiten-centrum" ;
+    ns1:evaluatedAt "2026-12-02T14:17:08Z" ;
+    ns1:healthFunction "omgevingsverordening" ;
+    ns1:indicator "geonovum-labs.ggo.alert.drinkwater-bescherming-winning" ;
+    ns1:message "Voorbeeldalert voor Drinkwater – bescherming drinkwaterwinning: voer een inhoudelijke en, waar relevant, juridische beoordeling uit." ;
+    ns1:projectAreaId "voorbeeld-plangebied" ;
+    ns1:resultType "alert" ;
+    ns1:scenario "voorbeeldvariant" ;
+    ns1:theme "drinkwater" .
+

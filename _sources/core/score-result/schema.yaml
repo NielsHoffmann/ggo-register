@@ -1,7 +1,7 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: GGO-score-resultaat
-description: Resultaat van één GGO-score-indicator voor één plangebied. Scores worden
-  per indicator bepaald; er is geen totaalscore over indicatoren.
+description: Resultaat van één GGO-score-indicator voor één plangebied. Scores worden per indicator bepaald; er
+  is geen totaalscore over indicatoren.
 type: object
 additionalProperties: false
 required:
@@ -101,15 +101,40 @@ properties:
         classificationRule:
           type: string
           minLength: 1
-          description: Identificatie of verwijzing van de toegepaste rij/regel uit
-            de classificatietabel.
+          description: Identificatie of verwijzing van de toegepaste rij/regel uit de classificatietabel.
         partialScore:
           type: number
           minimum: 0
           maximum: 11
-          description: De scoreklasse die de classificatieregel aan deze observatie
-            toekent; 11 is toegestaan als interne bovengrens en wordt in het eindresultaat
-            begrensd op 10.
+          description: De scoreklasse die de classificatieregel aan deze observatie toekent; 11 is toegestaan als
+            interne bovengrens en wordt in het eindresultaat begrensd op 10.
+        staObservationId:
+          oneOf:
+          - type: string
+          - type: integer
+          description: Exacte @iot.id van de SensorThings Observation.
+        staSelfLink:
+          type: string
+          format: uri
+        phenomenonTime:
+          type: string
+          minLength: 1
+        resultTime:
+          type: string
+          format: date-time
+        datastreamId:
+          oneOf:
+          - type: string
+          - type: integer
+        datastreamLink:
+          type: string
+          minLength: 1
+        featureOfInterestLink:
+          type: string
+          minLength: 1
+        unitDefinition:
+          type: string
+          format: uri
   sourceData:
     type: array
     items:

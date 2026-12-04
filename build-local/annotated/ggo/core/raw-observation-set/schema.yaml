@@ -1,0 +1,25 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: GGO-set van ruwe observaties (compatibiliteitsalias)
+$ref: http://localhost:9090/register/build-local/annotated/ggo/core/sta-observation-set/schema.yaml
+x-jsonld-extra-terms:
+  indicator: https://data.provincie-utrecht.nl/def/ggo#indicator
+  theme: https://data.provincie-utrecht.nl/def/ggo#theme
+  healthFunction: https://data.provincie-utrecht.nl/def/ggo#healthFunction
+  projectAreaId: https://data.provincie-utrecht.nl/def/ggo#projectAreaId
+  areaType: https://data.provincie-utrecht.nl/def/ggo#areaType
+  scenario: https://data.provincie-utrecht.nl/def/ggo#scenario
+  calculatedAt: https://data.provincie-utrecht.nl/def/ggo#calculatedAt
+  observations:
+    x-jsonld-id: http://www.w3.org/ns/sosa/hasMember
+    x-jsonld-container: '@set'
+  sourceData: http://www.w3.org/ns/prov#hadPrimarySource
+  remarks: https://data.provincie-utrecht.nl/def/ggo#remarks
+x-jsonld-prefixes:
+  ggo: https://data.provincie-utrecht.nl/def/ggo#
+  sosa: http://www.w3.org/ns/sosa/
+  prov: http://www.w3.org/ns/prov#
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.core.raw-observation-set
+  register: http://localhost:9090/register/build-local/register.json
+  version: '0.4'
+  dateOfLastChange: '2026-12-04'

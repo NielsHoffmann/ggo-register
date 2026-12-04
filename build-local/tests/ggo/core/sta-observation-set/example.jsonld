@@ -1,0 +1,48 @@
+{
+  "@context": "http://localhost:9090/register/build-local/annotated/ggo/core/sta-observation-set/context.jsonld",
+  "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
+  "theme": "lucht",
+  "healthFunction": "bescherming",
+  "projectAreaId": "urn:example:ggo:plangebied:no2-001",
+  "areaType": "buiten-centrum",
+  "scenario": "feature-demo",
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "observations": [
+    {
+      "@iot.id": "no2-observation-1",
+      "@iot.selfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "result": 18.5,
+      "parameters": {
+        "ggo:count": 1
+      },
+      "Datastream@iot.navigationLink": "https://example.org/v1.1/Observations('no2-observation-1')/Datastream",
+      "FeatureOfInterest@iot.navigationLink": "https://example.org/v1.1/Observations('no2-observation-1')/FeatureOfInterest",
+      "Datastream": {
+        "@iot.id": "no2-jaargemiddelde",
+        "name": "NO\u2082-jaargemiddelde",
+        "description": "Synthetische GGO-demodatastream",
+        "unitOfMeasurement": {
+          "name": "microgram per kubieke meter",
+          "symbol": "\u00b5g/m\u00b3",
+          "definition": "https://qudt.org/vocab/unit/MicroGM-PER-M3"
+        },
+        "ObservedProperty": {
+          "@iot.id": "NO2",
+          "name": "jaargemiddelde NO\u2082",
+          "description": "Stikstofdioxideconcentratie",
+          "definition": "https://dd.eionet.europa.eu/vocabulary/aq/pollutant/8"
+        }
+      }
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
+      "retrievedAt": "2026-12-04T11:00:00Z"
+    }
+  ],
+  "remarks": "Niet gebruiken voor besluitvorming."
+}

@@ -1,7 +1,6 @@
 $schema: https://json-schema.org/draft/2020-12/schema
 title: GGO-set van geclassificeerde observaties
-description: Een expliciete en herleidbare koppeling tussen bronobservaties, classificatieregels
-  uit een indicatortabel en deelscores.
+description: Expliciete koppeling tussen SensorThings Observations, GGO-classificatieregels en deelscores.
 type: object
 additionalProperties: false
 required:
@@ -47,7 +46,9 @@ properties:
     type: string
   observedAt:
     type: string
-    format: date-time
+    minLength: 1
+    description: Afgeleid uit phenomenonTime van de eerste Observation; kan een SensorThings TimeInstant of TimePeriod
+      zijn.
   calculatedAt:
     type: string
     format: date-time
@@ -57,8 +58,7 @@ properties:
     description: Bron van de indicatorspecifieke classificatietabel.
   aggregationMethod:
     const: weighted-mean-by-count
-    description: Eindscore = som(aantal × deelscore) / som(aantal), daarna begrensd
-      op 0–10.
+    description: Eindscore = som(aantal × deelscore) / som(aantal), daarna begrensd op 0–10.
   observations:
     type: array
     minItems: 1
@@ -98,6 +98,32 @@ properties:
           type: number
           minimum: 0
           maximum: 11
+        staObservationId:
+          oneOf:
+          - type: string
+          - type: integer
+        staSelfLink:
+          type: string
+          format: uri
+        phenomenonTime:
+          type: string
+          minLength: 1
+        resultTime:
+          type: string
+          format: date-time
+        datastreamId:
+          oneOf:
+          - type: string
+          - type: integer
+        datastreamLink:
+          type: string
+          minLength: 1
+        featureOfInterestLink:
+          type: string
+          minLength: 1
+        unitDefinition:
+          type: string
+          format: uri
   sourceData:
     type: array
     items:

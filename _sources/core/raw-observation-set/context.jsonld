@@ -1,22 +1,20 @@
 {
   "@context": {
-    "indicator": "https://data.provincie-utrecht.nl/def/ggo#indicator",
-    "theme": "https://data.provincie-utrecht.nl/def/ggo#theme",
-    "healthFunction": "https://data.provincie-utrecht.nl/def/ggo#healthFunction",
-    "projectAreaId": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId",
-    "areaType": "https://data.provincie-utrecht.nl/def/ggo#areaType",
-    "scenario": "https://data.provincie-utrecht.nl/def/ggo#scenario",
-    "observedAt": "http://www.w3.org/ns/sosa/resultTime",
-    "calculatedAt": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt",
+    "ggo": "https://data.provincie-utrecht.nl/def/ggo#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "indicator": "ggo:indicator",
+    "theme": "ggo:theme",
+    "healthFunction": "ggo:healthFunction",
+    "projectAreaId": "ggo:projectAreaId",
+    "areaType": "ggo:areaType",
+    "scenario": "ggo:scenario",
+    "calculatedAt": "ggo:calculatedAt",
     "observations": {
-      "@id": "http://www.w3.org/ns/sosa/hasMember",
+      "@id": "sosa:hasMember",
       "@container": "@set"
     },
-    "observationId": "@id",
-    "metric": "http://www.w3.org/ns/sosa/observedProperty",
-    "value": "http://www.w3.org/ns/sosa/hasSimpleResult",
-    "unit": "http://qudt.org/schema/qudt/unit",
-    "count": "https://data.provincie-utrecht.nl/def/ggo#count",
-    "sourceData": "http://www.w3.org/ns/prov#hadPrimarySource"
+    "sourceData": "prov:hadPrimarySource",
+    "remarks": "ggo:remarks"
   }
 }

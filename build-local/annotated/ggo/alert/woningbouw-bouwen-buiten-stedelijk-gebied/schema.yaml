@@ -1,0 +1,21 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: "Woningbouw \u2013 bouwen buiten stedelijk gebied"
+description: Signaleert dat de mogelijkheden en voorwaarden voor bouwen buiten stedelijk
+  gebied moeten worden betrokken.
+allOf:
+- $ref: http://localhost:9090/register/build-local/annotated/ggo/core/alert-result/schema.yaml
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied
+    resultType:
+      const: alert
+    theme:
+      const: woningbouw
+    healthFunction:
+      const: omgevingsverordening
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied
+  register: http://localhost:9090/register/build-local/register.json
+  version: '0.2'
+  dateOfLastChange: '2026-12-04'

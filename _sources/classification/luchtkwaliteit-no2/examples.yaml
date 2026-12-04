@@ -1,6 +1,6 @@
 examples:
-- title: Classificatie van 18.5 µg/m³ NO2
-  content: De transformatie voegt klasse, regelherkomst en deelscore toe.
+- title: NO2 SensorThings Observations naar GGO-deelscores
+  content: Invoer voor de uitvoerbare classificatietransformatie.
   snippets:
   - language: json
     ref: example.json

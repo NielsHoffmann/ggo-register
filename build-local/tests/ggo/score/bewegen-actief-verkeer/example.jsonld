@@ -1,0 +1,14 @@
+{
+  "@context": "http://localhost:9090/register/build-local/annotated/ggo/score/bewegen-actief-verkeer/context.jsonld",
+  "indicator": "geonovum-labs.ggo.score.bewegen-actief-verkeer",
+  "resultType": "score",
+  "theme": "bewegen",
+  "healthFunction": "bevordering",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "voorbeeldvariant",
+  "score": 8,
+  "qualityLevel": "basis",
+  "calculatedAt": "2026-12-02T14:17:08Z",
+  "method": "Fictief voorbeeld voor Bewegen \u2013 actief verkeer; vervang door de vastgestelde GGO-rekenformule."
+}

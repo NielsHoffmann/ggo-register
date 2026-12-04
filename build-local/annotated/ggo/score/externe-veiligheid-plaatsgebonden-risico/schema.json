@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Externe veiligheid \u2013 plaatsgebonden risico",
+  "description": "Drukt de kwaliteit uit van het plaatsgebonden risico binnen het plangebied.",
+  "allOf": [
+    {
+      "$ref": "http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "indicator": {
+          "const": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico"
+        },
+        "resultType": {
+          "const": "score"
+        },
+        "theme": {
+          "const": "externe-veiligheid"
+        },
+        "healthFunction": {
+          "const": "bescherming"
+        }
+      }
+    }
+  ],
+  "x-bblocks-metadata": {
+    "itemIdentifier": "geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico",
+    "register": "http://localhost:9090/register/build-local/register.json",
+    "version": "0.2",
+    "dateOfLastChange": "2026-12-04"
+  }
+}

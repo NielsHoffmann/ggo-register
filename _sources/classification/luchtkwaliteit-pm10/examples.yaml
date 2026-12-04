@@ -1,6 +1,6 @@
 examples:
-- title: Classificatie van 15.2 µg/m³ PM10
-  content: De transformatie voegt klasse, regelherkomst en deelscore toe.
+- title: PM10 SensorThings Observations naar GGO-deelscores
+  content: Invoer voor de uitvoerbare classificatietransformatie.
   snippets:
   - language: json
     ref: example.json

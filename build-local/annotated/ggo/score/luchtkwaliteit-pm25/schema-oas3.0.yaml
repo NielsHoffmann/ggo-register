@@ -1,0 +1,223 @@
+x-defs:
+  geonovum-labs.ggo.core.score-result:
+    title: GGO-score-resultaat
+    description: "Resultaat van \xE9\xE9n GGO-score-indicator voor \xE9\xE9n plangebied.
+      Scores worden per indicator bepaald; er is geen totaalscore over indicatoren."
+    type: object
+    additionalProperties: false
+    required:
+    - indicator
+    - resultType
+    - theme
+    - healthFunction
+    - projectAreaId
+    - areaType
+    - score
+    - qualityLevel
+    - calculatedAt
+    - method
+    properties:
+      indicator:
+        type: string
+        minLength: 1
+        description: Volledige identifier van het indicatorspecifieke OGC Block.
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#indicator
+      resultType:
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#resultType
+        enum:
+        - score
+      theme:
+        type: string
+        minLength: 1
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#theme
+      healthFunction:
+        enum:
+        - bescherming
+        - bevordering
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#healthFunction
+      projectAreaId:
+        type: string
+        minLength: 1
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#projectAreaId
+      areaType:
+        type: string
+        enum:
+        - centrum-stedelijk
+        - buiten-centrum
+        - groenstedelijk
+        - centrum-dorps
+        - industrie
+        - bedrijven
+        - kantoren-en-publiek-intensieve-voorzieningen
+        - landelijk-gebied-stedelijk-uitloopgebied
+        - landelijk-gebied-agrarisch
+        - landelijk-gebied-verweving-van-functies
+        - landelijk-gebied-hoofdfunctie-natuur
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#areaType
+      scenario:
+        type: string
+        description: Bijvoorbeeld uitgangssituatie, planvariant A of voorkeursalternatief.
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#scenario
+      score:
+        type: number
+        minimum: 0
+        maximum: 10
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#score
+      qualityLevel:
+        enum:
+        - onder-minimum
+        - minimum
+        - tussen-minimum-en-basis
+        - basis
+        - tussen-basis-en-optimum
+        - optimum
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#qualityLevel
+      calculatedAt:
+        type: string
+        format: date-time
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#calculatedAt
+      method:
+        type: string
+        minLength: 1
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#method
+      observations:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required:
+          - metric
+          properties:
+            metric:
+              type: string
+            value:
+              oneOf:
+              - type: number
+              - type: integer
+              - type: string
+              - type: boolean
+            unit:
+              type: string
+            class:
+              type: string
+            count:
+              type: integer
+              minimum: 0
+            percentage:
+              type: number
+              minimum: 0
+              maximum: 100
+            observationId:
+              type: string
+              minLength: 1
+              description: Stabiele identificatie van de bronobservatie binnen de
+                berekening.
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#observationId
+            classificationRule:
+              type: string
+              minLength: 1
+              description: Identificatie of verwijzing van de toegepaste rij/regel
+                uit de classificatietabel.
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#classificationRule
+            partialScore:
+              type: number
+              minimum: 0
+              maximum: 11
+              description: De scoreklasse die de classificatieregel aan deze observatie
+                toekent; 11 is toegestaan als interne bovengrens en wordt in het eindresultaat
+                begrensd op 10.
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#partialScore
+            staObservationId:
+              oneOf:
+              - type: string
+              - type: integer
+              description: Exacte @iot.id van de SensorThings Observation.
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#staObservationId
+            staSelfLink:
+              type: string
+              format: uri
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#staSelfLink
+              x-jsonld-type: '@id'
+            phenomenonTime:
+              type: string
+              minLength: 1
+              x-jsonld-id: http://www.w3.org/ns/sosa/phenomenonTime
+            resultTime:
+              type: string
+              format: date-time
+              x-jsonld-id: http://www.w3.org/ns/sosa/resultTime
+            datastreamId:
+              oneOf:
+              - type: string
+              - type: integer
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#datastreamId
+            datastreamLink:
+              type: string
+              minLength: 1
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#datastreamLink
+              x-jsonld-type: '@id'
+            featureOfInterestLink:
+              type: string
+              minLength: 1
+              x-jsonld-id: http://www.w3.org/ns/sosa/hasFeatureOfInterest
+              x-jsonld-type: '@id'
+            unitDefinition:
+              type: string
+              format: uri
+              x-jsonld-id: http://qudt.org/schema/qudt/unit
+              x-jsonld-type: '@id'
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#observations
+      sourceData:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required:
+          - title
+          properties:
+            title:
+              type: string
+            uri:
+              type: string
+              format: uri
+            version:
+              type: string
+            retrievedAt:
+              type: string
+              format: date-time
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#sourceData
+      remarks:
+        type: string
+        x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#remarks
+    x-bblocks-metadata:
+      itemIdentifier: geonovum-labs.ggo.core.score-result
+      register: http://localhost:9090/register/build-local/register.json
+      version: '0.4'
+      dateOfLastChange: '2026-12-04'
+    x-schema-source: http://localhost:9090/register/build-local/annotated/ggo/core/score-result/schema.yaml
+    x-schema-version: https://json-schema.org/draft/2020-12/schema
+title: "Luchtkwaliteit \u2013 PM2,5"
+description: Drukt de luchtkwaliteit uit aan de hand van PM2,5-concentratieklassen
+  en de daaraan blootgestelde woningen of populatie.
+allOf:
+- $ref: http://localhost:9090/register/build-local/annotated/ggo/score/luchtkwaliteit-pm25/schema-oas3.0.yaml#/x-defs/geonovum-labs.ggo.core.score-result
+- type: object
+  properties:
+    indicator:
+      enum:
+      - geonovum-labs.ggo.score.luchtkwaliteit-pm25
+    resultType:
+      enum:
+      - score
+    theme:
+      enum:
+      - lucht
+    healthFunction:
+      enum:
+      - bescherming
+x-bblocks-metadata:
+  itemIdentifier: geonovum-labs.ggo.score.luchtkwaliteit-pm25
+  register: http://localhost:9090/register/build-local/register.json
+  version: '0.2'
+  dateOfLastChange: '2026-12-04'
+x-schema-version: https://json-schema.org/draft/2020-12/schema

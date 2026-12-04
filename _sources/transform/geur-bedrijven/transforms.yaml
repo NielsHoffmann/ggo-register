@@ -9,49 +9,24 @@ transforms:
   outputs:
     mediaTypes:
     - application/json
-  code: |
-    import json
-    data = json.loads(input_data)
-    expected_indicator = 'geonovum-labs.ggo.score.geur-bedrijven'
-    if data.get("indicator") != expected_indicator:
-        raise ValueError("Deze transformatie accepteert alleen " + expected_indicator)
-    observations = data.get("observations") or []
-    total_count = sum(item["count"] for item in observations)
-    if total_count <= 0:
-        raise ValueError("De som van observations[].count moet groter dan nul zijn")
-    raw_score = sum(item["count"] * item["partialScore"] for item in observations) / total_count
-    score = round(max(0, min(10, raw_score)), 2)
-    if score >= 10:
-        quality_level = "optimum"
-    elif score > 8:
-        quality_level = "tussen-basis-en-optimum"
-    elif score == 8:
-        quality_level = "basis"
-    elif score > 6:
-        quality_level = "tussen-minimum-en-basis"
-    elif score == 6:
-        quality_level = "minimum"
-    else:
-        quality_level = "onder-minimum"
-    result_observations = []
-    for item in observations:
-        result_observations.append({k: item[k] for k in ("observationId", "metric", "value", "unit", "class", "count", "classificationRule", "partialScore") if k in item})
-    result = {
-        "indicator": expected_indicator,
-        "resultType": "score",
-        "theme": 'geur',
-        "healthFunction": 'bescherming',
-        "projectAreaId": data["projectAreaId"],
-        "areaType": data["areaType"],
-        "score": score,
-        "qualityLevel": quality_level,
-        "calculatedAt": data["calculatedAt"],
-        "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
-        "observations": result_observations,
-        "sourceData": data.get("sourceData", [{"title": "Technische beschrijving GGO", "uri": data["classificationSource"]}])
-    }
-    if data.get("scenario") is not None:
-        result["scenario"] = data["scenario"]
-    if data.get("remarks") is not None:
-        result["remarks"] = data["remarks"]
-    output_data = json.dumps(result, ensure_ascii=False, indent=2)
+  code: "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geur-bedrijven'\n\
+    if data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen\
+    \ \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"\
+    ] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet\
+    \ groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations)\
+    \ / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\
+    \nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"\
+    basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level\
+    \ = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n\
+    \    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\"\
+    , \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\"\
+    , \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if\
+    \ k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\"\
+    : 'geur',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\"\
+    : data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"\
+    calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10;\
+    \ regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n\
+    \    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"\
+    classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"\
+    ]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result,\
+    \ ensure_ascii=False, indent=2)\n"
