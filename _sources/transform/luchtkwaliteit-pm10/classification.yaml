@@ -6,5 +6,6 @@ binding:
   partialScore: observations[].partialScore
   weight: observations[].count
 aggregation: sum(count * partialScore) / sum(count), capped to [0, 10]
-note: De bronrij wordt in elk observatierecord vastgelegd; zo kan een gewijzigde tabel
-  worden gebruikt zonder historische resultaten onherleidbaar te maken.
+note: De bronrij wordt in elk observatierecord vastgelegd; zo kan een gewijzigde tabel worden gebruikt zonder historische resultaten onherleidbaar te maken.
+upstreamProfile: geonovum-labs.ggo.classification.luchtkwaliteit-pm10
+chain: raw observation -> classification/partialScore -> weighted aggregation -> indicator score

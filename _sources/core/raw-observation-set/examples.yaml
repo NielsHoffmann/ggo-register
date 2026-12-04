@@ -1,0 +1,6 @@
+examples:
+- title: Ruwe NO₂-observatie
+  content: Minimale invoer met de waarde uit de featuredemo.
+  snippets:
+  - language: json
+    ref: example.json

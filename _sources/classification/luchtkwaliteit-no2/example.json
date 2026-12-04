@@ -1,0 +1,21 @@
+{
+  "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
+  "projectAreaId": "voorbeeld-plangebied",
+  "areaType": "buiten-centrum",
+  "scenario": "feature-demo",
+  "observedAt": "2026-12-04T10:30:00Z",
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "observations": [
+    {
+      "value": 18.5,
+      "unit": "µg/m³"
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Synthetische observatie voor de GGO-featuredemo",
+      "version": "0.3",
+      "retrievedAt": "2026-12-04T11:00:00Z"
+    }
+  ]
+}

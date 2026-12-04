@@ -1,5 +1,7 @@
 # Observaties naar score – Luchtkwaliteit – NO₂
 
+De ruwe meetwaarde wordt eerst geclassificeerd door `geonovum-labs.ggo.classification.luchtkwaliteit-no2`. De uitvoer daarvan is de invoer van dit aggregatieblok.
+
 Dit blok profileert `geonovum-labs.ggo.core.classified-observation-set` voor `geonovum-labs.ggo.score.luchtkwaliteit-no2` en publiceert de Python-transformatie `observations-to-score`.
 
 De invoer legt per observatie de keten vast:

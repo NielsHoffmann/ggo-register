@@ -1,0 +1,48 @@
+source: https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html
+sourceSection: Indicator Luchtkwaliteit NO2 (SRM1/SRM2)
+metric: jaargemiddelde NO₂
+canonicalUnit: µg/m³
+acceptedUnitSpellings:
+- µg/m³
+- μg/m³
+- µg/m3
+- μg/m3
+- ug/m³
+- ug/m3
+boundaryConvention: lower inclusive; upper exclusive
+classes:
+- id: lt-10
+  label: < 10 µg/m³
+  lower: null
+  upper: 10
+  lowerInclusive: false
+  upperInclusive: false
+  partialScore: 10
+  qualityLevel: optimum
+- id: 10-20
+  label: 10 tot < 20 µg/m³
+  lower: 10
+  upper: 20
+  lowerInclusive: true
+  upperInclusive: false
+  partialScore: 8
+  qualityLevel: basis
+- id: 20-40
+  label: 20 tot < 40 µg/m³
+  lower: 20
+  upper: 40
+  lowerInclusive: true
+  upperInclusive: false
+  partialScore: 6
+  qualityLevel: minimum
+- id: gte-40
+  label: ≥ 40 µg/m³
+  lower: 40
+  upper: null
+  lowerInclusive: true
+  upperInclusive: null
+  partialScore: 0
+  qualityLevel: onder-minimum
+indicator: geonovum-labs.ggo.score.luchtkwaliteit-no2
+outputProfile: geonovum-labs.ggo.core.classified-observation-set
+note: 'Machineleesbare kwaliteitsklassen voor de demonstratieketen. Status under-development: inhoudelijk vaststellen vóór productiegebruik.'

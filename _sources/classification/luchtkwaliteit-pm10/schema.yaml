@@ -1,0 +1,8 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Ruwe PM10-observatie naar deelscore
+allOf:
+- $ref: bblocks://geonovum-labs.ggo.core.raw-observation-set
+- type: object
+  properties:
+    indicator:
+      const: geonovum-labs.ggo.score.luchtkwaliteit-pm10
