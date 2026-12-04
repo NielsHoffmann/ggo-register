@@ -1,7 +1,7 @@
 
 # Observaties naar score – Luchtkwaliteit – PM10 (Schema)
 
-`geonovum-labs.ggo.transform.luchtkwaliteit-pm10` *v0.3*
+`geonovum-labs.ggo.transform.luchtkwaliteit-pm10` *v0.4*
 
 Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Luchtkwaliteit – PM10.
 
@@ -33,48 +33,41 @@ Fictieve aantallen. Elke observatie verwijst expliciet naar de toegepaste tabelr
   "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
   "theme": "lucht",
   "healthFunction": "bescherming",
-  "projectAreaId": "voorbeeld-plangebied",
-  "areaType": "buiten-centrum",
-  "scenario": "voorbeeldvariant",
+  "projectAreaId": "urn:example:ggo:plangebied:pm10-001",
+  "areaType": "groenstedelijk",
   "observedAt": "2026-12-04T10:30:00Z",
   "calculatedAt": "2026-12-04T11:00:00Z",
   "classificationSource": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
   "aggregationMethod": "weighted-mean-by-count",
   "observations": [
     {
-      "observationId": "luchtkwaliteit-pm10-obs-1",
-      "metric": "luchtkwaliteit-pm10",
-      "class": "klasse-optimale-kwaliteit",
-      "count": 10,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-optimale-kwaliteit",
-      "partialScore": 10
-    },
-    {
-      "observationId": "luchtkwaliteit-pm10-obs-2",
-      "metric": "luchtkwaliteit-pm10",
-      "class": "klasse-basiskwaliteit",
-      "count": 20,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-basiskwaliteit",
+      "observationId": "pm10-observation-1",
+      "staObservationId": "pm10-observation-1",
+      "staSelfLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "datastreamId": "pm10-jaargemiddelde",
+      "datastreamLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream",
+      "featureOfInterestLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest",
+      "metric": "jaargemiddelde PM10",
+      "value": 15.2,
+      "unit": "µg/m³",
+      "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+      "class": "15-20",
+      "count": 1,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-15-20",
       "partialScore": 8
-    },
-    {
-      "observationId": "luchtkwaliteit-pm10-obs-3",
-      "metric": "luchtkwaliteit-pm10",
-      "class": "klasse-minimale-kwaliteit",
-      "count": 10,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-minimale-kwaliteit",
-      "partialScore": 6
     }
   ],
   "sourceData": [
     {
-      "title": "Technische beschrijving GGO",
-      "uri": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
-      "version": "geraadpleegde publieke versie",
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
       "retrievedAt": "2026-12-04T11:00:00Z"
     }
   ],
-  "remarks": "Fictieve aantallen; klasse, deelscore en classificatieregel maken de observatie-naar-scorekoppeling expliciet."
+  "scenario": "feature-demo",
+  "remarks": "Niet gebruiken voor besluitvorming."
 }
 
 ```
@@ -86,90 +79,80 @@ Fictieve aantallen. Elke observatie verwijst expliciet naar de toegepaste tabelr
   "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
   "theme": "lucht",
   "healthFunction": "bescherming",
-  "projectAreaId": "voorbeeld-plangebied",
-  "areaType": "buiten-centrum",
-  "scenario": "voorbeeldvariant",
+  "projectAreaId": "urn:example:ggo:plangebied:pm10-001",
+  "areaType": "groenstedelijk",
   "observedAt": "2026-12-04T10:30:00Z",
   "calculatedAt": "2026-12-04T11:00:00Z",
   "classificationSource": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
   "aggregationMethod": "weighted-mean-by-count",
   "observations": [
     {
-      "observationId": "luchtkwaliteit-pm10-obs-1",
-      "metric": "luchtkwaliteit-pm10",
-      "class": "klasse-optimale-kwaliteit",
-      "count": 10,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-optimale-kwaliteit",
-      "partialScore": 10
-    },
-    {
-      "observationId": "luchtkwaliteit-pm10-obs-2",
-      "metric": "luchtkwaliteit-pm10",
-      "class": "klasse-basiskwaliteit",
-      "count": 20,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-basiskwaliteit",
+      "observationId": "pm10-observation-1",
+      "staObservationId": "pm10-observation-1",
+      "staSelfLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "datastreamId": "pm10-jaargemiddelde",
+      "datastreamLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream",
+      "featureOfInterestLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest",
+      "metric": "jaargemiddelde PM10",
+      "value": 15.2,
+      "unit": "\u00b5g/m\u00b3",
+      "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+      "class": "15-20",
+      "count": 1,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-15-20",
       "partialScore": 8
-    },
-    {
-      "observationId": "luchtkwaliteit-pm10-obs-3",
-      "metric": "luchtkwaliteit-pm10",
-      "class": "klasse-minimale-kwaliteit",
-      "count": 10,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-minimale-kwaliteit",
-      "partialScore": 6
     }
   ],
   "sourceData": [
     {
-      "title": "Technische beschrijving GGO",
-      "uri": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
-      "version": "geraadpleegde publieke versie",
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
       "retrievedAt": "2026-12-04T11:00:00Z"
     }
   ],
-  "remarks": "Fictieve aantallen; klasse, deelscore en classificatieregel maken de observatie-naar-scorekoppeling expliciet."
+  "scenario": "feature-demo",
+  "remarks": "Niet gebruiken voor besluitvorming."
 }
 ```
 
 #### ttl
 ```ttl
-@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix ns1: <http://qudt.org/schema/qudt/> .
+@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<file:///github/workspace/luchtkwaliteit-pm10-obs-1> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-optimale-kwaliteit" ;
-    sosa:observedProperty "luchtkwaliteit-pm10" ;
-    ns1:count 10 ;
-    ns1:observationClass "klasse-optimale-kwaliteit" ;
-    ns1:partialScore 10 .
-
-<file:///github/workspace/luchtkwaliteit-pm10-obs-2> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-basiskwaliteit" ;
-    sosa:observedProperty "luchtkwaliteit-pm10" ;
-    ns1:count 20 ;
-    ns1:observationClass "klasse-basiskwaliteit" ;
-    ns1:partialScore 8 .
-
-<file:///github/workspace/luchtkwaliteit-pm10-obs-3> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-minimale-kwaliteit" ;
-    sosa:observedProperty "luchtkwaliteit-pm10" ;
-    ns1:count 10 ;
-    ns1:observationClass "klasse-minimale-kwaliteit" ;
-    ns1:partialScore 6 .
+<file:///github/workspace/pm10-observation-1> ns1:unit <https://qudt.org/vocab/unit/MicroGM-PER-M3>,
+        "µg/m³" ;
+    prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-pm10-15-20" ;
+    sosa:hasFeatureOfInterest <https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest> ;
+    sosa:hasSimpleResult 1.52e+01 ;
+    sosa:observedProperty "jaargemiddelde PM10" ;
+    sosa:phenomenonTime "2026-12-04T10:30:00Z" ;
+    sosa:resultTime "2026-12-04T10:35:00Z" ;
+    ns2:count 1 ;
+    ns2:datastreamId "pm10-jaargemiddelde" ;
+    ns2:datastreamLink <https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream> ;
+    ns2:observationClass "15-20" ;
+    ns2:partialScore 8 ;
+    ns2:staObservationId "pm10-observation-1" ;
+    ns2:staSelfLink <https://example.org/v1.1/Observations(%27pm10-observation-1%27)> .
 
 [] prov:hadPrimarySource [ ],
         "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html" ;
-    sosa:hasMember <file:///github/workspace/luchtkwaliteit-pm10-obs-1>,
-        <file:///github/workspace/luchtkwaliteit-pm10-obs-2>,
-        <file:///github/workspace/luchtkwaliteit-pm10-obs-3> ;
+    sosa:hasMember <file:///github/workspace/pm10-observation-1> ;
     sosa:resultTime "2026-12-04T10:30:00Z" ;
-    ns1:aggregationMethod "weighted-mean-by-count" ;
-    ns1:areaType "buiten-centrum" ;
-    ns1:calculatedAt "2026-12-04T11:00:00Z" ;
-    ns1:healthFunction "bescherming" ;
-    ns1:indicator "geonovum-labs.ggo.score.luchtkwaliteit-pm10" ;
-    ns1:projectAreaId "voorbeeld-plangebied" ;
-    ns1:scenario "voorbeeldvariant" ;
-    ns1:theme "lucht" .
+    ns2:aggregationMethod "weighted-mean-by-count" ;
+    ns2:areaType "groenstedelijk" ;
+    ns2:calculatedAt "2026-12-04T11:00:00Z" ;
+    ns2:healthFunction "bescherming" ;
+    ns2:indicator "geonovum-labs.ggo.score.luchtkwaliteit-pm10" ;
+    ns2:projectAreaId "urn:example:ggo:plangebied:pm10-001" ;
+    ns2:scenario "feature-demo" ;
+    ns2:theme "lucht" .
 
 
 ```
@@ -192,7 +175,7 @@ allOf:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.transform.luchtkwaliteit-pm10
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.3'
+  version: '0.4'
   dateOfLastChange: '2026-12-04'
 
 ```
@@ -227,7 +210,27 @@ Links to the schema:
         "class": "https://data.provincie-utrecht.nl/def/ggo#observationClass",
         "count": "https://data.provincie-utrecht.nl/def/ggo#count",
         "classificationRule": "http://www.w3.org/ns/prov#wasDerivedFrom",
-        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
+        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore",
+        "staObservationId": "https://data.provincie-utrecht.nl/def/ggo#staObservationId",
+        "staSelfLink": {
+          "@id": "https://data.provincie-utrecht.nl/def/ggo#staSelfLink",
+          "@type": "@id"
+        },
+        "phenomenonTime": "http://www.w3.org/ns/sosa/phenomenonTime",
+        "resultTime": "http://www.w3.org/ns/sosa/resultTime",
+        "datastreamId": "https://data.provincie-utrecht.nl/def/ggo#datastreamId",
+        "datastreamLink": {
+          "@id": "https://data.provincie-utrecht.nl/def/ggo#datastreamLink",
+          "@type": "@id"
+        },
+        "featureOfInterestLink": {
+          "@id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest",
+          "@type": "@id"
+        },
+        "unitDefinition": {
+          "@id": "http://qudt.org/schema/qudt/unit",
+          "@type": "@id"
+        }
       },
       "@id": "http://www.w3.org/ns/sosa/hasMember",
       "@container": "@set"

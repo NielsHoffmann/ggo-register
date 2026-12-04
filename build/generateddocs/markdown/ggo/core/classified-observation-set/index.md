@@ -1,7 +1,7 @@
 
 # GGO-set van geclassificeerde observaties (Schema)
 
-`geonovum-labs.ggo.core.classified-observation-set` *v0.2*
+`geonovum-labs.ggo.core.classified-observation-set` *v0.4*
 
 Invoer voor een GGO-scoretransformatie: observaties met klasse, toegepaste classificatieregel, deelscore en gewicht/aantal.
 
@@ -9,18 +9,9 @@ Invoer voor een GGO-scoretransformatie: observaties met klasse, toegepaste class
 
 ## Description
 
-# GGO-set van geclassificeerde observaties
+# GGO-set van geclassificeerde SensorThings Observations
 
-Dit blok maakt de ontbrekende tussenlaag expliciet tussen een gemeten of getelde observatie en een GGO-score.
-Iedere invoerobservatie bevat:
-
-- `observationId`: herleidbare bronobservatie;
-- `class`: de klasse uit de indicatorspecifieke tabel;
-- `classificationRule`: de rij of regel die de classificatie motiveert;
-- `partialScore`: de scoreklasse die de tabel aan die observatie toekent;
-- `count`: het aantal objecten waarop de observatie betrekking heeft.
-
-De bijbehorende transformatieblokken berekenen de indicatorscore als gewogen gemiddelde van de deelscores en bewaren deze gegevens in het score-resultaat. De bron voor de classificatie is de [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
+Elke rij bewaart de identificatie, self-link, tijd, Datastream en FeatureOfInterest-link van de bron-Observation naast de GGO-klasse, classificatieregel en `partialScore`. `observationId` blijft als stringalias aanwezig voor compatibiliteit met het JSON-FG-scoremodel.
 
 ## Examples
 
@@ -32,23 +23,38 @@ Fictief voorbeeld dat de expliciete herkomst van een deelscore toont.
   "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
   "theme": "lucht",
   "healthFunction": "bescherming",
-  "projectAreaId": "voorbeeld-plangebied",
+  "projectAreaId": "urn:example:ggo:plangebied:no2-001",
   "areaType": "buiten-centrum",
-  "scenario": "voorbeeldvariant",
+  "scenario": "feature-demo",
   "observedAt": "2026-12-04T10:30:00Z",
   "calculatedAt": "2026-12-04T11:00:00Z",
   "classificationSource": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
   "aggregationMethod": "weighted-mean-by-count",
   "observations": [
     {
-      "observationId": "obs-1",
-      "metric": "NO2",
-      "value": 18.0,
+      "observationId": "no2-observation-1",
+      "staObservationId": "no2-observation-1",
+      "staSelfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "datastreamId": "no2-jaargemiddelde",
+      "datastreamLink": "https://example.org/v1.1/Observations('no2-observation-1')/Datastream",
+      "featureOfInterestLink": "https://example.org/v1.1/Observations('no2-observation-1')/FeatureOfInterest",
+      "metric": "jaargemiddelde NO₂",
+      "value": 18.5,
       "unit": "µg/m³",
-      "class": "voorbeeldklasse",
+      "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+      "class": "10-20",
       "count": 1,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#voorbeeldregel",
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20",
       "partialScore": 8
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
+      "retrievedAt": "2026-12-04T11:00:00Z"
     }
   ]
 }
@@ -62,23 +68,38 @@ Fictief voorbeeld dat de expliciete herkomst van een deelscore toont.
   "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
   "theme": "lucht",
   "healthFunction": "bescherming",
-  "projectAreaId": "voorbeeld-plangebied",
+  "projectAreaId": "urn:example:ggo:plangebied:no2-001",
   "areaType": "buiten-centrum",
-  "scenario": "voorbeeldvariant",
+  "scenario": "feature-demo",
   "observedAt": "2026-12-04T10:30:00Z",
   "calculatedAt": "2026-12-04T11:00:00Z",
   "classificationSource": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
   "aggregationMethod": "weighted-mean-by-count",
   "observations": [
     {
-      "observationId": "obs-1",
-      "metric": "NO2",
-      "value": 18.0,
+      "observationId": "no2-observation-1",
+      "staObservationId": "no2-observation-1",
+      "staSelfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "datastreamId": "no2-jaargemiddelde",
+      "datastreamLink": "https://example.org/v1.1/Observations('no2-observation-1')/Datastream",
+      "featureOfInterestLink": "https://example.org/v1.1/Observations('no2-observation-1')/FeatureOfInterest",
+      "metric": "jaargemiddelde NO\u2082",
+      "value": 18.5,
       "unit": "\u00b5g/m\u00b3",
-      "class": "voorbeeldklasse",
+      "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+      "class": "10-20",
       "count": 1,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#voorbeeldregel",
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20",
       "partialScore": 8
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
+      "retrievedAt": "2026-12-04T11:00:00Z"
     }
   ]
 }
@@ -92,24 +113,33 @@ Fictief voorbeeld dat de expliciete herkomst van een deelscore toont.
 @prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<file:///github/workspace/obs-1> ns1:unit "µg/m³" ;
-    prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#voorbeeldregel" ;
-    sosa:hasSimpleResult 1.8e+01 ;
-    sosa:observedProperty "NO2" ;
+<file:///github/workspace/no2-observation-1> ns1:unit <https://qudt.org/vocab/unit/MicroGM-PER-M3>,
+        "µg/m³" ;
+    prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20" ;
+    sosa:hasFeatureOfInterest <https://example.org/v1.1/Observations('no2-observation-1')/FeatureOfInterest> ;
+    sosa:hasSimpleResult 1.85e+01 ;
+    sosa:observedProperty "jaargemiddelde NO₂" ;
+    sosa:phenomenonTime "2026-12-04T10:30:00Z" ;
+    sosa:resultTime "2026-12-04T10:35:00Z" ;
     ns2:count 1 ;
-    ns2:observationClass "voorbeeldklasse" ;
-    ns2:partialScore 8 .
+    ns2:datastreamId "no2-jaargemiddelde" ;
+    ns2:datastreamLink <https://example.org/v1.1/Observations('no2-observation-1')/Datastream> ;
+    ns2:observationClass "10-20" ;
+    ns2:partialScore 8 ;
+    ns2:staObservationId "no2-observation-1" ;
+    ns2:staSelfLink <https://example.org/v1.1/Observations(%27no2-observation-1%27)> .
 
-[] prov:hadPrimarySource "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html" ;
-    sosa:hasMember <file:///github/workspace/obs-1> ;
+[] prov:hadPrimarySource [ ],
+        "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html" ;
+    sosa:hasMember <file:///github/workspace/no2-observation-1> ;
     sosa:resultTime "2026-12-04T10:30:00Z" ;
     ns2:aggregationMethod "weighted-mean-by-count" ;
     ns2:areaType "buiten-centrum" ;
     ns2:calculatedAt "2026-12-04T11:00:00Z" ;
     ns2:healthFunction "bescherming" ;
     ns2:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
-    ns2:projectAreaId "voorbeeld-plangebied" ;
-    ns2:scenario "voorbeeldvariant" ;
+    ns2:projectAreaId "urn:example:ggo:plangebied:no2-001" ;
+    ns2:scenario "feature-demo" ;
     ns2:theme "lucht" .
 
 
@@ -120,8 +150,8 @@ Fictief voorbeeld dat de expliciete herkomst van een deelscore toont.
 ```yaml
 $schema: https://json-schema.org/draft/2020-12/schema
 title: GGO-set van geclassificeerde observaties
-description: Een expliciete en herleidbare koppeling tussen bronobservaties, classificatieregels
-  uit een indicatortabel en deelscores.
+description: Expliciete koppeling tussen SensorThings Observations, GGO-classificatieregels
+  en deelscores.
 type: object
 additionalProperties: false
 required:
@@ -173,7 +203,9 @@ properties:
     x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#scenario
   observedAt:
     type: string
-    format: date-time
+    minLength: 1
+    description: Afgeleid uit phenomenonTime van de eerste Observation; kan een SensorThings
+      TimeInstant of TimePeriod zijn.
     x-jsonld-id: http://www.w3.org/ns/sosa/resultTime
   calculatedAt:
     type: string
@@ -236,6 +268,44 @@ properties:
           minimum: 0
           maximum: 11
           x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#partialScore
+        staObservationId:
+          oneOf:
+          - type: string
+          - type: integer
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#staObservationId
+        staSelfLink:
+          type: string
+          format: uri
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#staSelfLink
+          x-jsonld-type: '@id'
+        phenomenonTime:
+          type: string
+          minLength: 1
+          x-jsonld-id: http://www.w3.org/ns/sosa/phenomenonTime
+        resultTime:
+          type: string
+          format: date-time
+          x-jsonld-id: http://www.w3.org/ns/sosa/resultTime
+        datastreamId:
+          oneOf:
+          - type: string
+          - type: integer
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#datastreamId
+        datastreamLink:
+          type: string
+          minLength: 1
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#datastreamLink
+          x-jsonld-type: '@id'
+        featureOfInterestLink:
+          type: string
+          minLength: 1
+          x-jsonld-id: http://www.w3.org/ns/sosa/hasFeatureOfInterest
+          x-jsonld-type: '@id'
+        unitDefinition:
+          type: string
+          format: uri
+          x-jsonld-id: http://qudt.org/schema/qudt/unit
+          x-jsonld-type: '@id'
     x-jsonld-id: http://www.w3.org/ns/sosa/hasMember
     x-jsonld-container: '@set'
   sourceData:
@@ -262,7 +332,7 @@ properties:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.core.classified-observation-set
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.2'
+  version: '0.4'
   dateOfLastChange: '2026-12-04'
 
 ```
@@ -297,7 +367,27 @@ Links to the schema:
         "class": "https://data.provincie-utrecht.nl/def/ggo#observationClass",
         "count": "https://data.provincie-utrecht.nl/def/ggo#count",
         "classificationRule": "http://www.w3.org/ns/prov#wasDerivedFrom",
-        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
+        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore",
+        "staObservationId": "https://data.provincie-utrecht.nl/def/ggo#staObservationId",
+        "staSelfLink": {
+          "@id": "https://data.provincie-utrecht.nl/def/ggo#staSelfLink",
+          "@type": "@id"
+        },
+        "phenomenonTime": "http://www.w3.org/ns/sosa/phenomenonTime",
+        "resultTime": "http://www.w3.org/ns/sosa/resultTime",
+        "datastreamId": "https://data.provincie-utrecht.nl/def/ggo#datastreamId",
+        "datastreamLink": {
+          "@id": "https://data.provincie-utrecht.nl/def/ggo#datastreamLink",
+          "@type": "@id"
+        },
+        "featureOfInterestLink": {
+          "@id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest",
+          "@type": "@id"
+        },
+        "unitDefinition": {
+          "@id": "http://qudt.org/schema/qudt/unit",
+          "@type": "@id"
+        }
       },
       "@id": "http://www.w3.org/ns/sosa/hasMember",
       "@container": "@set"

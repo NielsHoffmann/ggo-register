@@ -18,6 +18,14 @@ path	@id	schema
 /observations/count	https://data.provincie-utrecht.nl/def/ggo#count	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /observations/classificationRule	http://www.w3.org/ns/prov#wasDerivedFrom	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /observations/partialScore	https://data.provincie-utrecht.nl/def/ggo#partialScore	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/staObservationId	https://data.provincie-utrecht.nl/def/ggo#staObservationId	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/staSelfLink	https://data.provincie-utrecht.nl/def/ggo#staSelfLink	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/phenomenonTime	http://www.w3.org/ns/sosa/phenomenonTime	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/resultTime	http://www.w3.org/ns/sosa/resultTime	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/datastreamId	https://data.provincie-utrecht.nl/def/ggo#datastreamId	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/datastreamLink	https://data.provincie-utrecht.nl/def/ggo#datastreamLink	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/featureOfInterestLink	http://www.w3.org/ns/sosa/hasFeatureOfInterest	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/unitDefinition	http://qudt.org/schema/qudt/unit	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /sourceData	http://www.w3.org/ns/prov#hadPrimarySource	https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /sourceData/title		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /sourceData/uri		https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml

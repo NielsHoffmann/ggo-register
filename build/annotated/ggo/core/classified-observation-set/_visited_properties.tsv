@@ -18,6 +18,14 @@ path	@id	schema
 /observations/count	https://data.provincie-utrecht.nl/def/ggo#count	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /observations/classificationRule	http://www.w3.org/ns/prov#wasDerivedFrom	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /observations/partialScore	https://data.provincie-utrecht.nl/def/ggo#partialScore	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/staObservationId	https://data.provincie-utrecht.nl/def/ggo#staObservationId	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/staSelfLink	https://data.provincie-utrecht.nl/def/ggo#staSelfLink	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/phenomenonTime	http://www.w3.org/ns/sosa/phenomenonTime	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/resultTime	http://www.w3.org/ns/sosa/resultTime	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/datastreamId	https://data.provincie-utrecht.nl/def/ggo#datastreamId	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/datastreamLink	https://data.provincie-utrecht.nl/def/ggo#datastreamLink	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/featureOfInterestLink	http://www.w3.org/ns/sosa/hasFeatureOfInterest	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
+/observations/unitDefinition	http://qudt.org/schema/qudt/unit	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /sourceData	http://www.w3.org/ns/prov#hadPrimarySource	/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /sourceData/title		/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml
 /sourceData/uri		/github/workspace/build/annotated/ggo/core/classified-observation-set/schema.yaml

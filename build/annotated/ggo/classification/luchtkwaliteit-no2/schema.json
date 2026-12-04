@@ -3,7 +3,7 @@
   "title": "Ruwe NO\u2082-observatie naar deelscore",
   "allOf": [
     {
-      "$ref": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.json"
+      "$ref": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation-set/schema.json"
     },
     {
       "type": "object",
@@ -14,10 +14,11 @@
       }
     }
   ],
+  "description": "SensorThings Observation-set voor de GGO-classificatie naar NO\u2082-deelscores.",
   "x-bblocks-metadata": {
     "itemIdentifier": "geonovum-labs.ggo.classification.luchtkwaliteit-no2",
     "register": "https://nielshoffmann.github.io/ggo-register/build/register.json",
-    "version": "0.3",
+    "version": "0.4",
     "dateOfLastChange": "2026-12-04"
   }
 }

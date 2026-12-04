@@ -1,7 +1,7 @@
 
 # GGO-score-resultaat (Schema)
 
-`geonovum-labs.ggo.core.score-result` *v0.2*
+`geonovum-labs.ggo.core.score-result` *v0.4*
 
 Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor één indicator en één plangebied.
 
@@ -206,6 +206,45 @@ properties:
             toekent; 11 is toegestaan als interne bovengrens en wordt in het eindresultaat
             begrensd op 10.
           x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#partialScore
+        staObservationId:
+          oneOf:
+          - type: string
+          - type: integer
+          description: Exacte @iot.id van de SensorThings Observation.
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#staObservationId
+        staSelfLink:
+          type: string
+          format: uri
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#staSelfLink
+          x-jsonld-type: '@id'
+        phenomenonTime:
+          type: string
+          minLength: 1
+          x-jsonld-id: http://www.w3.org/ns/sosa/phenomenonTime
+        resultTime:
+          type: string
+          format: date-time
+          x-jsonld-id: http://www.w3.org/ns/sosa/resultTime
+        datastreamId:
+          oneOf:
+          - type: string
+          - type: integer
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#datastreamId
+        datastreamLink:
+          type: string
+          minLength: 1
+          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#datastreamLink
+          x-jsonld-type: '@id'
+        featureOfInterestLink:
+          type: string
+          minLength: 1
+          x-jsonld-id: http://www.w3.org/ns/sosa/hasFeatureOfInterest
+          x-jsonld-type: '@id'
+        unitDefinition:
+          type: string
+          format: uri
+          x-jsonld-id: http://qudt.org/schema/qudt/unit
+          x-jsonld-type: '@id'
     x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#observations
   sourceData:
     type: array
@@ -232,7 +271,7 @@ properties:
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.core.score-result
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.2'
+  version: '0.4'
   dateOfLastChange: '2026-12-04'
 
 ```
@@ -263,7 +302,27 @@ Links to the schema:
       "@context": {
         "observationId": "https://data.provincie-utrecht.nl/def/ggo#observationId",
         "classificationRule": "https://data.provincie-utrecht.nl/def/ggo#classificationRule",
-        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
+        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore",
+        "staObservationId": "https://data.provincie-utrecht.nl/def/ggo#staObservationId",
+        "staSelfLink": {
+          "@id": "https://data.provincie-utrecht.nl/def/ggo#staSelfLink",
+          "@type": "@id"
+        },
+        "phenomenonTime": "http://www.w3.org/ns/sosa/phenomenonTime",
+        "resultTime": "http://www.w3.org/ns/sosa/resultTime",
+        "datastreamId": "https://data.provincie-utrecht.nl/def/ggo#datastreamId",
+        "datastreamLink": {
+          "@id": "https://data.provincie-utrecht.nl/def/ggo#datastreamLink",
+          "@type": "@id"
+        },
+        "featureOfInterestLink": {
+          "@id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest",
+          "@type": "@id"
+        },
+        "unitDefinition": {
+          "@id": "http://qudt.org/schema/qudt/unit",
+          "@type": "@id"
+        }
       },
       "@id": "https://data.provincie-utrecht.nl/def/ggo#observations"
     },

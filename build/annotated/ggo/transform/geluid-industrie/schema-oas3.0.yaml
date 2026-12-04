@@ -1,8 +1,8 @@
 x-defs:
   geonovum-labs.ggo.core.classified-observation-set:
     title: GGO-set van geclassificeerde observaties
-    description: Een expliciete en herleidbare koppeling tussen bronobservaties, classificatieregels
-      uit een indicatortabel en deelscores.
+    description: Expliciete koppeling tussen SensorThings Observations, GGO-classificatieregels
+      en deelscores.
     type: object
     additionalProperties: false
     required:
@@ -54,7 +54,9 @@ x-defs:
         x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#scenario
       observedAt:
         type: string
-        format: date-time
+        minLength: 1
+        description: Afgeleid uit phenomenonTime van de eerste Observation; kan een
+          SensorThings TimeInstant of TimePeriod zijn.
         x-jsonld-id: http://www.w3.org/ns/sosa/resultTime
       calculatedAt:
         type: string
@@ -118,6 +120,44 @@ x-defs:
               minimum: 0
               maximum: 11
               x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#partialScore
+            staObservationId:
+              oneOf:
+              - type: string
+              - type: integer
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#staObservationId
+            staSelfLink:
+              type: string
+              format: uri
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#staSelfLink
+              x-jsonld-type: '@id'
+            phenomenonTime:
+              type: string
+              minLength: 1
+              x-jsonld-id: http://www.w3.org/ns/sosa/phenomenonTime
+            resultTime:
+              type: string
+              format: date-time
+              x-jsonld-id: http://www.w3.org/ns/sosa/resultTime
+            datastreamId:
+              oneOf:
+              - type: string
+              - type: integer
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#datastreamId
+            datastreamLink:
+              type: string
+              minLength: 1
+              x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#datastreamLink
+              x-jsonld-type: '@id'
+            featureOfInterestLink:
+              type: string
+              minLength: 1
+              x-jsonld-id: http://www.w3.org/ns/sosa/hasFeatureOfInterest
+              x-jsonld-type: '@id'
+            unitDefinition:
+              type: string
+              format: uri
+              x-jsonld-id: http://qudt.org/schema/qudt/unit
+              x-jsonld-type: '@id'
         x-jsonld-id: http://www.w3.org/ns/sosa/hasMember
         x-jsonld-container: '@set'
       sourceData:
@@ -144,7 +184,7 @@ x-defs:
     x-bblocks-metadata:
       itemIdentifier: geonovum-labs.ggo.core.classified-observation-set
       register: https://nielshoffmann.github.io/ggo-register/build/register.json
-      version: '0.2'
+      version: '0.4'
       dateOfLastChange: '2026-12-04'
     x-schema-source: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/classified-observation-set/schema.yaml
     x-schema-version: https://json-schema.org/draft/2020-12/schema

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-04T13:59:22.539406+00:00",
+  "generated": "2026-12-04T14:34:27.676661+00:00",
   "summary": {
-    "total": 51,
-    "passed": 51,
+    "total": 53,
+    "passed": 53,
     "failed": 0,
     "result": true
   },
@@ -132,131 +132,6 @@
         "failed": 0
       }
     },
-    "geonovum-labs.ggo.core.raw-observation-set": {
-      "title": "Validation report for geonovum-labs.ggo.core.raw-observation-set - GGO-set van ruwe observaties",
-      "bblockName": "GGO-set van ruwe observaties",
-      "bblockId": "geonovum-labs.ggo.core.raw-observation-set",
-      "result": true,
-      "items": [
-        {
-          "source": {
-            "type": "TEST_RESOURCE",
-            "requireFail": false,
-            "filename": "_sources/core/raw-observation-set/tests/example.json",
-            "url": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/tests/example.json",
-            "language": "json"
-          },
-          "result": true,
-          "hasWarnings": false,
-          "sections": [
-            {
-              "name": "FILES",
-              "title": "Files",
-              "entries": [
-                {
-                  "isError": false,
-                  "message": "Using example.json from test resources"
-                },
-                {
-                  "op": "jsonld-uplift",
-                  "isError": false,
-                  "message": "JSON-LD context is present - uplifting"
-                },
-                {
-                  "op": "jsonld-create",
-                  "filename": "example.jsonld",
-                  "isError": false,
-                  "message": "Output JSON-LD example.jsonld created"
-                },
-                {
-                  "op": "ttl-create",
-                  "empty": false,
-                  "filename": "example.ttl",
-                  "size": 12,
-                  "isError": false,
-                  "message": "Output Turtle example.ttl created"
-                }
-              ]
-            },
-            {
-              "name": "JSON_SCHEMA",
-              "title": "JSON Schema",
-              "entries": [
-                {
-                  "op": "validation",
-                  "result": true,
-                  "isError": false,
-                  "message": "Validation passed"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "source": {
-            "type": "EXAMPLE",
-            "requireFail": false,
-            "filename": "build/tests/ggo/core/raw-observation-set/example_1_1.json",
-            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/raw-observation-set/example_1_1.json",
-            "exampleIndex": 1,
-            "snippetIndex": 1,
-            "language": "application/json"
-          },
-          "result": true,
-          "hasWarnings": false,
-          "sections": [
-            {
-              "name": "FILES",
-              "title": "Files",
-              "entries": [
-                {
-                  "isError": false,
-                  "message": "Using example.json from examples"
-                },
-                {
-                  "op": "jsonld-uplift",
-                  "isError": false,
-                  "message": "JSON-LD context is present - uplifting"
-                },
-                {
-                  "op": "jsonld-create",
-                  "filename": "example_1_1.jsonld",
-                  "isError": false,
-                  "message": "Output JSON-LD example_1_1.jsonld created"
-                },
-                {
-                  "op": "ttl-create",
-                  "empty": false,
-                  "filename": "example_1_1.ttl",
-                  "size": 12,
-                  "isError": false,
-                  "message": "Output Turtle example_1_1.ttl created"
-                }
-              ]
-            },
-            {
-              "name": "JSON_SCHEMA",
-              "title": "JSON Schema",
-              "entries": [
-                {
-                  "op": "validation",
-                  "result": true,
-                  "isError": false,
-                  "message": "Validation passed"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "globalErrors": {},
-      "hasWarnings": false,
-      "counts": {
-        "total": 2,
-        "passed": 2,
-        "failed": 0
-      }
-    },
     "geonovum-labs.ggo.core.classified-observation-set": {
       "title": "Validation report for geonovum-labs.ggo.core.classified-observation-set - GGO-set van geclassificeerde observaties",
       "bblockName": "GGO-set van geclassificeerde observaties",
@@ -297,7 +172,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example.ttl",
-                  "size": 18,
+                  "size": 27,
                   "isError": false,
                   "message": "Output Turtle example.ttl created"
                 }
@@ -353,7 +228,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example_1_1.ttl",
-                  "size": 18,
+                  "size": 27,
                   "isError": false,
                   "message": "Output Turtle example_1_1.ttl created"
                 }
@@ -479,6 +354,131 @@
                   "empty": false,
                   "filename": "example_1_1.ttl",
                   "size": 11,
+                  "isError": false,
+                  "message": "Output Turtle example_1_1.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "globalErrors": {},
+      "hasWarnings": false,
+      "counts": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0
+      }
+    },
+    "geonovum-labs.ggo.core.sta-observation": {
+      "title": "Validation report for geonovum-labs.ggo.core.sta-observation - GGO-profiel van SensorThings Observation",
+      "bblockName": "GGO-profiel van SensorThings Observation",
+      "bblockId": "geonovum-labs.ggo.core.sta-observation",
+      "result": true,
+      "items": [
+        {
+          "source": {
+            "type": "TEST_RESOURCE",
+            "requireFail": false,
+            "filename": "_sources/core/sta-observation/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/core/sta-observation/tests/example.json",
+            "language": "json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from test resources"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example.ttl",
+                  "size": 13,
+                  "isError": false,
+                  "message": "Output Turtle example.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": {
+            "type": "EXAMPLE",
+            "requireFail": false,
+            "filename": "build/tests/ggo/core/sta-observation/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/sta-observation/example_1_1.json",
+            "exampleIndex": 1,
+            "snippetIndex": 1,
+            "language": "application/json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from examples"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example_1_1.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example_1_1.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example_1_1.ttl",
+                  "size": 13,
                   "isError": false,
                   "message": "Output Turtle example_1_1.ttl created"
                 }
@@ -2104,256 +2104,6 @@
                   "empty": false,
                   "filename": "example_1_1.ttl",
                   "size": 11,
-                  "isError": false,
-                  "message": "Output Turtle example_1_1.ttl created"
-                }
-              ]
-            },
-            {
-              "name": "JSON_SCHEMA",
-              "title": "JSON Schema",
-              "entries": [
-                {
-                  "op": "validation",
-                  "result": true,
-                  "isError": false,
-                  "message": "Validation passed"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "globalErrors": {},
-      "hasWarnings": false,
-      "counts": {
-        "total": 2,
-        "passed": 2,
-        "failed": 0
-      }
-    },
-    "geonovum-labs.ggo.classification.luchtkwaliteit-no2": {
-      "title": "Validation report for geonovum-labs.ggo.classification.luchtkwaliteit-no2 - Ruwe NO\u2082-observatie naar deelscore",
-      "bblockName": "Ruwe NO\u2082-observatie naar deelscore",
-      "bblockId": "geonovum-labs.ggo.classification.luchtkwaliteit-no2",
-      "result": true,
-      "items": [
-        {
-          "source": {
-            "type": "TEST_RESOURCE",
-            "requireFail": false,
-            "filename": "_sources/classification/luchtkwaliteit-no2/tests/example.json",
-            "url": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-no2/tests/example.json",
-            "language": "json"
-          },
-          "result": true,
-          "hasWarnings": false,
-          "sections": [
-            {
-              "name": "FILES",
-              "title": "Files",
-              "entries": [
-                {
-                  "isError": false,
-                  "message": "Using example.json from test resources"
-                },
-                {
-                  "op": "jsonld-uplift",
-                  "isError": false,
-                  "message": "JSON-LD context is present - uplifting"
-                },
-                {
-                  "op": "jsonld-create",
-                  "filename": "example.jsonld",
-                  "isError": false,
-                  "message": "Output JSON-LD example.jsonld created"
-                },
-                {
-                  "op": "ttl-create",
-                  "empty": false,
-                  "filename": "example.ttl",
-                  "size": 10,
-                  "isError": false,
-                  "message": "Output Turtle example.ttl created"
-                }
-              ]
-            },
-            {
-              "name": "JSON_SCHEMA",
-              "title": "JSON Schema",
-              "entries": [
-                {
-                  "op": "validation",
-                  "result": true,
-                  "isError": false,
-                  "message": "Validation passed"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "source": {
-            "type": "EXAMPLE",
-            "requireFail": false,
-            "filename": "build/tests/ggo/classification/luchtkwaliteit-no2/example_1_1.json",
-            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/classification/luchtkwaliteit-no2/example_1_1.json",
-            "exampleIndex": 1,
-            "snippetIndex": 1,
-            "language": "application/json"
-          },
-          "result": true,
-          "hasWarnings": false,
-          "sections": [
-            {
-              "name": "FILES",
-              "title": "Files",
-              "entries": [
-                {
-                  "isError": false,
-                  "message": "Using example.json from examples"
-                },
-                {
-                  "op": "jsonld-uplift",
-                  "isError": false,
-                  "message": "JSON-LD context is present - uplifting"
-                },
-                {
-                  "op": "jsonld-create",
-                  "filename": "example_1_1.jsonld",
-                  "isError": false,
-                  "message": "Output JSON-LD example_1_1.jsonld created"
-                },
-                {
-                  "op": "ttl-create",
-                  "empty": false,
-                  "filename": "example_1_1.ttl",
-                  "size": 10,
-                  "isError": false,
-                  "message": "Output Turtle example_1_1.ttl created"
-                }
-              ]
-            },
-            {
-              "name": "JSON_SCHEMA",
-              "title": "JSON Schema",
-              "entries": [
-                {
-                  "op": "validation",
-                  "result": true,
-                  "isError": false,
-                  "message": "Validation passed"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "globalErrors": {},
-      "hasWarnings": false,
-      "counts": {
-        "total": 2,
-        "passed": 2,
-        "failed": 0
-      }
-    },
-    "geonovum-labs.ggo.classification.luchtkwaliteit-pm10": {
-      "title": "Validation report for geonovum-labs.ggo.classification.luchtkwaliteit-pm10 - Ruwe PM10-observatie naar deelscore",
-      "bblockName": "Ruwe PM10-observatie naar deelscore",
-      "bblockId": "geonovum-labs.ggo.classification.luchtkwaliteit-pm10",
-      "result": true,
-      "items": [
-        {
-          "source": {
-            "type": "TEST_RESOURCE",
-            "requireFail": false,
-            "filename": "_sources/classification/luchtkwaliteit-pm10/tests/example.json",
-            "url": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-pm10/tests/example.json",
-            "language": "json"
-          },
-          "result": true,
-          "hasWarnings": false,
-          "sections": [
-            {
-              "name": "FILES",
-              "title": "Files",
-              "entries": [
-                {
-                  "isError": false,
-                  "message": "Using example.json from test resources"
-                },
-                {
-                  "op": "jsonld-uplift",
-                  "isError": false,
-                  "message": "JSON-LD context is present - uplifting"
-                },
-                {
-                  "op": "jsonld-create",
-                  "filename": "example.jsonld",
-                  "isError": false,
-                  "message": "Output JSON-LD example.jsonld created"
-                },
-                {
-                  "op": "ttl-create",
-                  "empty": false,
-                  "filename": "example.ttl",
-                  "size": 10,
-                  "isError": false,
-                  "message": "Output Turtle example.ttl created"
-                }
-              ]
-            },
-            {
-              "name": "JSON_SCHEMA",
-              "title": "JSON Schema",
-              "entries": [
-                {
-                  "op": "validation",
-                  "result": true,
-                  "isError": false,
-                  "message": "Validation passed"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "source": {
-            "type": "EXAMPLE",
-            "requireFail": false,
-            "filename": "build/tests/ggo/classification/luchtkwaliteit-pm10/example_1_1.json",
-            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/classification/luchtkwaliteit-pm10/example_1_1.json",
-            "exampleIndex": 1,
-            "snippetIndex": 1,
-            "language": "application/json"
-          },
-          "result": true,
-          "hasWarnings": false,
-          "sections": [
-            {
-              "name": "FILES",
-              "title": "Files",
-              "entries": [
-                {
-                  "isError": false,
-                  "message": "Using example.json from examples"
-                },
-                {
-                  "op": "jsonld-uplift",
-                  "isError": false,
-                  "message": "JSON-LD context is present - uplifting"
-                },
-                {
-                  "op": "jsonld-create",
-                  "filename": "example_1_1.jsonld",
-                  "isError": false,
-                  "message": "Output JSON-LD example_1_1.jsonld created"
-                },
-                {
-                  "op": "ttl-create",
-                  "empty": false,
-                  "filename": "example_1_1.ttl",
-                  "size": 10,
                   "isError": false,
                   "message": "Output Turtle example_1_1.ttl created"
                 }
@@ -4047,7 +3797,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example.ttl",
-                  "size": 29,
+                  "size": 27,
                   "isError": false,
                   "message": "Output Turtle example.ttl created"
                 }
@@ -4103,7 +3853,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example_1_1.ttl",
-                  "size": 29,
+                  "size": 27,
                   "isError": false,
                   "message": "Output Turtle example_1_1.ttl created"
                 }
@@ -4172,7 +3922,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example.ttl",
-                  "size": 29,
+                  "size": 27,
                   "isError": false,
                   "message": "Output Turtle example.ttl created"
                 }
@@ -4228,7 +3978,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example_1_1.ttl",
-                  "size": 29,
+                  "size": 27,
                   "isError": false,
                   "message": "Output Turtle example_1_1.ttl created"
                 }
@@ -6047,7 +5797,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example.ttl",
-                  "size": 11,
+                  "size": 25,
                   "isError": false,
                   "message": "Output Turtle example.ttl created"
                 }
@@ -6103,7 +5853,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example_1_1.ttl",
-                  "size": 11,
+                  "size": 25,
                   "isError": false,
                   "message": "Output Turtle example_1_1.ttl created"
                 }
@@ -6172,7 +5922,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example.ttl",
-                  "size": 11,
+                  "size": 25,
                   "isError": false,
                   "message": "Output Turtle example.ttl created"
                 }
@@ -6228,7 +5978,7 @@
                   "op": "ttl-create",
                   "empty": false,
                   "filename": "example_1_1.ttl",
-                  "size": 11,
+                  "size": 25,
                   "isError": false,
                   "message": "Output Turtle example_1_1.ttl created"
                 }
@@ -6354,6 +6104,506 @@
                   "empty": false,
                   "filename": "example_1_1.ttl",
                   "size": 11,
+                  "isError": false,
+                  "message": "Output Turtle example_1_1.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "globalErrors": {},
+      "hasWarnings": false,
+      "counts": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0
+      }
+    },
+    "geonovum-labs.ggo.core.sta-observation-set": {
+      "title": "Validation report for geonovum-labs.ggo.core.sta-observation-set - GGO-set van SensorThings Observations",
+      "bblockName": "GGO-set van SensorThings Observations",
+      "bblockId": "geonovum-labs.ggo.core.sta-observation-set",
+      "result": true,
+      "items": [
+        {
+          "source": {
+            "type": "TEST_RESOURCE",
+            "requireFail": false,
+            "filename": "_sources/core/sta-observation-set/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/core/sta-observation-set/tests/example.json",
+            "language": "json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from test resources"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example.ttl",
+                  "size": 23,
+                  "isError": false,
+                  "message": "Output Turtle example.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": {
+            "type": "EXAMPLE",
+            "requireFail": false,
+            "filename": "build/tests/ggo/core/sta-observation-set/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/sta-observation-set/example_1_1.json",
+            "exampleIndex": 1,
+            "snippetIndex": 1,
+            "language": "application/json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from examples"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example_1_1.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example_1_1.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example_1_1.ttl",
+                  "size": 23,
+                  "isError": false,
+                  "message": "Output Turtle example_1_1.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "globalErrors": {},
+      "hasWarnings": false,
+      "counts": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0
+      }
+    },
+    "geonovum-labs.ggo.classification.luchtkwaliteit-no2": {
+      "title": "Validation report for geonovum-labs.ggo.classification.luchtkwaliteit-no2 - Ruwe NO\u2082-observatie naar deelscore",
+      "bblockName": "Ruwe NO\u2082-observatie naar deelscore",
+      "bblockId": "geonovum-labs.ggo.classification.luchtkwaliteit-no2",
+      "result": true,
+      "items": [
+        {
+          "source": {
+            "type": "TEST_RESOURCE",
+            "requireFail": false,
+            "filename": "_sources/classification/luchtkwaliteit-no2/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-no2/tests/example.json",
+            "language": "json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from test resources"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example.ttl",
+                  "size": 23,
+                  "isError": false,
+                  "message": "Output Turtle example.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": {
+            "type": "EXAMPLE",
+            "requireFail": false,
+            "filename": "build/tests/ggo/classification/luchtkwaliteit-no2/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/classification/luchtkwaliteit-no2/example_1_1.json",
+            "exampleIndex": 1,
+            "snippetIndex": 1,
+            "language": "application/json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from examples"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example_1_1.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example_1_1.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example_1_1.ttl",
+                  "size": 23,
+                  "isError": false,
+                  "message": "Output Turtle example_1_1.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "globalErrors": {},
+      "hasWarnings": false,
+      "counts": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0
+      }
+    },
+    "geonovum-labs.ggo.classification.luchtkwaliteit-pm10": {
+      "title": "Validation report for geonovum-labs.ggo.classification.luchtkwaliteit-pm10 - Ruwe PM10-observatie naar deelscore",
+      "bblockName": "Ruwe PM10-observatie naar deelscore",
+      "bblockId": "geonovum-labs.ggo.classification.luchtkwaliteit-pm10",
+      "result": true,
+      "items": [
+        {
+          "source": {
+            "type": "TEST_RESOURCE",
+            "requireFail": false,
+            "filename": "_sources/classification/luchtkwaliteit-pm10/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-pm10/tests/example.json",
+            "language": "json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from test resources"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example.ttl",
+                  "size": 23,
+                  "isError": false,
+                  "message": "Output Turtle example.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": {
+            "type": "EXAMPLE",
+            "requireFail": false,
+            "filename": "build/tests/ggo/classification/luchtkwaliteit-pm10/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/classification/luchtkwaliteit-pm10/example_1_1.json",
+            "exampleIndex": 1,
+            "snippetIndex": 1,
+            "language": "application/json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from examples"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example_1_1.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example_1_1.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example_1_1.ttl",
+                  "size": 23,
+                  "isError": false,
+                  "message": "Output Turtle example_1_1.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "globalErrors": {},
+      "hasWarnings": false,
+      "counts": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0
+      }
+    },
+    "geonovum-labs.ggo.core.raw-observation-set": {
+      "title": "Validation report for geonovum-labs.ggo.core.raw-observation-set - GGO-set van ruwe observaties (compatibiliteitsalias)",
+      "bblockName": "GGO-set van ruwe observaties (compatibiliteitsalias)",
+      "bblockId": "geonovum-labs.ggo.core.raw-observation-set",
+      "result": true,
+      "items": [
+        {
+          "source": {
+            "type": "TEST_RESOURCE",
+            "requireFail": false,
+            "filename": "_sources/core/raw-observation-set/tests/example.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/tests/example.json",
+            "language": "json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from test resources"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example.ttl",
+                  "size": 23,
+                  "isError": false,
+                  "message": "Output Turtle example.ttl created"
+                }
+              ]
+            },
+            {
+              "name": "JSON_SCHEMA",
+              "title": "JSON Schema",
+              "entries": [
+                {
+                  "op": "validation",
+                  "result": true,
+                  "isError": false,
+                  "message": "Validation passed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source": {
+            "type": "EXAMPLE",
+            "requireFail": false,
+            "filename": "build/tests/ggo/core/raw-observation-set/example_1_1.json",
+            "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/raw-observation-set/example_1_1.json",
+            "exampleIndex": 1,
+            "snippetIndex": 1,
+            "language": "application/json"
+          },
+          "result": true,
+          "hasWarnings": false,
+          "sections": [
+            {
+              "name": "FILES",
+              "title": "Files",
+              "entries": [
+                {
+                  "isError": false,
+                  "message": "Using example.json from examples"
+                },
+                {
+                  "op": "jsonld-uplift",
+                  "isError": false,
+                  "message": "JSON-LD context is present - uplifting"
+                },
+                {
+                  "op": "jsonld-create",
+                  "filename": "example_1_1.jsonld",
+                  "isError": false,
+                  "message": "Output JSON-LD example_1_1.jsonld created"
+                },
+                {
+                  "op": "ttl-create",
+                  "empty": false,
+                  "filename": "example_1_1.ttl",
+                  "size": 23,
                   "isError": false,
                   "message": "Output Turtle example_1_1.ttl created"
                 }

@@ -2,23 +2,27 @@
 
 {
   "itemIdentifier": "geonovum-labs.ggo.core.raw-observation-set",
-  "name": "GGO-set van ruwe observaties",
-  "abstract": "Invoer voor een GGO-classificatietransformatie: numerieke observaties met eenheid en optioneel identificatie, meetgrootheid en gewicht/aantal.",
+  "name": "GGO-set van ruwe observaties (compatibiliteitsalias)",
+  "abstract": "Compatibiliteitsidentifier voor de SensorThings-gebaseerde observatieset; nieuwe implementaties gebruiken core.sta-observation-set.",
   "status": "under-development",
-  "dateTimeAddition": "2026-12-04T13:34:20Z",
+  "dateTimeAddition": "2026-12-04T15:06:01+01:00",
   "itemClass": "schema",
-  "version": "0.3",
+  "version": "0.4",
   "dateOfLastChange": "2026-12-04",
   "scope": "unstable",
   "tags": [
     "ggo",
-    "observatie",
-    "ruwe-waarde",
-    "classificatie",
-    "transformatie",
-    "provenance"
+    "sensorthings",
+    "compatibiliteit",
+    "observatie-set"
+  ],
+  "isProfileOf": [
+    "geonovum-labs.ggo.core.sta-observation-set"
   ],
   "shaclShapes": {},
+  "dependsOn": [
+    "geonovum-labs.ggo.core.sta-observation-set"
+  ],
   "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/context.jsonld",
   "schema": {
     "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.yaml",
@@ -30,35 +34,35 @@
   "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/",
   "validationPassed": true,
   "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/core/raw-observation-set/",
-  "description": "# GGO-set van ruwe observaties\n\nDit kernblok beschrijft de invoer v\u00f3\u00f3r classificatie. Per observatie zijn alleen `value` en `unit` verplicht. De indicatorspecifieke classificatieblokken vullen een ontbrekende `observationId`, `metric` en `count` deterministisch aan en voegen `class`, `classificationRule` en `partialScore` toe.\n\nDe uitvoer voldoet aan `geonovum-labs.ggo.core.classified-observation-set` en kan rechtstreeks naar het aggregatieblok voor dezelfde indicator.\n",
+  "description": "# GGO-set van ruwe observaties \u2014 compatibiliteitsalias\n\nDeze identifier blijft bestaan voor afnemers van release 0.3, maar verwijst vanaf 0.4 naar `geonovum-labs.ggo.core.sta-observation-set`. De oude platte `{value, unit}`-items zijn niet langer het canonieke invoermodel.\n",
   "examples": [
     {
-      "title": "Ruwe NO\u2082-observatie",
-      "content": "Minimale invoer met de waarde uit de featuredemo.",
+      "title": "SensorThings-invoer via de compatibiliteitsidentifier",
+      "content": "Zelfde gegevensmodel als core.sta-observation-set.",
       "snippets": [
         {
           "language": "json",
           "ref": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/example.json",
           "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/raw-observation-set/example_1_1.json",
-          "sizeBytes": 685,
-          "code": "{\n  \"indicator\": \"geonovum-labs.ggo.score.luchtkwaliteit-no2\",\n  \"theme\": \"lucht\",\n  \"healthFunction\": \"bescherming\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"feature-demo\",\n  \"observedAt\": \"2026-12-04T10:30:00Z\",\n  \"calculatedAt\": \"2026-12-04T11:00:00Z\",\n  \"observations\": [\n    {\n      \"value\": 18.5,\n      \"unit\": \"\u00b5g/m\u00b3\"\n    }\n  ],\n  \"sourceData\": [\n    {\n      \"title\": \"Synthetische observatie voor de GGO-featuredemo\",\n      \"version\": \"0.3\",\n      \"retrievedAt\": \"2026-12-04T11:00:00Z\"\n    }\n  ],\n  \"remarks\": \"De classificatietransformatie vult observationId, metric, count, class, classificationRule en partialScore aan.\"\n}\n"
+          "sizeBytes": 1691,
+          "code": "{\n  \"indicator\": \"geonovum-labs.ggo.score.luchtkwaliteit-no2\",\n  \"theme\": \"lucht\",\n  \"healthFunction\": \"bescherming\",\n  \"projectAreaId\": \"urn:example:ggo:plangebied:no2-001\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"feature-demo\",\n  \"calculatedAt\": \"2026-12-04T11:00:00Z\",\n  \"observations\": [\n    {\n      \"@iot.id\": \"no2-observation-1\",\n      \"@iot.selfLink\": \"https://example.org/v1.1/Observations(%27no2-observation-1%27)\",\n      \"phenomenonTime\": \"2026-12-04T10:30:00Z\",\n      \"resultTime\": \"2026-12-04T10:35:00Z\",\n      \"result\": 18.5,\n      \"parameters\": {\n        \"ggo:count\": 1\n      },\n      \"Datastream@iot.navigationLink\": \"https://example.org/v1.1/Observations('no2-observation-1')/Datastream\",\n      \"FeatureOfInterest@iot.navigationLink\": \"https://example.org/v1.1/Observations('no2-observation-1')/FeatureOfInterest\",\n      \"Datastream\": {\n        \"@iot.id\": \"no2-jaargemiddelde\",\n        \"name\": \"NO\u2082-jaargemiddelde\",\n        \"description\": \"Synthetische GGO-demodatastream\",\n        \"unitOfMeasurement\": {\n          \"name\": \"microgram per kubieke meter\",\n          \"symbol\": \"\u00b5g/m\u00b3\",\n          \"definition\": \"https://qudt.org/vocab/unit/MicroGM-PER-M3\"\n        },\n        \"ObservedProperty\": {\n          \"@iot.id\": \"NO2\",\n          \"name\": \"jaargemiddelde NO\u2082\",\n          \"description\": \"Stikstofdioxideconcentratie\",\n          \"definition\": \"https://dd.eionet.europa.eu/vocabulary/aq/pollutant/8\"\n        }\n      }\n    }\n  ],\n  \"sourceData\": [\n    {\n      \"title\": \"Synthetische SensorThings Observation voor de GGO-featuredemo\",\n      \"version\": \"0.4\",\n      \"retrievedAt\": \"2026-12-04T11:00:00Z\"\n    }\n  ],\n  \"remarks\": \"Niet gebruiken voor besluitvorming.\"\n}\n"
         },
         {
           "language": "jsonld",
           "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/raw-observation-set/example_1_1.jsonld",
-          "sizeBytes": 814,
-          "code": "{\n  \"@context\": \"https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/context.jsonld\",\n  \"indicator\": \"geonovum-labs.ggo.score.luchtkwaliteit-no2\",\n  \"theme\": \"lucht\",\n  \"healthFunction\": \"bescherming\",\n  \"projectAreaId\": \"voorbeeld-plangebied\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"feature-demo\",\n  \"observedAt\": \"2026-12-04T10:30:00Z\",\n  \"calculatedAt\": \"2026-12-04T11:00:00Z\",\n  \"observations\": [\n    {\n      \"value\": 18.5,\n      \"unit\": \"\\u00b5g/m\\u00b3\"\n    }\n  ],\n  \"sourceData\": [\n    {\n      \"title\": \"Synthetische observatie voor de GGO-featuredemo\",\n      \"version\": \"0.3\",\n      \"retrievedAt\": \"2026-12-04T11:00:00Z\"\n    }\n  ],\n  \"remarks\": \"De classificatietransformatie vult observationId, metric, count, class, classificationRule en partialScore aan.\"\n}"
+          "sizeBytes": 1826,
+          "code": "{\n  \"@context\": \"https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/context.jsonld\",\n  \"indicator\": \"geonovum-labs.ggo.score.luchtkwaliteit-no2\",\n  \"theme\": \"lucht\",\n  \"healthFunction\": \"bescherming\",\n  \"projectAreaId\": \"urn:example:ggo:plangebied:no2-001\",\n  \"areaType\": \"buiten-centrum\",\n  \"scenario\": \"feature-demo\",\n  \"calculatedAt\": \"2026-12-04T11:00:00Z\",\n  \"observations\": [\n    {\n      \"@iot.id\": \"no2-observation-1\",\n      \"@iot.selfLink\": \"https://example.org/v1.1/Observations(%27no2-observation-1%27)\",\n      \"phenomenonTime\": \"2026-12-04T10:30:00Z\",\n      \"resultTime\": \"2026-12-04T10:35:00Z\",\n      \"result\": 18.5,\n      \"parameters\": {\n        \"ggo:count\": 1\n      },\n      \"Datastream@iot.navigationLink\": \"https://example.org/v1.1/Observations('no2-observation-1')/Datastream\",\n      \"FeatureOfInterest@iot.navigationLink\": \"https://example.org/v1.1/Observations('no2-observation-1')/FeatureOfInterest\",\n      \"Datastream\": {\n        \"@iot.id\": \"no2-jaargemiddelde\",\n        \"name\": \"NO\\u2082-jaargemiddelde\",\n        \"description\": \"Synthetische GGO-demodatastream\",\n        \"unitOfMeasurement\": {\n          \"name\": \"microgram per kubieke meter\",\n          \"symbol\": \"\\u00b5g/m\\u00b3\",\n          \"definition\": \"https://qudt.org/vocab/unit/MicroGM-PER-M3\"\n        },\n        \"ObservedProperty\": {\n          \"@iot.id\": \"NO2\",\n          \"name\": \"jaargemiddelde NO\\u2082\",\n          \"description\": \"Stikstofdioxideconcentratie\",\n          \"definition\": \"https://dd.eionet.europa.eu/vocabulary/aq/pollutant/8\"\n        }\n      }\n    }\n  ],\n  \"sourceData\": [\n    {\n      \"title\": \"Synthetische SensorThings Observation voor de GGO-featuredemo\",\n      \"version\": \"0.4\",\n      \"retrievedAt\": \"2026-12-04T11:00:00Z\"\n    }\n  ],\n  \"remarks\": \"Niet gebruiken voor besluitvorming.\"\n}"
         },
         {
           "language": "ttl",
           "url": "https://nielshoffmann.github.io/ggo-register/build/tests/ggo/core/raw-observation-set/example_1_1.ttl",
-          "sizeBytes": 704,
-          "code": "@prefix ns1: <http://qudt.org/schema/qudt/> .\n@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix sosa: <http://www.w3.org/ns/sosa/> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] prov:hadPrimarySource [ ] ;\n    sosa:hasMember [ ns1:unit \"\u00b5g/m\u00b3\" ;\n            sosa:hasSimpleResult 1.85e+01 ] ;\n    sosa:resultTime \"2026-12-04T10:30:00Z\" ;\n    ns2:areaType \"buiten-centrum\" ;\n    ns2:calculatedAt \"2026-12-04T11:00:00Z\" ;\n    ns2:healthFunction \"bescherming\" ;\n    ns2:indicator \"geonovum-labs.ggo.score.luchtkwaliteit-no2\" ;\n    ns2:projectAreaId \"voorbeeld-plangebied\" ;\n    ns2:scenario \"feature-demo\" ;\n    ns2:theme \"lucht\" .\n\n"
+          "sizeBytes": 1589,
+          "code": "@prefix ggo: <https://data.provincie-utrecht.nl/def/ggo#> .\n@prefix prov: <http://www.w3.org/ns/prov#> .\n@prefix qudt: <http://qudt.org/schema/qudt/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix sosa: <http://www.w3.org/ns/sosa/> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n<file:///github/workspace/NO2> rdfs:isDefinedBy <https://dd.eionet.europa.eu/vocabulary/aq/pollutant/8> .\n\n<file:///github/workspace/no2-jaargemiddelde> qudt:hasUnit [ qudt:symbol \"\u00b5g/m\u00b3\" ;\n            rdfs:isDefinedBy <https://qudt.org/vocab/unit/MicroGM-PER-M3> ] ;\n    sosa:observedProperty <file:///github/workspace/NO2> .\n\n<file:///github/workspace/no2-observation-1> sosa:hasSimpleResult 1.85e+01 ;\n    sosa:phenomenonTime \"2026-12-04T10:30:00Z\" ;\n    sosa:resultTime \"2026-12-04T10:35:00Z\" ;\n    ggo:datastream <file:///github/workspace/no2-jaargemiddelde> ;\n    ggo:datastreamLink <https://example.org/v1.1/Observations('no2-observation-1')/Datastream> ;\n    ggo:featureOfInterestLink <https://example.org/v1.1/Observations('no2-observation-1')/FeatureOfInterest> ;\n    ggo:observationParameters [ ggo:count 1 ] .\n\n[] prov:hadPrimarySource [ ] ;\n    sosa:hasMember <file:///github/workspace/no2-observation-1> ;\n    ggo:areaType \"buiten-centrum\" ;\n    ggo:calculatedAt \"2026-12-04T11:00:00Z\" ;\n    ggo:healthFunction \"bescherming\" ;\n    ggo:indicator \"geonovum-labs.ggo.score.luchtkwaliteit-no2\" ;\n    ggo:projectAreaId \"urn:example:ggo:plangebied:no2-001\" ;\n    ggo:remarks \"Niet gebruiken voor besluitvorming.\" ;\n    ggo:scenario \"feature-demo\" ;\n    ggo:theme \"lucht\" .\n\n"
         }
       ]
     }
   ],
-  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: GGO-set van ruwe observaties\ndescription: Ruwe numerieke observaties die nog naar een klasse en deelscore moeten\n  worden getransformeerd.\ntype: object\nadditionalProperties: false\nrequired:\n- indicator\n- projectAreaId\n- areaType\n- observedAt\n- calculatedAt\n- observations\nproperties:\n  indicator:\n    type: string\n    minLength: 1\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#indicator\n  theme:\n    type: string\n    default: lucht\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#theme\n  healthFunction:\n    enum:\n    - bescherming\n    - bevordering\n    default: bescherming\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#healthFunction\n  projectAreaId:\n    type: string\n    minLength: 1\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#projectAreaId\n  areaType:\n    type: string\n    enum:\n    - centrum-stedelijk\n    - buiten-centrum\n    - groenstedelijk\n    - centrum-dorps\n    - industrie\n    - bedrijven\n    - kantoren-en-publiek-intensieve-voorzieningen\n    - landelijk-gebied-stedelijk-uitloopgebied\n    - landelijk-gebied-agrarisch\n    - landelijk-gebied-verweving-van-functies\n    - landelijk-gebied-hoofdfunctie-natuur\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#areaType\n  scenario:\n    type: string\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#scenario\n  observedAt:\n    type: string\n    format: date-time\n    x-jsonld-id: http://www.w3.org/ns/sosa/resultTime\n  calculatedAt:\n    type: string\n    format: date-time\n    x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#calculatedAt\n  observations:\n    type: array\n    minItems: 1\n    items:\n      type: object\n      additionalProperties: false\n      required:\n      - value\n      - unit\n      properties:\n        observationId:\n          type: string\n          minLength: 1\n          x-jsonld-id: '@id'\n        metric:\n          type: string\n          minLength: 1\n          x-jsonld-id: http://www.w3.org/ns/sosa/observedProperty\n        value:\n          type: number\n          minimum: 0\n          x-jsonld-id: http://www.w3.org/ns/sosa/hasSimpleResult\n        unit:\n          type: string\n          minLength: 1\n          x-jsonld-id: http://qudt.org/schema/qudt/unit\n        count:\n          type: integer\n          minimum: 0\n          default: 1\n          x-jsonld-id: https://data.provincie-utrecht.nl/def/ggo#count\n    x-jsonld-id: http://www.w3.org/ns/sosa/hasMember\n    x-jsonld-container: '@set'\n  sourceData:\n    type: array\n    items:\n      type: object\n      additionalProperties: false\n      required:\n      - title\n      properties:\n        title:\n          type: string\n        uri:\n          type: string\n          format: uri\n        version:\n          type: string\n        retrievedAt:\n          type: string\n          format: date-time\n    x-jsonld-id: http://www.w3.org/ns/prov#hadPrimarySource\n  remarks:\n    type: string\nx-bblocks-metadata:\n  itemIdentifier: geonovum-labs.ggo.core.raw-observation-set\n  register: https://nielshoffmann.github.io/ggo-register/build/register.json\n  version: '0.3'\n  dateOfLastChange: '2026-12-04'\n",
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ntitle: GGO-set van ruwe observaties (compatibiliteitsalias)\n$ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation-set/schema.yaml\nx-jsonld-extra-terms:\n  indicator: https://data.provincie-utrecht.nl/def/ggo#indicator\n  theme: https://data.provincie-utrecht.nl/def/ggo#theme\n  healthFunction: https://data.provincie-utrecht.nl/def/ggo#healthFunction\n  projectAreaId: https://data.provincie-utrecht.nl/def/ggo#projectAreaId\n  areaType: https://data.provincie-utrecht.nl/def/ggo#areaType\n  scenario: https://data.provincie-utrecht.nl/def/ggo#scenario\n  calculatedAt: https://data.provincie-utrecht.nl/def/ggo#calculatedAt\n  observations:\n    x-jsonld-id: http://www.w3.org/ns/sosa/hasMember\n    x-jsonld-container: '@set'\n  sourceData: http://www.w3.org/ns/prov#hadPrimarySource\n  remarks: https://data.provincie-utrecht.nl/def/ggo#remarks\nx-jsonld-prefixes:\n  ggo: https://data.provincie-utrecht.nl/def/ggo#\n  sosa: http://www.w3.org/ns/sosa/\n  prov: http://www.w3.org/ns/prov#\nx-bblocks-metadata:\n  itemIdentifier: geonovum-labs.ggo.core.raw-observation-set\n  register: https://nielshoffmann.github.io/ggo-register/build/register.json\n  version: '0.4'\n  dateOfLastChange: '2026-12-04'\n",
   "gitRepository": "https://github.com/NielsHoffmann/ggo-register",
   "gitPath": "_sources/core/raw-observation-set"
 }

@@ -1,8 +1,8 @@
 # GGO-indicatoren Provincie Utrecht
 
-OGC Blocks voor GGO-observaties, classificaties, deelscores, scores en alerts, inclusief een volledige luchtkwaliteitsketen.
+OGC Blocks voor GGO-observaties als OGC SensorThings API Observations, classificaties, deelscores, scores en alerts.
 
-Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO), met afzonderlijke blokken voor ruwe observaties, classificatie naar deelscores en aggregatie naar indicatorscores.
+Register voor de Utrechtse GGO-methodiek met SensorThings Observation-profielen, classificatie naar deelscores en aggregatie naar JSON-FG-compatibele indicatorscores.
 
 ## Building Blocks
 
@@ -11,12 +11,6 @@ Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO), met afzo
 **Type:** schema
 
 Generiek gegevensmodel voor een GGO-alert die door ruimtelijke overlap of een andere indicatorregel wordt geactiveerd.
-
-### `geonovum-labs.ggo.core.raw-observation-set` — GGO-set van ruwe observaties
-
-**Type:** schema
-
-Invoer voor een GGO-classificatietransformatie: numerieke observaties met eenheid en optioneel identificatie, meetgrootheid en gewicht/aantal.
 
 ### `geonovum-labs.ggo.core.classified-observation-set` — GGO-set van geclassificeerde observaties
 
@@ -29,6 +23,12 @@ Invoer voor een GGO-scoretransformatie: observaties met klasse, toegepaste class
 **Type:** schema
 
 Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor één indicator en één plangebied.
+
+### `geonovum-labs.ggo.core.sta-observation` — GGO-profiel van SensorThings Observation
+
+**Type:** schema
+
+Profileert ogc.api.sta.Observation voor reproduceerbare GGO-classificatie met een numeriek resultaat, een uitgewerkte Datastream en bronlinks.
 
 ### `geonovum-labs.ggo.alert.drinkwater-bescherming-winning` — Drinkwater – bescherming drinkwaterwinning
 
@@ -107,18 +107,6 @@ Ruimtelijke GGO-alert voor bouwen buiten stedelijk gebied.
 **Type:** schema
 
 Ruimtelijke GGO-alert voor de grens van stedelijk gebied.
-
-### `geonovum-labs.ggo.classification.luchtkwaliteit-no2` — Ruwe NO₂-observatie naar deelscore
-
-**Type:** schema
-
-Uitvoerbare transformatie van ruwe jaargemiddelde NO₂ observaties in µg/m³ naar een GGO-klasse en deelscore.
-
-### `geonovum-labs.ggo.classification.luchtkwaliteit-pm10` — Ruwe PM10-observatie naar deelscore
-
-**Type:** schema
-
-Uitvoerbare transformatie van ruwe jaargemiddelde PM10 observaties in µg/m³ naar een GGO-klasse en deelscore.
 
 ### `geonovum-labs.ggo.transform.bewegen-actief-verkeer` — Observaties naar score – Bewegen – actief verkeer
 
@@ -311,4 +299,28 @@ GGO-score voor fijnstof PM10.
 **Type:** schema
 
 GGO-score voor fijnstof PM2,5.
+
+### `geonovum-labs.ggo.core.sta-observation-set` — GGO-set van SensorThings Observations
+
+**Type:** schema
+
+Verbindt GGO-berekeningscontext met één of meer ogc.api.sta.Observation-profielen.
+
+### `geonovum-labs.ggo.classification.luchtkwaliteit-no2` — Ruwe NO₂-observatie naar deelscore
+
+**Type:** schema
+
+Uitvoerbare transformatie van SensorThings jaargemiddelde NO₂ observaties in µg/m³ naar een GGO-klasse en deelscore.
+
+### `geonovum-labs.ggo.classification.luchtkwaliteit-pm10` — Ruwe PM10-observatie naar deelscore
+
+**Type:** schema
+
+Uitvoerbare transformatie van SensorThings jaargemiddelde PM10 observaties in µg/m³ naar een GGO-klasse en deelscore.
+
+### `geonovum-labs.ggo.core.raw-observation-set` — GGO-set van ruwe observaties (compatibiliteitsalias)
+
+**Type:** schema
+
+Compatibiliteitsidentifier voor de SensorThings-gebaseerde observatieset; nieuwe implementaties gebruiken core.sta-observation-set.
 

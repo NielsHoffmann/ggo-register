@@ -38,7 +38,7 @@
               "op": "ttl-create",
               "empty": false,
               "filename": "example.ttl",
-              "size": 18,
+              "size": 27,
               "isError": false,
               "message": "Output Turtle example.ttl created"
             }
@@ -94,7 +94,7 @@
               "op": "ttl-create",
               "empty": false,
               "filename": "example_1_1.ttl",
-              "size": 18,
+              "size": 27,
               "isError": false,
               "message": "Output Turtle example_1_1.ttl created"
             }

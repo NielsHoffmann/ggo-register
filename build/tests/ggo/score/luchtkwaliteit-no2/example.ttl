@@ -1,15 +1,30 @@
-@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix ns1: <http://qudt.org/schema/qudt/> .
+@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-[] ns1:areaType "buiten-centrum" ;
-    ns1:calculatedAt "2026-12-02T14:17:08Z" ;
-    ns1:healthFunction "bescherming" ;
-    ns1:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
-    ns1:method "Fictief voorbeeld voor Luchtkwaliteit – NO₂; vervang door de vastgestelde GGO-rekenformule." ;
-    ns1:projectAreaId "voorbeeld-plangebied" ;
-    ns1:qualityLevel "basis" ;
-    ns1:resultType "score" ;
-    ns1:scenario "voorbeeldvariant" ;
-    ns1:score 8 ;
-    ns1:theme "lucht" .
+[] ns2:areaType "buiten-centrum" ;
+    ns2:calculatedAt "2026-12-04T11:00:00Z" ;
+    ns2:healthFunction "bescherming" ;
+    ns2:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
+    ns2:method "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule." ;
+    ns2:observations [ ns1:unit <https://qudt.org/vocab/unit/MicroGM-PER-M3> ;
+            sosa:hasFeatureOfInterest <https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest> ;
+            sosa:phenomenonTime "2026-12-04T10:30:00Z" ;
+            sosa:resultTime "2026-12-04T10:35:00Z" ;
+            ns2:classificationRule "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20" ;
+            ns2:datastreamId "no2-jaargemiddelde" ;
+            ns2:datastreamLink <https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream> ;
+            ns2:observationId "no2-observation-1" ;
+            ns2:partialScore 8 ;
+            ns2:staObservationId "no2-observation-1" ;
+            ns2:staSelfLink <https://example.org/v1.1/Observations(%27no2-observation-1%27)> ] ;
+    ns2:projectAreaId "urn:example:ggo:plangebied:no2-001" ;
+    ns2:qualityLevel "basis" ;
+    ns2:remarks "Niet gebruiken voor besluitvorming." ;
+    ns2:resultType "score" ;
+    ns2:scenario "feature-demo" ;
+    ns2:score 8e+00 ;
+    ns2:sourceData [ ] ;
+    ns2:theme "lucht" .
 

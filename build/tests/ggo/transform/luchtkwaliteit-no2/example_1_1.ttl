@@ -1,38 +1,35 @@
-@prefix ns1: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix ns1: <http://qudt.org/schema/qudt/> .
+@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<file:///github/workspace/luchtkwaliteit-no2-obs-1> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-optimale-kwaliteit" ;
-    sosa:observedProperty "luchtkwaliteit-no2" ;
-    ns1:count 10 ;
-    ns1:observationClass "klasse-optimale-kwaliteit" ;
-    ns1:partialScore 10 .
-
-<file:///github/workspace/luchtkwaliteit-no2-obs-2> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-basiskwaliteit" ;
-    sosa:observedProperty "luchtkwaliteit-no2" ;
-    ns1:count 20 ;
-    ns1:observationClass "klasse-basiskwaliteit" ;
-    ns1:partialScore 8 .
-
-<file:///github/workspace/luchtkwaliteit-no2-obs-3> prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-minimale-kwaliteit" ;
-    sosa:observedProperty "luchtkwaliteit-no2" ;
-    ns1:count 10 ;
-    ns1:observationClass "klasse-minimale-kwaliteit" ;
-    ns1:partialScore 6 .
+<file:///github/workspace/no2-observation-1> ns1:unit <https://qudt.org/vocab/unit/MicroGM-PER-M3>,
+        "µg/m³" ;
+    prov:wasDerivedFrom "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20" ;
+    sosa:hasFeatureOfInterest <https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest> ;
+    sosa:hasSimpleResult 1.85e+01 ;
+    sosa:observedProperty "jaargemiddelde NO₂" ;
+    sosa:phenomenonTime "2026-12-04T10:30:00Z" ;
+    sosa:resultTime "2026-12-04T10:35:00Z" ;
+    ns2:count 1 ;
+    ns2:datastreamId "no2-jaargemiddelde" ;
+    ns2:datastreamLink <https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream> ;
+    ns2:observationClass "10-20" ;
+    ns2:partialScore 8 ;
+    ns2:staObservationId "no2-observation-1" ;
+    ns2:staSelfLink <https://example.org/v1.1/Observations(%27no2-observation-1%27)> .
 
 [] prov:hadPrimarySource [ ],
         "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html" ;
-    sosa:hasMember <file:///github/workspace/luchtkwaliteit-no2-obs-1>,
-        <file:///github/workspace/luchtkwaliteit-no2-obs-2>,
-        <file:///github/workspace/luchtkwaliteit-no2-obs-3> ;
+    sosa:hasMember <file:///github/workspace/no2-observation-1> ;
     sosa:resultTime "2026-12-04T10:30:00Z" ;
-    ns1:aggregationMethod "weighted-mean-by-count" ;
-    ns1:areaType "buiten-centrum" ;
-    ns1:calculatedAt "2026-12-04T11:00:00Z" ;
-    ns1:healthFunction "bescherming" ;
-    ns1:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
-    ns1:projectAreaId "voorbeeld-plangebied" ;
-    ns1:scenario "voorbeeldvariant" ;
-    ns1:theme "lucht" .
+    ns2:aggregationMethod "weighted-mean-by-count" ;
+    ns2:areaType "buiten-centrum" ;
+    ns2:calculatedAt "2026-12-04T11:00:00Z" ;
+    ns2:healthFunction "bescherming" ;
+    ns2:indicator "geonovum-labs.ggo.score.luchtkwaliteit-no2" ;
+    ns2:projectAreaId "urn:example:ggo:plangebied:no2-001" ;
+    ns2:scenario "feature-demo" ;
+    ns2:theme "lucht" .
 

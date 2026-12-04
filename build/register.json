@@ -1,9 +1,9 @@
 {
   "metaRegistry": "https://w3id.org/ogc/bblocks/meta-register.json",
   "name": "GGO-indicatoren Provincie Utrecht",
-  "abstract": "OGC Blocks voor GGO-observaties, classificaties, deelscores, scores en alerts, inclusief een volledige luchtkwaliteitsketen.",
-  "description": "Register voor de Utrechtse methodiek Gezonde Gebiedsontwikkeling (GGO), met afzonderlijke blokken voor ruwe observaties, classificatie naar deelscores en aggregatie naar indicatorscores.",
-  "modified": "2026-12-04T13:59:05.019399",
+  "abstract": "OGC Blocks voor GGO-observaties als OGC SensorThings API Observations, classificaties, deelscores, scores en alerts.",
+  "description": "Register voor de Utrechtse GGO-methodiek met SensorThings Observation-profielen, classificatie naar deelscores en aggregatie naar JSON-FG-compatibele indicatorscores.",
+  "modified": "2026-12-04T14:34:08.501029",
   "tooling": {
     "bblocks-postprocess": {
       "commitId": "6d8842131904bcae9400921982532794e8f2543a",
@@ -18,7 +18,8 @@
   "validationReport": "https://nielshoffmann.github.io/ggo-register/build/tests/report.html",
   "validationReportJson": "https://nielshoffmann.github.io/ggo-register/build/tests/report.json",
   "imports": [
-    "https://opengeospatial.github.io/bblocks/register.json"
+    "https://opengeospatial.github.io/bblocks/register.json",
+    "https://ogcincubator.github.io/bblocks-sta/build/register.json"
   ],
   "bblocks": [
     {
@@ -66,58 +67,13 @@
       }
     },
     {
-      "itemIdentifier": "geonovum-labs.ggo.core.raw-observation-set",
-      "name": "GGO-set van ruwe observaties",
-      "abstract": "Invoer voor een GGO-classificatietransformatie: numerieke observaties met eenheid en optioneel identificatie, meetgrootheid en gewicht/aantal.",
-      "status": "under-development",
-      "dateTimeAddition": "2026-12-04T13:34:20Z",
-      "itemClass": "schema",
-      "version": "0.3",
-      "dateOfLastChange": "2026-12-04",
-      "scope": "unstable",
-      "tags": [
-        "ggo",
-        "observatie",
-        "ruwe-waarde",
-        "classificatie",
-        "transformatie",
-        "provenance"
-      ],
-      "shaclShapes": {},
-      "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/context.jsonld",
-      "schema": {
-        "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.yaml",
-        "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.json"
-      },
-      "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/schema.yaml",
-      "sourceLdContext": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/context.jsonld",
-      "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/resolvedProperties.json",
-      "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/",
-      "validationPassed": true,
-      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/core/raw-observation-set/",
-      "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/core/raw-observation-set/index.md"
-        },
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/core/raw-observation-set/index.json"
-        },
-        "bblocks-viewer": {
-          "mediatype": "text/html",
-          "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.core.raw-observation-set"
-        }
-      }
-    },
-    {
       "itemIdentifier": "geonovum-labs.ggo.core.classified-observation-set",
       "name": "GGO-set van geclassificeerde observaties",
       "abstract": "Invoer voor een GGO-scoretransformatie: observaties met klasse, toegepaste classificatieregel, deelscore en gewicht/aantal.",
       "status": "under-development",
       "dateTimeAddition": "2026-12-04T11:04:36Z",
       "itemClass": "schema",
-      "version": "0.2",
+      "version": "0.4",
       "dateOfLastChange": "2026-12-04",
       "scope": "unstable",
       "tags": [
@@ -162,7 +118,7 @@
       "status": "under-development",
       "dateTimeAddition": "2026-12-02T14:17:08Z",
       "itemClass": "schema",
-      "version": "0.2",
+      "version": "0.4",
       "dateOfLastChange": "2026-12-04",
       "scope": "unstable",
       "tags": [
@@ -196,6 +152,57 @@
         "bblocks-viewer": {
           "mediatype": "text/html",
           "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.core.score-result"
+        }
+      }
+    },
+    {
+      "itemIdentifier": "geonovum-labs.ggo.core.sta-observation",
+      "name": "GGO-profiel van SensorThings Observation",
+      "abstract": "Profileert ogc.api.sta.Observation voor reproduceerbare GGO-classificatie met een numeriek resultaat, een uitgewerkte Datastream en bronlinks.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-04T15:06:01+01:00",
+      "itemClass": "schema",
+      "version": "0.4",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "sensorthings",
+        "sta",
+        "observation",
+        "classificatie",
+        "provenance"
+      ],
+      "isProfileOf": [
+        "bblocks://ogc.api.sta.Observation"
+      ],
+      "shaclShapes": {},
+      "dependsOn": [
+        "bblocks://ogc.api.sta.Observation"
+      ],
+      "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation/context.jsonld",
+      "schema": {
+        "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation/schema.yaml",
+        "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation/schema.json"
+      },
+      "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/core/sta-observation/schema.yaml",
+      "sourceLdContext": "https://nielshoffmann.github.io/ggo-register/_sources/core/sta-observation/context.jsonld",
+      "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation/resolvedProperties.json",
+      "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/core/sta-observation/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/core/sta-observation/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/core/sta-observation/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/core/sta-observation/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.core.sta-observation"
         }
       }
     },
@@ -837,160 +844,6 @@
       }
     },
     {
-      "itemIdentifier": "geonovum-labs.ggo.classification.luchtkwaliteit-no2",
-      "name": "Ruwe NO\u2082-observatie naar deelscore",
-      "abstract": "Uitvoerbare transformatie van ruwe jaargemiddelde NO\u2082 observaties in \u00b5g/m\u00b3 naar een GGO-klasse en deelscore.",
-      "status": "under-development",
-      "dateTimeAddition": "2026-12-04T13:34:20Z",
-      "itemClass": "schema",
-      "version": "0.3",
-      "dateOfLastChange": "2026-12-04",
-      "scope": "unstable",
-      "tags": [
-        "ggo",
-        "classificatie",
-        "observatie",
-        "deelscore",
-        "lucht",
-        "bescherming",
-        "no2"
-      ],
-      "isProfileOf": [
-        "bblocks://geonovum-labs.ggo.core.raw-observation-set"
-      ],
-      "shaclShapes": {},
-      "dependsOn": [
-        "bblocks://geonovum-labs.ggo.core.raw-observation-set"
-      ],
-      "schema": {
-        "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/schema.yaml",
-        "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/schema.json"
-      },
-      "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-no2/schema.yaml",
-      "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/context.jsonld",
-      "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/resolvedProperties.json",
-      "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-no2/",
-      "validationPassed": true,
-      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/classification/luchtkwaliteit-no2/",
-      "transforms": [
-        {
-          "id": "observation-values-to-partial-scores",
-          "description": "Classificeert ruwe NO2-concentraties en voegt per observatie klasse, regelherkomst en deelscore toe.",
-          "type": "python",
-          "inputs": {
-            "mediaTypes": [
-              {
-                "mimeType": "application/json",
-                "label": "JSON",
-                "defaultExtension": "json"
-              }
-            ]
-          },
-          "outputs": {
-            "mediaTypes": [
-              {
-                "mimeType": "application/json",
-                "label": "JSON",
-                "defaultExtension": "json"
-              }
-            ]
-          },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-no2'\nif data.get(\"indicator\") != expected_indicator: raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\naccepted_units = {\"\u00b5g/m\u00b3\", \"\u03bcg/m\u00b3\", \"\u00b5g/m3\", \"\u03bcg/m3\", \"ug/m\u00b3\", \"ug/m3\"}\nrules = [('lt-10', None, 10, 10), ('10-20', 10, 20, 8), ('20-40', 20, 40, 6), ('gte-40', 40, None, 0)]\nsource = 'https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html'\nclassified = []\nfor index, item in enumerate(data.get(\"observations\") or [], start=1):\n    value = item.get(\"value\")\n    if not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0: raise ValueError(\"Iedere observatie moet een niet-negatieve numerieke value bevatten\")\n    if item.get(\"unit\") not in accepted_units: raise ValueError(\"Ondersteunde eenheid is \u00b5g/m\u00b3\")\n    match = next((rule for rule in rules if (rule[1] is None or value >= rule[1]) and (rule[2] is None or value < rule[2])), None)\n    if not match: raise ValueError(\"Geen classificatieregel voor waarde \" + str(value))\n    class_id, lower, upper, partial_score = match\n    classified.append({\"observationId\": item.get(\"observationId\") or f\"no2-observation-{index}\", \"metric\": 'NO2', \"value\": value, \"unit\": \"\u00b5g/m\u00b3\", \"class\": class_id, \"count\": item.get(\"count\", 1), \"classificationRule\": source + \"#luchtkwaliteit-no2-\" + class_id, \"partialScore\": partial_score})\nif not classified: raise ValueError(\"Ten minste \u00e9\u00e9n observatie is vereist\")\nresult = {\"indicator\": expected_indicator, \"theme\": \"lucht\", \"healthFunction\": \"bescherming\", \"projectAreaId\": data[\"projectAreaId\"], \"areaType\": data[\"areaType\"], \"observedAt\": data[\"observedAt\"], \"calculatedAt\": data[\"calculatedAt\"], \"classificationSource\": source, \"aggregationMethod\": \"weighted-mean-by-count\", \"observations\": classified, \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": source}])}\nif data.get(\"scenario\") is not None: result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None: result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)"
-        }
-      ],
-      "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/classification/luchtkwaliteit-no2/index.md"
-        },
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/classification/luchtkwaliteit-no2/index.json"
-        },
-        "bblocks-viewer": {
-          "mediatype": "text/html",
-          "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.classification.luchtkwaliteit-no2"
-        }
-      }
-    },
-    {
-      "itemIdentifier": "geonovum-labs.ggo.classification.luchtkwaliteit-pm10",
-      "name": "Ruwe PM10-observatie naar deelscore",
-      "abstract": "Uitvoerbare transformatie van ruwe jaargemiddelde PM10 observaties in \u00b5g/m\u00b3 naar een GGO-klasse en deelscore.",
-      "status": "under-development",
-      "dateTimeAddition": "2026-12-04T13:34:20Z",
-      "itemClass": "schema",
-      "version": "0.3",
-      "dateOfLastChange": "2026-12-04",
-      "scope": "unstable",
-      "tags": [
-        "ggo",
-        "classificatie",
-        "observatie",
-        "deelscore",
-        "lucht",
-        "bescherming",
-        "pm10"
-      ],
-      "isProfileOf": [
-        "bblocks://geonovum-labs.ggo.core.raw-observation-set"
-      ],
-      "shaclShapes": {},
-      "dependsOn": [
-        "bblocks://geonovum-labs.ggo.core.raw-observation-set"
-      ],
-      "schema": {
-        "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/schema.yaml",
-        "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/schema.json"
-      },
-      "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-pm10/schema.yaml",
-      "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/context.jsonld",
-      "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/resolvedProperties.json",
-      "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-pm10/",
-      "validationPassed": true,
-      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/classification/luchtkwaliteit-pm10/",
-      "transforms": [
-        {
-          "id": "observation-values-to-partial-scores",
-          "description": "Classificeert ruwe PM10-concentraties en voegt per observatie klasse, regelherkomst en deelscore toe.",
-          "type": "python",
-          "inputs": {
-            "mediaTypes": [
-              {
-                "mimeType": "application/json",
-                "label": "JSON",
-                "defaultExtension": "json"
-              }
-            ]
-          },
-          "outputs": {
-            "mediaTypes": [
-              {
-                "mimeType": "application/json",
-                "label": "JSON",
-                "defaultExtension": "json"
-              }
-            ]
-          },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-pm10'\nif data.get(\"indicator\") != expected_indicator: raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\naccepted_units = {\"\u00b5g/m\u00b3\", \"\u03bcg/m\u00b3\", \"\u00b5g/m3\", \"\u03bcg/m3\", \"ug/m\u00b3\", \"ug/m3\"}\nrules = [('lt-15', None, 15, 10), ('15-20', 15, 20, 8), ('20-40', 20, 40, 6), ('gte-40', 40, None, 0)]\nsource = 'https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html'\nclassified = []\nfor index, item in enumerate(data.get(\"observations\") or [], start=1):\n    value = item.get(\"value\")\n    if not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0: raise ValueError(\"Iedere observatie moet een niet-negatieve numerieke value bevatten\")\n    if item.get(\"unit\") not in accepted_units: raise ValueError(\"Ondersteunde eenheid is \u00b5g/m\u00b3\")\n    match = next((rule for rule in rules if (rule[1] is None or value >= rule[1]) and (rule[2] is None or value < rule[2])), None)\n    if not match: raise ValueError(\"Geen classificatieregel voor waarde \" + str(value))\n    class_id, lower, upper, partial_score = match\n    classified.append({\"observationId\": item.get(\"observationId\") or f\"pm10-observation-{index}\", \"metric\": 'PM10', \"value\": value, \"unit\": \"\u00b5g/m\u00b3\", \"class\": class_id, \"count\": item.get(\"count\", 1), \"classificationRule\": source + \"#luchtkwaliteit-pm10-\" + class_id, \"partialScore\": partial_score})\nif not classified: raise ValueError(\"Ten minste \u00e9\u00e9n observatie is vereist\")\nresult = {\"indicator\": expected_indicator, \"theme\": \"lucht\", \"healthFunction\": \"bescherming\", \"projectAreaId\": data[\"projectAreaId\"], \"areaType\": data[\"areaType\"], \"observedAt\": data[\"observedAt\"], \"calculatedAt\": data[\"calculatedAt\"], \"classificationSource\": source, \"aggregationMethod\": \"weighted-mean-by-count\", \"observations\": classified, \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": source}])}\nif data.get(\"scenario\") is not None: result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None: result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)"
-        }
-      ],
-      "documentation": {
-        "markdown": {
-          "mediatype": "text/markdown",
-          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/classification/luchtkwaliteit-pm10/index.md"
-        },
-        "json-full": {
-          "mediatype": "application/json",
-          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/classification/luchtkwaliteit-pm10/index.json"
-        },
-        "bblocks-viewer": {
-          "mediatype": "text/html",
-          "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.classification.luchtkwaliteit-pm10"
-        }
-      }
-    },
-    {
       "itemIdentifier": "geonovum-labs.ggo.transform.bewegen-actief-verkeer",
       "name": "Observaties naar score \u2013 Bewegen \u2013 actief verkeer",
       "abstract": "Uitvoerbare, herleidbare transformatie van geclassificeerde observaties naar de GGO-score voor Bewegen \u2013 actief verkeer.",
@@ -1049,7 +902,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.bewegen-actief-verkeer'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'bewegen',\n    \"healthFunction\": 'bevordering',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.bewegen-actief-verkeer'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'bewegen',\n    \"healthFunction\": 'bevordering',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1126,7 +979,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'bewegen',\n    \"healthFunction\": 'bevordering',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'bewegen',\n    \"healthFunction\": 'bevordering',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1203,7 +1056,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'externe-veiligheid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'externe-veiligheid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1280,7 +1133,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-industrie'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-industrie'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1357,7 +1210,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-luchtvaart'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-luchtvaart'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1434,7 +1287,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-spoorwegverkeer'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-spoorwegverkeer'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1511,7 +1364,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-wegverkeer'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-wegverkeer'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         },
         {
           "id": "lden-values-to-score",
@@ -1612,7 +1465,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-windturbines'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geluid-windturbines'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geluid',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1689,7 +1542,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geur-bedrijven'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geur',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geur-bedrijven'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geur',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1766,7 +1619,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geur-biovergisting'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geur',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geur-biovergisting'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geur',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1843,7 +1696,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geur-veehouderijen'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geur',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.geur-veehouderijen'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'geur',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1920,7 +1773,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.groen-openbaar-groen'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'groen-en-gezondheid',\n    \"healthFunction\": 'bevordering',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.groen-openbaar-groen'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'groen-en-gezondheid',\n    \"healthFunction\": 'bevordering',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -1997,7 +1850,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.klimaatadaptatie-hittestress'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'klimaatadaptatie',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.klimaatadaptatie-hittestress'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'klimaatadaptatie',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -2022,7 +1875,7 @@
       "status": "under-development",
       "dateTimeAddition": "2026-12-04T11:04:36Z",
       "itemClass": "schema",
-      "version": "0.3",
+      "version": "0.4",
       "dateOfLastChange": "2026-12-04",
       "scope": "unstable",
       "tags": [
@@ -2074,7 +1927,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-no2'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'lucht',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-no2'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'lucht',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -2099,7 +1952,7 @@
       "status": "under-development",
       "dateTimeAddition": "2026-12-04T11:04:36Z",
       "itemClass": "schema",
-      "version": "0.3",
+      "version": "0.4",
       "dateOfLastChange": "2026-12-04",
       "scope": "unstable",
       "tags": [
@@ -2151,7 +2004,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-pm10'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'lucht',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-pm10'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'lucht',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -2228,7 +2081,7 @@
               }
             ]
           },
-          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-pm25'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"metric\", \"value\", \"unit\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'lucht',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = 'geonovum-labs.ggo.score.luchtkwaliteit-pm25'\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\nobservations = data.get(\"observations\") or []\ntotal_count = sum(item[\"count\"] for item in observations)\nif total_count <= 0:\n    raise ValueError(\"De som van observations[].count moet groter dan nul zijn\")\nraw_score = sum(item[\"count\"] * item[\"partialScore\"] for item in observations) / total_count\nscore = round(max(0, min(10, raw_score)), 2)\nif score >= 10:\n    quality_level = \"optimum\"\nelif score > 8:\n    quality_level = \"tussen-basis-en-optimum\"\nelif score == 8:\n    quality_level = \"basis\"\nelif score > 6:\n    quality_level = \"tussen-minimum-en-basis\"\nelif score == 6:\n    quality_level = \"minimum\"\nelse:\n    quality_level = \"onder-minimum\"\nresult_observations = []\nfor item in observations:\n    result_observations.append({k: item[k] for k in (\"observationId\", \"staObservationId\", \"staSelfLink\", \"phenomenonTime\", \"resultTime\", \"datastreamId\", \"datastreamLink\", \"featureOfInterestLink\", \"metric\", \"value\", \"unit\", \"unitDefinition\", \"class\", \"count\", \"classificationRule\", \"partialScore\") if k in item})\nresult = {\n    \"indicator\": expected_indicator,\n    \"resultType\": \"score\",\n    \"theme\": 'lucht',\n    \"healthFunction\": 'bescherming',\n    \"projectAreaId\": data[\"projectAreaId\"],\n    \"areaType\": data[\"areaType\"],\n    \"score\": score,\n    \"qualityLevel\": quality_level,\n    \"calculatedAt\": data[\"calculatedAt\"],\n    \"method\": \"GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.\",\n    \"observations\": result_observations,\n    \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": data[\"classificationSource\"]}])\n}\nif data.get(\"scenario\") is not None:\n    result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None:\n    result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)\n"
         }
       ],
       "documentation": {
@@ -3027,6 +2880,257 @@
         "bblocks-viewer": {
           "mediatype": "text/html",
           "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.score.luchtkwaliteit-pm25"
+        }
+      }
+    },
+    {
+      "itemIdentifier": "geonovum-labs.ggo.core.sta-observation-set",
+      "name": "GGO-set van SensorThings Observations",
+      "abstract": "Verbindt GGO-berekeningscontext met \u00e9\u00e9n of meer ogc.api.sta.Observation-profielen.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-04T15:06:01+01:00",
+      "itemClass": "schema",
+      "version": "0.4",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "sensorthings",
+        "sta",
+        "observation-set",
+        "classificatie",
+        "transformatie"
+      ],
+      "shaclShapes": {},
+      "dependsOn": [
+        "bblocks://geonovum-labs.ggo.core.sta-observation"
+      ],
+      "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation-set/context.jsonld",
+      "schema": {
+        "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation-set/schema.yaml",
+        "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation-set/schema.json"
+      },
+      "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/core/sta-observation-set/schema.yaml",
+      "sourceLdContext": "https://nielshoffmann.github.io/ggo-register/_sources/core/sta-observation-set/context.jsonld",
+      "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation-set/resolvedProperties.json",
+      "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/core/sta-observation-set/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/core/sta-observation-set/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/core/sta-observation-set/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/core/sta-observation-set/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.core.sta-observation-set"
+        }
+      }
+    },
+    {
+      "itemIdentifier": "geonovum-labs.ggo.classification.luchtkwaliteit-no2",
+      "name": "Ruwe NO\u2082-observatie naar deelscore",
+      "abstract": "Uitvoerbare transformatie van SensorThings jaargemiddelde NO\u2082 observaties in \u00b5g/m\u00b3 naar een GGO-klasse en deelscore.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-04T13:34:20Z",
+      "itemClass": "schema",
+      "version": "0.4",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "classificatie",
+        "observatie",
+        "deelscore",
+        "lucht",
+        "bescherming",
+        "no2"
+      ],
+      "isProfileOf": [
+        "bblocks://geonovum-labs.ggo.core.sta-observation-set"
+      ],
+      "shaclShapes": {},
+      "dependsOn": [
+        "bblocks://geonovum-labs.ggo.core.sta-observation-set"
+      ],
+      "schema": {
+        "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/schema.yaml",
+        "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/schema.json"
+      },
+      "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-no2/schema.yaml",
+      "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/context.jsonld",
+      "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-no2/resolvedProperties.json",
+      "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-no2/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/classification/luchtkwaliteit-no2/",
+      "transforms": [
+        {
+          "id": "sta-observations-to-partial-scores",
+          "description": "Classificeert NO2-resultaten uit ogc.api.sta.Observation en bewaart SensorThings-herkomst naast klasse en deelscore.",
+          "type": "python",
+          "inputs": {
+            "mediaTypes": [
+              {
+                "mimeType": "application/json",
+                "label": "JSON",
+                "defaultExtension": "json"
+              }
+            ]
+          },
+          "outputs": {
+            "mediaTypes": [
+              {
+                "mimeType": "application/json",
+                "label": "JSON",
+                "defaultExtension": "json"
+              }
+            ]
+          },
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = \"geonovum-labs.ggo.score.luchtkwaliteit-no2\"\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\naccepted_units = {\"\u00b5g/m\u00b3\", \"\u03bcg/m\u00b3\", \"\u00b5g/m3\", \"\u03bcg/m3\", \"ug/m\u00b3\", \"ug/m3\"}\nrules = [('lt-10', None, 10, 10), ('10-20', 10, 20, 8), ('20-40', 20, 40, 6), ('gte-40', 40, None, 0)]\nsource = \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html\"\nclassified = []\nfor index, item in enumerate(data.get(\"observations\") or [], start=1):\n    value = item.get(\"result\")\n    if not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0:\n        raise ValueError(\"Iedere SensorThings Observation moet een niet-negatief numeriek result bevatten\")\n    datastream = item.get(\"Datastream\") or {}\n    uom = datastream.get(\"unitOfMeasurement\") or {}\n    unit = uom.get(\"symbol\")\n    if unit not in accepted_units:\n        raise ValueError(\"Datastream.unitOfMeasurement.symbol moet \u00b5g/m\u00b3 zijn\")\n    observed_property = datastream.get(\"ObservedProperty\") or {}\n    signature = \" \".join(str(observed_property.get(k, \"\")) for k in (\"@iot.id\", \"name\", \"definition\")).lower().replace(\"\u2082\", \"2\").replace(\"\u2081\u2080\", \"10\")\n    if \"no2\" not in signature.replace(\" \", \"\"):\n        raise ValueError(\"Datastream.ObservedProperty komt niet overeen met NO2\")\n    match = next((rule for rule in rules if (rule[1] is None or value >= rule[1]) and (rule[2] is None or value < rule[2])), None)\n    if not match:\n        raise ValueError(\"Geen classificatieregel voor waarde \" + str(value))\n    class_id, lower, upper, partial_score = match\n    sta_id = item.get(\"@iot.id\")\n    if sta_id is None:\n        raise ValueError(\"@iot.id is verplicht\")\n    parameters = item.get(\"parameters\") or {}\n    count = parameters.get(\"ggo:count\", 1)\n    if not isinstance(count, int) or isinstance(count, bool) or count < 0:\n        raise ValueError(\"parameters['ggo:count'] moet een niet-negatief geheel getal zijn\")\n    classified.append({\n      \"observationId\": str(sta_id), \"staObservationId\": sta_id, \"staSelfLink\": item.get(\"@iot.selfLink\"),\n      \"phenomenonTime\": item.get(\"phenomenonTime\"), \"resultTime\": item.get(\"resultTime\"),\n      \"datastreamId\": datastream.get(\"@iot.id\"), \"datastreamLink\": item.get(\"Datastream@iot.navigationLink\"),\n      \"featureOfInterestLink\": item.get(\"FeatureOfInterest@iot.navigationLink\"),\n      \"metric\": observed_property.get(\"name\") or \"NO2\", \"value\": value, \"unit\": \"\u00b5g/m\u00b3\",\n      \"unitDefinition\": uom.get(\"definition\"), \"class\": class_id, \"count\": count,\n      \"classificationRule\": source + \"#luchtkwaliteit-no2-\" + class_id, \"partialScore\": partial_score\n    })\nif not classified:\n    raise ValueError(\"Ten minste \u00e9\u00e9n SensorThings Observation is vereist\")\nfirst = classified[0]\nresult = {\"indicator\": expected_indicator, \"theme\": \"lucht\", \"healthFunction\": \"bescherming\",\n \"projectAreaId\": data[\"projectAreaId\"], \"areaType\": data[\"areaType\"], \"observedAt\": first[\"phenomenonTime\"],\n \"calculatedAt\": data[\"calculatedAt\"], \"classificationSource\": source, \"aggregationMethod\": \"weighted-mean-by-count\",\n \"observations\": classified, \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": source}])}\nif data.get(\"scenario\") is not None: result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None: result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)"
+        }
+      ],
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/classification/luchtkwaliteit-no2/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/classification/luchtkwaliteit-no2/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.classification.luchtkwaliteit-no2"
+        }
+      }
+    },
+    {
+      "itemIdentifier": "geonovum-labs.ggo.classification.luchtkwaliteit-pm10",
+      "name": "Ruwe PM10-observatie naar deelscore",
+      "abstract": "Uitvoerbare transformatie van SensorThings jaargemiddelde PM10 observaties in \u00b5g/m\u00b3 naar een GGO-klasse en deelscore.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-04T13:34:20Z",
+      "itemClass": "schema",
+      "version": "0.4",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "classificatie",
+        "observatie",
+        "deelscore",
+        "lucht",
+        "bescherming",
+        "pm10"
+      ],
+      "isProfileOf": [
+        "bblocks://geonovum-labs.ggo.core.sta-observation-set"
+      ],
+      "shaclShapes": {},
+      "dependsOn": [
+        "bblocks://geonovum-labs.ggo.core.sta-observation-set"
+      ],
+      "schema": {
+        "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/schema.yaml",
+        "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/schema.json"
+      },
+      "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-pm10/schema.yaml",
+      "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/context.jsonld",
+      "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/resolvedProperties.json",
+      "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/classification/luchtkwaliteit-pm10/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/classification/luchtkwaliteit-pm10/",
+      "transforms": [
+        {
+          "id": "sta-observations-to-partial-scores",
+          "description": "Classificeert PM10-resultaten uit ogc.api.sta.Observation en bewaart SensorThings-herkomst naast klasse en deelscore.",
+          "type": "python",
+          "inputs": {
+            "mediaTypes": [
+              {
+                "mimeType": "application/json",
+                "label": "JSON",
+                "defaultExtension": "json"
+              }
+            ]
+          },
+          "outputs": {
+            "mediaTypes": [
+              {
+                "mimeType": "application/json",
+                "label": "JSON",
+                "defaultExtension": "json"
+              }
+            ]
+          },
+          "code": "import json\ndata = json.loads(input_data)\nexpected_indicator = \"geonovum-labs.ggo.score.luchtkwaliteit-pm10\"\nif data.get(\"indicator\") != expected_indicator:\n    raise ValueError(\"Deze transformatie accepteert alleen \" + expected_indicator)\naccepted_units = {\"\u00b5g/m\u00b3\", \"\u03bcg/m\u00b3\", \"\u00b5g/m3\", \"\u03bcg/m3\", \"ug/m\u00b3\", \"ug/m3\"}\nrules = [('lt-15', None, 15, 10), ('15-20', 15, 20, 8), ('20-40', 20, 40, 6), ('gte-40', 40, None, 0)]\nsource = \"https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html\"\nclassified = []\nfor index, item in enumerate(data.get(\"observations\") or [], start=1):\n    value = item.get(\"result\")\n    if not isinstance(value, (int, float)) or isinstance(value, bool) or value < 0:\n        raise ValueError(\"Iedere SensorThings Observation moet een niet-negatief numeriek result bevatten\")\n    datastream = item.get(\"Datastream\") or {}\n    uom = datastream.get(\"unitOfMeasurement\") or {}\n    unit = uom.get(\"symbol\")\n    if unit not in accepted_units:\n        raise ValueError(\"Datastream.unitOfMeasurement.symbol moet \u00b5g/m\u00b3 zijn\")\n    observed_property = datastream.get(\"ObservedProperty\") or {}\n    signature = \" \".join(str(observed_property.get(k, \"\")) for k in (\"@iot.id\", \"name\", \"definition\")).lower().replace(\"\u2082\", \"2\").replace(\"\u2081\u2080\", \"10\")\n    if \"pm10\" not in signature.replace(\" \", \"\"):\n        raise ValueError(\"Datastream.ObservedProperty komt niet overeen met PM10\")\n    match = next((rule for rule in rules if (rule[1] is None or value >= rule[1]) and (rule[2] is None or value < rule[2])), None)\n    if not match:\n        raise ValueError(\"Geen classificatieregel voor waarde \" + str(value))\n    class_id, lower, upper, partial_score = match\n    sta_id = item.get(\"@iot.id\")\n    if sta_id is None:\n        raise ValueError(\"@iot.id is verplicht\")\n    parameters = item.get(\"parameters\") or {}\n    count = parameters.get(\"ggo:count\", 1)\n    if not isinstance(count, int) or isinstance(count, bool) or count < 0:\n        raise ValueError(\"parameters['ggo:count'] moet een niet-negatief geheel getal zijn\")\n    classified.append({\n      \"observationId\": str(sta_id), \"staObservationId\": sta_id, \"staSelfLink\": item.get(\"@iot.selfLink\"),\n      \"phenomenonTime\": item.get(\"phenomenonTime\"), \"resultTime\": item.get(\"resultTime\"),\n      \"datastreamId\": datastream.get(\"@iot.id\"), \"datastreamLink\": item.get(\"Datastream@iot.navigationLink\"),\n      \"featureOfInterestLink\": item.get(\"FeatureOfInterest@iot.navigationLink\"),\n      \"metric\": observed_property.get(\"name\") or \"PM10\", \"value\": value, \"unit\": \"\u00b5g/m\u00b3\",\n      \"unitDefinition\": uom.get(\"definition\"), \"class\": class_id, \"count\": count,\n      \"classificationRule\": source + \"#luchtkwaliteit-pm10-\" + class_id, \"partialScore\": partial_score\n    })\nif not classified:\n    raise ValueError(\"Ten minste \u00e9\u00e9n SensorThings Observation is vereist\")\nfirst = classified[0]\nresult = {\"indicator\": expected_indicator, \"theme\": \"lucht\", \"healthFunction\": \"bescherming\",\n \"projectAreaId\": data[\"projectAreaId\"], \"areaType\": data[\"areaType\"], \"observedAt\": first[\"phenomenonTime\"],\n \"calculatedAt\": data[\"calculatedAt\"], \"classificationSource\": source, \"aggregationMethod\": \"weighted-mean-by-count\",\n \"observations\": classified, \"sourceData\": data.get(\"sourceData\", [{\"title\": \"Technische beschrijving GGO\", \"uri\": source}])}\nif data.get(\"scenario\") is not None: result[\"scenario\"] = data[\"scenario\"]\nif data.get(\"remarks\") is not None: result[\"remarks\"] = data[\"remarks\"]\noutput_data = json.dumps(result, ensure_ascii=False, indent=2)"
+        }
+      ],
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/classification/luchtkwaliteit-pm10/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/classification/luchtkwaliteit-pm10/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.classification.luchtkwaliteit-pm10"
+        }
+      }
+    },
+    {
+      "itemIdentifier": "geonovum-labs.ggo.core.raw-observation-set",
+      "name": "GGO-set van ruwe observaties (compatibiliteitsalias)",
+      "abstract": "Compatibiliteitsidentifier voor de SensorThings-gebaseerde observatieset; nieuwe implementaties gebruiken core.sta-observation-set.",
+      "status": "under-development",
+      "dateTimeAddition": "2026-12-04T15:06:01+01:00",
+      "itemClass": "schema",
+      "version": "0.4",
+      "dateOfLastChange": "2026-12-04",
+      "scope": "unstable",
+      "tags": [
+        "ggo",
+        "sensorthings",
+        "compatibiliteit",
+        "observatie-set"
+      ],
+      "isProfileOf": [
+        "bblocks://geonovum-labs.ggo.core.sta-observation-set"
+      ],
+      "shaclShapes": {},
+      "dependsOn": [
+        "bblocks://geonovum-labs.ggo.core.sta-observation-set"
+      ],
+      "ldContext": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/context.jsonld",
+      "schema": {
+        "application/yaml": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.yaml",
+        "application/json": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.json"
+      },
+      "sourceSchema": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/schema.yaml",
+      "sourceLdContext": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/context.jsonld",
+      "resolvedSchemaProperties": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/resolvedProperties.json",
+      "sourceFiles": "https://nielshoffmann.github.io/ggo-register/_sources/core/raw-observation-set/",
+      "validationPassed": true,
+      "testOutputs": "https://github.com/NielsHoffmann/ggo-register/blob/master/build/tests/ggo/core/raw-observation-set/",
+      "documentation": {
+        "markdown": {
+          "mediatype": "text/markdown",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/markdown/ggo/core/raw-observation-set/index.md"
+        },
+        "json-full": {
+          "mediatype": "application/json",
+          "url": "https://nielshoffmann.github.io/ggo-register/build/generateddocs/json-full/ggo/core/raw-observation-set/index.json"
+        },
+        "bblocks-viewer": {
+          "mediatype": "text/html",
+          "url": "https://nielshoffmann.github.io/ggo-register/bblock/geonovum-labs.ggo.core.raw-observation-set"
         }
       }
     }

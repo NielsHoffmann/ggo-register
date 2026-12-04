@@ -225,7 +225,27 @@ Links to the schema:
         "class": "https://data.provincie-utrecht.nl/def/ggo#observationClass",
         "count": "https://data.provincie-utrecht.nl/def/ggo#count",
         "classificationRule": "http://www.w3.org/ns/prov#wasDerivedFrom",
-        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
+        "partialScore": "https://data.provincie-utrecht.nl/def/ggo#partialScore",
+        "staObservationId": "https://data.provincie-utrecht.nl/def/ggo#staObservationId",
+        "staSelfLink": {
+          "@id": "https://data.provincie-utrecht.nl/def/ggo#staSelfLink",
+          "@type": "@id"
+        },
+        "phenomenonTime": "http://www.w3.org/ns/sosa/phenomenonTime",
+        "resultTime": "http://www.w3.org/ns/sosa/resultTime",
+        "datastreamId": "https://data.provincie-utrecht.nl/def/ggo#datastreamId",
+        "datastreamLink": {
+          "@id": "https://data.provincie-utrecht.nl/def/ggo#datastreamLink",
+          "@type": "@id"
+        },
+        "featureOfInterestLink": {
+          "@id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest",
+          "@type": "@id"
+        },
+        "unitDefinition": {
+          "@id": "http://qudt.org/schema/qudt/unit",
+          "@type": "@id"
+        }
       },
       "@id": "http://www.w3.org/ns/sosa/hasMember",
       "@container": "@set"

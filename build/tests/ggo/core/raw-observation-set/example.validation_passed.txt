@@ -1,4 +1,4 @@
-Validation report for geonovum-labs.ggo.core.raw-observation-set - GGO-set van ruwe observaties
+Validation report for geonovum-labs.ggo.core.raw-observation-set - GGO-set van ruwe observaties (compatibiliteitsalias)
 === Files ===
 Using example.json from test resources
 JSON-LD context is present - uplifting

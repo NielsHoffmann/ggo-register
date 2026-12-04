@@ -2,46 +2,39 @@
   "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
   "theme": "lucht",
   "healthFunction": "bescherming",
-  "projectAreaId": "voorbeeld-plangebied",
+  "projectAreaId": "urn:example:ggo:plangebied:no2-001",
   "areaType": "buiten-centrum",
-  "scenario": "voorbeeldvariant",
   "observedAt": "2026-12-04T10:30:00Z",
   "calculatedAt": "2026-12-04T11:00:00Z",
   "classificationSource": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
   "aggregationMethod": "weighted-mean-by-count",
   "observations": [
     {
-      "observationId": "luchtkwaliteit-no2-obs-1",
-      "metric": "luchtkwaliteit-no2",
-      "class": "klasse-optimale-kwaliteit",
-      "count": 10,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-optimale-kwaliteit",
-      "partialScore": 10
-    },
-    {
-      "observationId": "luchtkwaliteit-no2-obs-2",
-      "metric": "luchtkwaliteit-no2",
-      "class": "klasse-basiskwaliteit",
-      "count": 20,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-basiskwaliteit",
+      "observationId": "no2-observation-1",
+      "staObservationId": "no2-observation-1",
+      "staSelfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "datastreamId": "no2-jaargemiddelde",
+      "datastreamLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream",
+      "featureOfInterestLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest",
+      "metric": "jaargemiddelde NO\u2082",
+      "value": 18.5,
+      "unit": "\u00b5g/m\u00b3",
+      "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+      "class": "10-20",
+      "count": 1,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20",
       "partialScore": 8
-    },
-    {
-      "observationId": "luchtkwaliteit-no2-obs-3",
-      "metric": "luchtkwaliteit-no2",
-      "class": "klasse-minimale-kwaliteit",
-      "count": 10,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-minimale-kwaliteit",
-      "partialScore": 6
     }
   ],
   "sourceData": [
     {
-      "title": "Technische beschrijving GGO",
-      "uri": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html",
-      "version": "geraadpleegde publieke versie",
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
       "retrievedAt": "2026-12-04T11:00:00Z"
     }
   ],
-  "remarks": "Fictieve aantallen; klasse, deelscore en classificatieregel maken de observatie-naar-scorekoppeling expliciet."
+  "scenario": "feature-demo",
+  "remarks": "Niet gebruiken voor besluitvorming."
 }

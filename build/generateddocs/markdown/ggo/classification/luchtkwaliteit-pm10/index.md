@@ -1,55 +1,72 @@
 
 # Ruwe PM10-observatie naar deelscore (Schema)
 
-`geonovum-labs.ggo.classification.luchtkwaliteit-pm10` *v0.3*
+`geonovum-labs.ggo.classification.luchtkwaliteit-pm10` *v0.4*
 
-Uitvoerbare transformatie van ruwe jaargemiddelde PM10 observaties in µg/m³ naar een GGO-klasse en deelscore.
+Uitvoerbare transformatie van SensorThings jaargemiddelde PM10 observaties in µg/m³ naar een GGO-klasse en deelscore.
 
 [*Status*](http://www.opengis.net/def/status): Under development
 
 ## Description
 
-# Ruwe PM10-observatie naar deelscore
+# SensorThings PM10-observaties naar GGO-deelscores
 
-Dit blok accepteert `geonovum-labs.ggo.core.raw-observation-set` en levert `geonovum-labs.ggo.core.classified-observation-set`. De bestaande transform `geonovum-labs.ggo.transform.luchtkwaliteit-pm10` aggregeert de uitvoer naar een indicatorscore.
+Het blok profileert `geonovum-labs.ggo.core.sta-observation-set`. De transformatie `sta-observations-to-partial-scores` leest `result`, `phenomenonTime`, `resultTime`, de uitgewerkte `Datastream.ObservedProperty`, `Datastream.unitOfMeasurement` en de SensorThings-navigatielinks. De uitvoer voldoet aan `geonovum-labs.ggo.core.classified-observation-set`.
 
-| Regel | Concentratie | Deelscore | Kwaliteitsniveau |
-|---|---:|---:|---|
-| `lt-15` | < 15 µg/m³ | 10 | optimum |
-| `15-20` | 15 tot < 20 µg/m³ | 8 | basis |
-| `20-40` | 20 tot < 40 µg/m³ | 6 | minimum |
-| `gte-40` | ≥ 40 µg/m³ | 0 | onder-minimum |
-
-Een invoer van **15.2 µg/m³** levert klasse **`15-20`** en deelscore **8**.
-
-De grenzen staan in `classification.yaml`. Het blok is `under-development`; laat grenzen en regelidentificaties inhoudelijk vaststellen vóór productiegebruik.
+De klassegrenzen in `classification.yaml` blijven `under-development` tot inhoudelijke vaststelling.
 
 ## Examples
 
-### Classificatie van 15.2 µg/m³ PM10
-De transformatie voegt klasse, regelherkomst en deelscore toe.
+### PM10 SensorThings Observations naar GGO-deelscores
+Invoer voor de uitvoerbare classificatietransformatie.
 #### json
 ```json
 {
   "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
-  "projectAreaId": "voorbeeld-plangebied",
-  "areaType": "buiten-centrum",
+  "theme": "lucht",
+  "healthFunction": "bescherming",
+  "projectAreaId": "urn:example:ggo:plangebied:pm10-001",
+  "areaType": "groenstedelijk",
   "scenario": "feature-demo",
-  "observedAt": "2026-12-04T10:30:00Z",
   "calculatedAt": "2026-12-04T11:00:00Z",
   "observations": [
     {
-      "value": 15.2,
-      "unit": "µg/m³"
+      "@iot.id": "pm10-observation-1",
+      "@iot.selfLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "result": 15.2,
+      "parameters": {
+        "ggo:count": 1
+      },
+      "Datastream@iot.navigationLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream",
+      "FeatureOfInterest@iot.navigationLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest",
+      "Datastream": {
+        "@iot.id": "pm10-jaargemiddelde",
+        "name": "jaargemiddelde PM10",
+        "description": "Synthetische GGO-demodatastream",
+        "unitOfMeasurement": {
+          "name": "microgram per kubieke meter",
+          "symbol": "µg/m³",
+          "definition": "https://qudt.org/vocab/unit/MicroGM-PER-M3"
+        },
+        "ObservedProperty": {
+          "@iot.id": "PM10",
+          "name": "jaargemiddelde PM10",
+          "description": "jaargemiddelde PM10",
+          "definition": "https://dd.eionet.europa.eu/vocabulary/aq/pollutant/5"
+        }
+      }
     }
   ],
   "sourceData": [
     {
-      "title": "Synthetische observatie voor de GGO-featuredemo",
-      "version": "0.3",
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
       "retrievedAt": "2026-12-04T11:00:00Z"
     }
-  ]
+  ],
+  "remarks": "Niet gebruiken voor besluitvorming."
 }
 
 ```
@@ -59,44 +76,86 @@ De transformatie voegt klasse, regelherkomst en deelscore toe.
 {
   "@context": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/classification/luchtkwaliteit-pm10/context.jsonld",
   "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-pm10",
-  "projectAreaId": "voorbeeld-plangebied",
-  "areaType": "buiten-centrum",
+  "theme": "lucht",
+  "healthFunction": "bescherming",
+  "projectAreaId": "urn:example:ggo:plangebied:pm10-001",
+  "areaType": "groenstedelijk",
   "scenario": "feature-demo",
-  "observedAt": "2026-12-04T10:30:00Z",
   "calculatedAt": "2026-12-04T11:00:00Z",
   "observations": [
     {
-      "value": 15.2,
-      "unit": "\u00b5g/m\u00b3"
+      "@iot.id": "pm10-observation-1",
+      "@iot.selfLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "result": 15.2,
+      "parameters": {
+        "ggo:count": 1
+      },
+      "Datastream@iot.navigationLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream",
+      "FeatureOfInterest@iot.navigationLink": "https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest",
+      "Datastream": {
+        "@iot.id": "pm10-jaargemiddelde",
+        "name": "jaargemiddelde PM10",
+        "description": "Synthetische GGO-demodatastream",
+        "unitOfMeasurement": {
+          "name": "microgram per kubieke meter",
+          "symbol": "\u00b5g/m\u00b3",
+          "definition": "https://qudt.org/vocab/unit/MicroGM-PER-M3"
+        },
+        "ObservedProperty": {
+          "@iot.id": "PM10",
+          "name": "jaargemiddelde PM10",
+          "description": "jaargemiddelde PM10",
+          "definition": "https://dd.eionet.europa.eu/vocabulary/aq/pollutant/5"
+        }
+      }
     }
   ],
   "sourceData": [
     {
-      "title": "Synthetische observatie voor de GGO-featuredemo",
-      "version": "0.3",
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
       "retrievedAt": "2026-12-04T11:00:00Z"
     }
-  ]
+  ],
+  "remarks": "Niet gebruiken voor besluitvorming."
 }
 ```
 
 #### ttl
 ```ttl
-@prefix ns1: <http://qudt.org/schema/qudt/> .
-@prefix ns2: <https://data.provincie-utrecht.nl/def/ggo#> .
+@prefix ggo: <https://data.provincie-utrecht.nl/def/ggo#> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix sosa: <http://www.w3.org/ns/sosa/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+<file:///github/workspace/PM10> rdfs:isDefinedBy <https://dd.eionet.europa.eu/vocabulary/aq/pollutant/5> .
+
+<file:///github/workspace/pm10-jaargemiddelde> qudt:hasUnit [ qudt:symbol "µg/m³" ;
+            rdfs:isDefinedBy <https://qudt.org/vocab/unit/MicroGM-PER-M3> ] ;
+    sosa:observedProperty <file:///github/workspace/PM10> .
+
+<file:///github/workspace/pm10-observation-1> sosa:hasSimpleResult 1.52e+01 ;
+    sosa:phenomenonTime "2026-12-04T10:30:00Z" ;
+    sosa:resultTime "2026-12-04T10:35:00Z" ;
+    ggo:datastream <file:///github/workspace/pm10-jaargemiddelde> ;
+    ggo:datastreamLink <https://example.org/v1.1/Observations(%27pm10-observation-1%27)/Datastream> ;
+    ggo:featureOfInterestLink <https://example.org/v1.1/Observations(%27pm10-observation-1%27)/FeatureOfInterest> ;
+    ggo:observationParameters [ ggo:count 1 ] .
+
 [] prov:hadPrimarySource [ ] ;
-    sosa:hasMember [ ns1:unit "µg/m³" ;
-            sosa:hasSimpleResult 1.52e+01 ] ;
-    sosa:resultTime "2026-12-04T10:30:00Z" ;
-    ns2:areaType "buiten-centrum" ;
-    ns2:calculatedAt "2026-12-04T11:00:00Z" ;
-    ns2:indicator "geonovum-labs.ggo.score.luchtkwaliteit-pm10" ;
-    ns2:projectAreaId "voorbeeld-plangebied" ;
-    ns2:scenario "feature-demo" .
+    sosa:hasMember <file:///github/workspace/pm10-observation-1> ;
+    ggo:areaType "groenstedelijk" ;
+    ggo:calculatedAt "2026-12-04T11:00:00Z" ;
+    ggo:healthFunction "bescherming" ;
+    ggo:indicator "geonovum-labs.ggo.score.luchtkwaliteit-pm10" ;
+    ggo:projectAreaId "urn:example:ggo:plangebied:pm10-001" ;
+    ggo:remarks "Niet gebruiken voor besluitvorming." ;
+    ggo:scenario "feature-demo" ;
+    ggo:theme "lucht" .
 
 
 ```
@@ -107,15 +166,16 @@ De transformatie voegt klasse, regelherkomst en deelscore toe.
 $schema: https://json-schema.org/draft/2020-12/schema
 title: Ruwe PM10-observatie naar deelscore
 allOf:
-- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/raw-observation-set/schema.yaml
+- $ref: https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/sta-observation-set/schema.yaml
 - type: object
   properties:
     indicator:
       const: geonovum-labs.ggo.score.luchtkwaliteit-pm10
+description: SensorThings Observation-set voor de GGO-classificatie naar PM10-deelscores.
 x-bblocks-metadata:
   itemIdentifier: geonovum-labs.ggo.classification.luchtkwaliteit-pm10
   register: https://nielshoffmann.github.io/ggo-register/build/register.json
-  version: '0.3'
+  version: '0.4'
   dateOfLastChange: '2026-12-04'
 
 ```
@@ -131,26 +191,73 @@ Links to the schema:
 ```jsonld
 {
   "@context": {
-    "indicator": "https://data.provincie-utrecht.nl/def/ggo#indicator",
-    "theme": "https://data.provincie-utrecht.nl/def/ggo#theme",
-    "healthFunction": "https://data.provincie-utrecht.nl/def/ggo#healthFunction",
-    "projectAreaId": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId",
-    "areaType": "https://data.provincie-utrecht.nl/def/ggo#areaType",
-    "scenario": "https://data.provincie-utrecht.nl/def/ggo#scenario",
-    "observedAt": "http://www.w3.org/ns/sosa/resultTime",
-    "calculatedAt": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt",
+    "indicator": "ggo:indicator",
+    "theme": "ggo:theme",
+    "healthFunction": "ggo:healthFunction",
+    "projectAreaId": "ggo:projectAreaId",
+    "areaType": "ggo:areaType",
+    "scenario": "ggo:scenario",
+    "calculatedAt": "ggo:calculatedAt",
     "observations": {
       "@context": {
-        "observationId": "@id",
-        "metric": "http://www.w3.org/ns/sosa/observedProperty",
-        "value": "http://www.w3.org/ns/sosa/hasSimpleResult",
-        "unit": "http://qudt.org/schema/qudt/unit",
-        "count": "https://data.provincie-utrecht.nl/def/ggo#count"
+        "@iot.id": "@id",
+        "@iot.selfLink": {
+          "@id": "ggo:staSelfLink",
+          "@type": "@id"
+        },
+        "parameters": "ggo:observationParameters",
+        "phenomenonTime": "sosa:phenomenonTime",
+        "result": "sosa:hasSimpleResult",
+        "resultQuality": "https://www.w3.org/TR/vocab-ssn/#resultQuality",
+        "resultTime": "sosa:resultTime",
+        "validTime": "sta:validTime",
+        "Datastream@iot.navigationLink": {
+          "@id": "ggo:datastreamLink",
+          "@type": "@id"
+        },
+        "FeatureOfInterest@iot.navigationLink": {
+          "@id": "ggo:featureOfInterestLink",
+          "@type": "@id"
+        },
+        "Datastream": {
+          "@context": {
+            "unitOfMeasurement": {
+              "@context": {
+                "symbol": "qudt:symbol",
+                "definition": {
+                  "@id": "rdfs:isDefinedBy",
+                  "@type": "@id"
+                }
+              },
+              "@id": "qudt:hasUnit"
+            },
+            "ObservedProperty": {
+              "@context": {
+                "definition": {
+                  "@id": "rdfs:isDefinedBy",
+                  "@type": "@id"
+                }
+              },
+              "@id": "sosa:observedProperty"
+            }
+          },
+          "@id": "ggo:datastream"
+        }
       },
-      "@id": "http://www.w3.org/ns/sosa/hasMember",
+      "@id": "sosa:hasMember",
       "@container": "@set"
     },
-    "sourceData": "http://www.w3.org/ns/prov#hadPrimarySource",
+    "sourceData": "prov:hadPrimarySource",
+    "remarks": "ggo:remarks",
+    "ggo": "https://data.provincie-utrecht.nl/def/ggo#",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "orel": "http://www.opengis.net/def/rel/",
+    "sta": "https://schemas.opengis.org/sta/def/core#",
+    "rel": "http://www.iana.org/assignments/relation/",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "iot": "http://www.opengis.net/def/iot_sensing/OGC-STA/",
     "@version": 1.1
   }
 }

@@ -4,11 +4,39 @@
   "resultType": "score",
   "theme": "lucht",
   "healthFunction": "bescherming",
-  "projectAreaId": "voorbeeld-plangebied",
+  "projectAreaId": "urn:example:ggo:plangebied:no2-001",
   "areaType": "buiten-centrum",
-  "scenario": "voorbeeldvariant",
-  "score": 8,
+  "score": 8.0,
   "qualityLevel": "basis",
-  "calculatedAt": "2026-12-02T14:17:08Z",
-  "method": "Fictief voorbeeld voor Luchtkwaliteit \u2013 NO\u2082; vervang door de vastgestelde GGO-rekenformule."
+  "calculatedAt": "2026-12-04T11:00:00Z",
+  "method": "GGO-classificatie: som(aantal \u00d7 deelscore) / som(aantal), begrensd op 0\u201310; regels herleidbaar via observations[].classificationRule.",
+  "observations": [
+    {
+      "observationId": "no2-observation-1",
+      "staObservationId": "no2-observation-1",
+      "staSelfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
+      "phenomenonTime": "2026-12-04T10:30:00Z",
+      "resultTime": "2026-12-04T10:35:00Z",
+      "datastreamId": "no2-jaargemiddelde",
+      "datastreamLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream",
+      "featureOfInterestLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest",
+      "metric": "jaargemiddelde NO\u2082",
+      "value": 18.5,
+      "unit": "\u00b5g/m\u00b3",
+      "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
+      "class": "10-20",
+      "count": 1,
+      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20",
+      "partialScore": 8
+    }
+  ],
+  "sourceData": [
+    {
+      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
+      "version": "0.4",
+      "retrievedAt": "2026-12-04T11:00:00Z"
+    }
+  ],
+  "scenario": "feature-demo",
+  "remarks": "Niet gebruiken voor besluitvorming."
 }

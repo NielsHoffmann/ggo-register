@@ -20,6 +20,14 @@ path	@id	schema
 /observations/observationId	https://data.provincie-utrecht.nl/def/ggo#observationId	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
 /observations/classificationRule	https://data.provincie-utrecht.nl/def/ggo#classificationRule	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
 /observations/partialScore	https://data.provincie-utrecht.nl/def/ggo#partialScore	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
+/observations/staObservationId	https://data.provincie-utrecht.nl/def/ggo#staObservationId	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
+/observations/staSelfLink	https://data.provincie-utrecht.nl/def/ggo#staSelfLink	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
+/observations/phenomenonTime	http://www.w3.org/ns/sosa/phenomenonTime	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
+/observations/resultTime	http://www.w3.org/ns/sosa/resultTime	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
+/observations/datastreamId	https://data.provincie-utrecht.nl/def/ggo#datastreamId	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
+/observations/datastreamLink	https://data.provincie-utrecht.nl/def/ggo#datastreamLink	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
+/observations/featureOfInterestLink	http://www.w3.org/ns/sosa/hasFeatureOfInterest	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
+/observations/unitDefinition	http://qudt.org/schema/qudt/unit	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
 /sourceData	https://data.provincie-utrecht.nl/def/ggo#sourceData	/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
 /sourceData/title		/github/workspace/build/annotated/ggo/core/score-result/schema.yaml
 /sourceData/uri		/github/workspace/build/annotated/ggo/core/score-result/schema.yaml

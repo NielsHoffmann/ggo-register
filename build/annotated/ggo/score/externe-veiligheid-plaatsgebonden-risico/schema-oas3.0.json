@@ -157,6 +157,63 @@
                 "maximum": 11,
                 "description": "De scoreklasse die de classificatieregel aan deze observatie toekent; 11 is toegestaan als interne bovengrens en wordt in het eindresultaat begrensd op 10.",
                 "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#partialScore"
+              },
+              "staObservationId": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ],
+                "description": "Exacte @iot.id van de SensorThings Observation.",
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#staObservationId"
+              },
+              "staSelfLink": {
+                "type": "string",
+                "format": "uri",
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#staSelfLink",
+                "x-jsonld-type": "@id"
+              },
+              "phenomenonTime": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "http://www.w3.org/ns/sosa/phenomenonTime"
+              },
+              "resultTime": {
+                "type": "string",
+                "format": "date-time",
+                "x-jsonld-id": "http://www.w3.org/ns/sosa/resultTime"
+              },
+              "datastreamId": {
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "integer"
+                  }
+                ],
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#datastreamId"
+              },
+              "datastreamLink": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "https://data.provincie-utrecht.nl/def/ggo#datastreamLink",
+                "x-jsonld-type": "@id"
+              },
+              "featureOfInterestLink": {
+                "type": "string",
+                "minLength": 1,
+                "x-jsonld-id": "http://www.w3.org/ns/sosa/hasFeatureOfInterest",
+                "x-jsonld-type": "@id"
+              },
+              "unitDefinition": {
+                "type": "string",
+                "format": "uri",
+                "x-jsonld-id": "http://qudt.org/schema/qudt/unit",
+                "x-jsonld-type": "@id"
               }
             }
           },
@@ -197,7 +254,7 @@
       "x-bblocks-metadata": {
         "itemIdentifier": "geonovum-labs.ggo.core.score-result",
         "register": "https://nielshoffmann.github.io/ggo-register/build/register.json",
-        "version": "0.2",
+        "version": "0.4",
         "dateOfLastChange": "2026-12-04"
       },
       "x-schema-source": "https://nielshoffmann.github.io/ggo-register/build/annotated/ggo/core/score-result/schema.json",

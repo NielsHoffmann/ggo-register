@@ -1,25 +1,72 @@
 {
   "@context": {
-    "indicator": "https://data.provincie-utrecht.nl/def/ggo#indicator",
-    "theme": "https://data.provincie-utrecht.nl/def/ggo#theme",
-    "healthFunction": "https://data.provincie-utrecht.nl/def/ggo#healthFunction",
-    "projectAreaId": "https://data.provincie-utrecht.nl/def/ggo#projectAreaId",
-    "areaType": "https://data.provincie-utrecht.nl/def/ggo#areaType",
-    "scenario": "https://data.provincie-utrecht.nl/def/ggo#scenario",
-    "observedAt": "http://www.w3.org/ns/sosa/resultTime",
-    "calculatedAt": "https://data.provincie-utrecht.nl/def/ggo#calculatedAt",
+    "indicator": "ggo:indicator",
+    "theme": "ggo:theme",
+    "healthFunction": "ggo:healthFunction",
+    "projectAreaId": "ggo:projectAreaId",
+    "areaType": "ggo:areaType",
+    "scenario": "ggo:scenario",
+    "calculatedAt": "ggo:calculatedAt",
     "observations": {
       "@context": {
-        "observationId": "@id",
-        "metric": "http://www.w3.org/ns/sosa/observedProperty",
-        "value": "http://www.w3.org/ns/sosa/hasSimpleResult",
-        "unit": "http://qudt.org/schema/qudt/unit",
-        "count": "https://data.provincie-utrecht.nl/def/ggo#count"
+        "@iot.id": "@id",
+        "@iot.selfLink": {
+          "@id": "ggo:staSelfLink",
+          "@type": "@id"
+        },
+        "parameters": "ggo:observationParameters",
+        "phenomenonTime": "sosa:phenomenonTime",
+        "result": "sosa:hasSimpleResult",
+        "resultQuality": "https://www.w3.org/TR/vocab-ssn/#resultQuality",
+        "resultTime": "sosa:resultTime",
+        "validTime": "sta:validTime",
+        "Datastream@iot.navigationLink": {
+          "@id": "ggo:datastreamLink",
+          "@type": "@id"
+        },
+        "FeatureOfInterest@iot.navigationLink": {
+          "@id": "ggo:featureOfInterestLink",
+          "@type": "@id"
+        },
+        "Datastream": {
+          "@context": {
+            "unitOfMeasurement": {
+              "@context": {
+                "symbol": "qudt:symbol",
+                "definition": {
+                  "@id": "rdfs:isDefinedBy",
+                  "@type": "@id"
+                }
+              },
+              "@id": "qudt:hasUnit"
+            },
+            "ObservedProperty": {
+              "@context": {
+                "definition": {
+                  "@id": "rdfs:isDefinedBy",
+                  "@type": "@id"
+                }
+              },
+              "@id": "sosa:observedProperty"
+            }
+          },
+          "@id": "ggo:datastream"
+        }
       },
-      "@id": "http://www.w3.org/ns/sosa/hasMember",
+      "@id": "sosa:hasMember",
       "@container": "@set"
     },
-    "sourceData": "http://www.w3.org/ns/prov#hadPrimarySource",
+    "sourceData": "prov:hadPrimarySource",
+    "remarks": "ggo:remarks",
+    "ggo": "https://data.provincie-utrecht.nl/def/ggo#",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "orel": "http://www.opengis.net/def/rel/",
+    "sta": "https://schemas.opengis.org/sta/def/core#",
+    "rel": "http://www.iana.org/assignments/relation/",
+    "qudt": "http://qudt.org/schema/qudt/",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "iot": "http://www.opengis.net/def/iot_sensing/OGC-STA/",
     "@version": 1.1
   }
 }

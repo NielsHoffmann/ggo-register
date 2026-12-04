@@ -23,7 +23,7 @@
   "x-bblocks-metadata": {
     "itemIdentifier": "geonovum-labs.ggo.transform.luchtkwaliteit-pm10",
     "register": "https://nielshoffmann.github.io/ggo-register/build/register.json",
-    "version": "0.3",
+    "version": "0.4",
     "dateOfLastChange": "2026-12-04"
   }
 }
