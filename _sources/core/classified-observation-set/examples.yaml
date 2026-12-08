@@ -1,6 +1,0 @@
-examples:
-- title: Geclassificeerde voorbeeldobservatie
-  content: Fictief voorbeeld dat de expliciete herkomst van een deelscore toont.
-  snippets:
-  - language: json
-    ref: example.json

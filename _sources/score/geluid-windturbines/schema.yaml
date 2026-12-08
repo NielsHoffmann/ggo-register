@@ -1,15 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Geluid – windturbines
-description: Drukt de kwaliteit uit van geluidbelasting binnen het plangebied als gevolg van windturbines.
+title: Geluid – windturbines dwelling weighted score
 allOf:
-- $ref: bblocks://geonovum-labs.ggo.core.score-result
+- $ref: bblocks://geonovum-labs.ggo.core.dwelling-weighted-score-result
 - type: object
   properties:
     indicator:
-      const: geonovum-labs.ggo.score.geluid-windturbines
-    resultType:
-      const: score
-    theme:
-      const: geluid
-    healthFunction:
-      const: bescherming
+      const: geluid-windturbines

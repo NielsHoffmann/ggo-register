@@ -1,15 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Externe veiligheid – plaatsgebonden risico
-description: Drukt de kwaliteit uit van het plaatsgebonden risico binnen het plangebied.
+title: Externe veiligheid – plaatsgebonden risico score
 allOf:
 - $ref: bblocks://geonovum-labs.ggo.core.score-result
 - type: object
   properties:
     indicator:
-      const: geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico
-    resultType:
-      const: score
-    theme:
-      const: externe-veiligheid
-    healthFunction:
-      const: bescherming
+      const: externe-veiligheid-plaatsgebonden-risico

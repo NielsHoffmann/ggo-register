@@ -1,15 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Bewegen – actief verkeer
-description: Drukt uit in hoeverre de ruimtelijke inrichting lopen en fietsen ondersteunt.
+title: Bewegen – actief verkeer score
 allOf:
 - $ref: bblocks://geonovum-labs.ggo.core.score-result
 - type: object
   properties:
     indicator:
-      const: geonovum-labs.ggo.score.bewegen-actief-verkeer
-    resultType:
-      const: score
-    theme:
-      const: bewegen
-    healthFunction:
-      const: bevordering
+      const: bewegen-actief-verkeer

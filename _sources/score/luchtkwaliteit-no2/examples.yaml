@@ -1,6 +1,5 @@
-examples:
-- title: 'Fictief resultaat: Luchtkwaliteit – NO₂'
-  content: Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode door projectspecifieke GGO-resultaten.
+- title: Werkend voorbeeld
+  content: Synthetisch voorbeeld voor schema- en transformatietests.
   snippets:
   - language: json
     ref: example.json

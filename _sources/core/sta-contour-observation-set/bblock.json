@@ -1,0 +1,11 @@
+{
+  "version": "0.5.0",
+  "status": "under-development",
+  "itemClass": "schema",
+  "isProfileOf": [
+    "ogc.api.sta.Observation"
+  ],
+  "name": "SensorThings contour observations",
+  "abstract": "Set SensorThings Observations waarvan de FeatureOfInterest-geometrie een concentratie- of geluidscontour is.",
+  "dateTimeAddition": "2026-12-08T00:00:00Z"
+}

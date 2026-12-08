@@ -1,12 +1,13 @@
-name: GGO-indicatoren Provincie Utrecht
-abstract: OGC Blocks voor GGO-observaties als OGC SensorThings API Observations, classificaties, deelscores, scores
-  en alerts.
-description: Register voor de Utrechtse GGO-methodiek met SensorThings Observation-profielen, classificatie naar
-  deelscores en aggregatie naar JSON-FG-compatibele indicatorscores.
 identifier-prefix: geonovum-labs.ggo.
+name: GGO OGC Building Block Register – woningblootstelling
+abstract: GGO-indicatoren met een expliciete keten van SensorThings-contourwaarnemingen
+  via aantallen woningen per contourklasse naar een woninggewogen score.
+description: Versie 0.5 corrigeert de eerdere directe observatie-naar-scorebenadering.
+  NO2 is volledig uitvoerbaar; andere woningblootstellingsindicatoren hebben hetzelfde
+  resultaatprofiel maar wachten op vastgestelde categoriegewichten.
 imports:
 - default
 - https://ogcincubator.github.io/bblocks-sta/build/register.json
-schema-oas30-downcompile: true
-viewer:
-  show-imported-depth: 0
+license:
+  name: CC-BY-4.0
+  url: https://creativecommons.org/licenses/by/4.0/

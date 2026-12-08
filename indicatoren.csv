@@ -1,30 +1,17 @@
-identifier,type,name,theme,healthFunction,abstract,transformation
-geonovum-labs.ggo.score.geluid-industrie,score,Geluid – industrie,geluid,bescherming,GGO-score voor geluidbelasting door industrie.,geonovum-labs.ggo.transform.geluid-industrie
-geonovum-labs.ggo.score.geluid-wegverkeer,score,Geluid – wegverkeer,geluid,bescherming,GGO-score voor geluidbelasting door wegverkeer.,geonovum-labs.ggo.transform.geluid-wegverkeer
-geonovum-labs.ggo.score.geluid-spoorwegverkeer,score,Geluid – spoorwegverkeer,geluid,bescherming,GGO-score voor geluidbelasting door spoorwegverkeer.,geonovum-labs.ggo.transform.geluid-spoorwegverkeer
-geonovum-labs.ggo.score.geluid-luchtvaart,score,Geluid – luchtvaart,geluid,bescherming,GGO-score voor geluidbelasting door luchtvaart.,geonovum-labs.ggo.transform.geluid-luchtvaart
-geonovum-labs.ggo.score.geluid-windturbines,score,Geluid – windturbines,geluid,bescherming,GGO-score voor geluidbelasting door windturbines.,geonovum-labs.ggo.transform.geluid-windturbines
-geonovum-labs.ggo.score.luchtkwaliteit-no2,score,Luchtkwaliteit – NO₂,lucht,bescherming,GGO-score voor stikstofdioxide (NO₂).,geonovum-labs.ggo.transform.luchtkwaliteit-no2
-geonovum-labs.ggo.score.luchtkwaliteit-pm10,score,Luchtkwaliteit – PM10,lucht,bescherming,GGO-score voor fijnstof PM10.,geonovum-labs.ggo.transform.luchtkwaliteit-pm10
-geonovum-labs.ggo.score.luchtkwaliteit-pm25,score,"Luchtkwaliteit – PM2,5",lucht,bescherming,"GGO-score voor fijnstof PM2,5.",geonovum-labs.ggo.transform.luchtkwaliteit-pm25
-geonovum-labs.ggo.score.geur-bedrijven,score,Geurhinder – bedrijven,geur,bescherming,GGO-score voor geurhinder door bedrijven.,geonovum-labs.ggo.transform.geur-bedrijven
-geonovum-labs.ggo.score.geur-veehouderijen,score,Geurhinder – veehouderijen,geur,bescherming,GGO-score voor geurhinder door veehouderijen.,geonovum-labs.ggo.transform.geur-veehouderijen
-geonovum-labs.ggo.score.geur-biovergisting,score,Geurhinder – biovergisting,geur,bescherming,GGO-score voor geurhinder door biovergisting.,geonovum-labs.ggo.transform.geur-biovergisting
-geonovum-labs.ggo.score.externe-veiligheid-plaatsgebonden-risico,score,Externe veiligheid – plaatsgebonden risico,externe-veiligheid,bescherming,GGO-score voor plaatsgebonden risico.,geonovum-labs.ggo.transform.externe-veiligheid-plaatsgebonden-risico
-geonovum-labs.ggo.score.klimaatadaptatie-hittestress,score,Klimaatadaptatie – hittestress,klimaatadaptatie,bescherming,GGO-score voor hittestress.,geonovum-labs.ggo.transform.klimaatadaptatie-hittestress
-geonovum-labs.ggo.score.groen-openbaar-groen,score,Groen en gezondheid – openbaar groen,groen-en-gezondheid,bevordering,GGO-score voor openbaar groen in het gebied.,geonovum-labs.ggo.transform.groen-openbaar-groen
-geonovum-labs.ggo.score.bewegen-beweegvriendelijkheid,score,Bewegen – beweegvriendelijkheid,bewegen,bevordering,GGO-score voor beweegvriendelijkheid.,geonovum-labs.ggo.transform.bewegen-beweegvriendelijkheid
-geonovum-labs.ggo.score.bewegen-actief-verkeer,score,Bewegen – actief verkeer,bewegen,bevordering,GGO-score voor actief verkeer.,geonovum-labs.ggo.transform.bewegen-actief-verkeer
-geonovum-labs.ggo.alert.straling-hoogspanningslijnen,alert,Straling – hoogspanningslijnen,straling,bescherming,GGO-alert voor elektromagnetische straling bij hoogspanningslijnen.,
-geonovum-labs.ggo.alert.geluid-stiltegebieden,alert,Geluid – stiltegebieden,geluid,bescherming,GGO-alert voor stiltegebieden.,
-geonovum-labs.ggo.alert.externe-veiligheid-risico-en-aandachtsgebieden,alert,Externe veiligheid – risico- en aandachtsgebieden,externe-veiligheid,bescherming,GGO-alert voor risico- en aandachtsgebieden.,
-geonovum-labs.ggo.alert.klimaatadaptatie-hittestress-pet-koele-plekken,alert,Klimaatadaptatie – hittestress (PET en koele plekken),klimaatadaptatie,bescherming,GGO-alert voor PET-hittestress en koele plekken.,
-geonovum-labs.ggo.alert.klimaatadaptatie-waterveiligheid,alert,Klimaatadaptatie – waterveiligheid,klimaatadaptatie,bescherming,GGO-alert voor waterveiligheid.,
-geonovum-labs.ggo.alert.groen-openbaar-groen,alert,Groen en gezondheid – openbaar groen,groen-en-gezondheid,bevordering,GGO-alert voor openbaar groen in het gebied.,
-geonovum-labs.ggo.alert.woningbouw-grens-stedelijk-gebied,alert,Woningbouw – grens stedelijk gebied,woningbouw,omgevingsverordening,Ruimtelijke GGO-alert voor de grens van stedelijk gebied.,
-geonovum-labs.ggo.alert.woningbouw-bouwen-buiten-stedelijk-gebied,alert,Woningbouw – bouwen buiten stedelijk gebied,woningbouw,omgevingsverordening,Ruimtelijke GGO-alert voor bouwen buiten stedelijk gebied.,
-geonovum-labs.ggo.alert.erfgoed-werelderfgoed,alert,Erfgoed – werelderfgoed,erfgoed,omgevingsverordening,Ruimtelijke GGO-alert voor werelderfgoed.,
-geonovum-labs.ggo.alert.erfgoed-cultureel-erfgoed,alert,Erfgoed – cultureel erfgoed,erfgoed,omgevingsverordening,Ruimtelijke GGO-alert voor cultureel erfgoed.,
-geonovum-labs.ggo.alert.recreatie-recreatiegebieden,alert,Recreatie – recreatiegebieden,recreatie,omgevingsverordening,Ruimtelijke GGO-alert voor recreatiegebieden.,
-geonovum-labs.ggo.alert.ecologie-natuurgebieden,alert,Ecologie – natuurgebieden,ecologie,omgevingsverordening,Ruimtelijke GGO-alert voor natuurgebieden.,
-geonovum-labs.ggo.alert.drinkwater-bescherming-winning,alert,Drinkwater – bescherming drinkwaterwinning,drinkwater,omgevingsverordening,Ruimtelijke GGO-alert voor bescherming van drinkwaterwinning.,
+identifier,title,calculationBasis,implementationStatus,classificationRules,notes
+luchtkwaliteit-no2,Luchtkwaliteit NO2,aantal woningen per concentratiecontour,fully-executable,12 banden getranscribeerd,SRM1 en SRM2
+geluid-industrie,Geluid – industrie,woningen per geluidcontour,structure-ready-rules-required,niet in aangeleverd bronfragment,woninggewogen resultaatprofiel
+geluid-wegverkeer,Geluid – wegverkeer,woningen per geluidklasse/contour,structure-ready-rules-required,niet in aangeleverd bronfragment,woninggewogen resultaatprofiel
+geluid-spoorwegverkeer,Geluid – spoorwegverkeer,woningen per geluidcontour,structure-ready-rules-required,niet in aangeleverd bronfragment,woninggewogen resultaatprofiel
+geluid-luchtvaart,Geluid – luchtvaart,woningen per geluidcontour,structure-ready-rules-required,niet in aangeleverd bronfragment,woninggewogen resultaatprofiel
+geluid-windturbines,Geluid – windturbines,woningen per geluidcontour,structure-ready-rules-required,niet in aangeleverd bronfragment,woninggewogen resultaatprofiel
+luchtkwaliteit-pm10,Luchtkwaliteit PM10,woningen per concentratiecontour,structure-ready-rules-required,niet in aangeleverd bronfragment,woninggewogen resultaatprofiel
+luchtkwaliteit-pm25,"Luchtkwaliteit PM2,5",woningen per concentratiecontour,structure-ready-rules-required,niet in aangeleverd bronfragment,woninggewogen resultaatprofiel
+geurhinder-bedrijven,Geurhinder – bedrijven,indicatorspecifiek; niet geforceerd naar woningen,catalog-profile,niet van toepassing,generiek scoreprofiel
+geurhinder-veehouderijen,Geurhinder – veehouderijen,indicatorspecifiek; niet geforceerd naar woningen,catalog-profile,niet van toepassing,generiek scoreprofiel
+geurhinder-biovergisting,Geurhinder – biovergisting,indicatorspecifiek; niet geforceerd naar woningen,catalog-profile,niet van toepassing,generiek scoreprofiel
+externe-veiligheid-plaatsgebonden-risico,Externe veiligheid – plaatsgebonden risico,indicatorspecifiek; niet geforceerd naar woningen,catalog-profile,niet van toepassing,generiek scoreprofiel
+klimaatadaptatie-hittestress,Klimaatadaptatie – hittestress,indicatorspecifiek; niet geforceerd naar woningen,catalog-profile,niet van toepassing,generiek scoreprofiel
+groen-openbaar,Groen en gezondheid – openbaar groen,indicatorspecifiek; niet geforceerd naar woningen,catalog-profile,niet van toepassing,generiek scoreprofiel
+bewegen-beweegvriendelijkheid,Bewegen – beweegvriendelijkheid,indicatorspecifiek; niet geforceerd naar woningen,catalog-profile,niet van toepassing,generiek scoreprofiel
+bewegen-actief-verkeer,Bewegen – actief verkeer,indicatorspecifiek; niet geforceerd naar woningen,catalog-profile,niet van toepassing,generiek scoreprofiel

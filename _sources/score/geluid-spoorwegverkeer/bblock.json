@@ -1,20 +1,11 @@
 {
-  "name": "Geluid – spoorwegverkeer",
-  "abstract": "GGO-score voor geluidbelasting door spoorwegverkeer.",
+  "version": "0.5.0",
   "status": "under-development",
-  "dateTimeAddition": "2026-12-02T14:17:08Z",
   "itemClass": "schema",
-  "version": "0.2",
-  "dateOfLastChange": "2026-12-04",
-  "scope": "unstable",
-  "tags": [
-    "ggo",
-    "score",
-    "geluid",
-    "bescherming",
-    "utrecht"
-  ],
   "isProfileOf": [
-    "geonovum-labs.ggo.core.score-result"
-  ]
+    "geonovum-labs.ggo.core.dwelling-weighted-score-result"
+  ],
+  "name": "Geluid – spoorwegverkeer – woninggewogen score",
+  "abstract": "Scoreprofiel met woningen per geluidcontour.",
+  "dateTimeAddition": "2026-12-08T00:00:00Z"
 }

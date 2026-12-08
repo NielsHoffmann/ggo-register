@@ -1,0 +1,72 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Dwelling count distribution
+type: object
+required:
+- indicator
+- planAreaId
+- areaType
+- totalDwellings
+- classifiedDwellings
+- unclassifiedDwellings
+- coverageComplete
+- bands
+properties:
+  indicator:
+    type: string
+  planAreaId:
+    type: string
+  areaType:
+    type: string
+  totalDwellings:
+    type: integer
+    minimum: 1
+  classifiedDwellings:
+    type: integer
+    minimum: 0
+  unclassifiedDwellings:
+    type: integer
+    minimum: 0
+  coverageComplete:
+    type: boolean
+  bands:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      required:
+      - class
+      - label
+      - categoryWeight
+      - dwellingCount
+      - dwellingShare
+      properties:
+        class:
+          type: string
+        label:
+          type: string
+        minimum:
+          type:
+          - number
+          - 'null'
+        maximum:
+          type:
+          - number
+          - 'null'
+        categoryWeight:
+          type: number
+          exclusiveMinimum: 0
+        dwellingCount:
+          type: integer
+          minimum: 0
+        dwellingShare:
+          type: number
+          minimum: 0
+          maximum: 1
+        observationIds:
+          type: array
+      additionalProperties: false
+  sourceObservations:
+    type: array
+    items:
+      type: object
+additionalProperties: false

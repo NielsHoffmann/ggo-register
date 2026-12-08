@@ -1,20 +1,11 @@
 {
-  "name": "Bewegen – actief verkeer",
-  "abstract": "GGO-score voor actief verkeer.",
+  "version": "0.5.0",
   "status": "under-development",
-  "dateTimeAddition": "2026-12-02T14:17:08Z",
   "itemClass": "schema",
-  "version": "0.2",
-  "dateOfLastChange": "2026-12-04",
-  "scope": "unstable",
-  "tags": [
-    "ggo",
-    "score",
-    "bewegen",
-    "bevordering",
-    "utrecht"
-  ],
   "isProfileOf": [
     "geonovum-labs.ggo.core.score-result"
-  ]
+  ],
+  "name": "Bewegen – actief verkeer – score",
+  "abstract": "Catalogusprofiel voor Bewegen – actief verkeer; de bronmethodiek is niet automatisch vervangen door woningtelling.",
+  "dateTimeAddition": "2026-12-08T00:00:00Z"
 }

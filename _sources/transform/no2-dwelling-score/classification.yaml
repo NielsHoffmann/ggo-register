@@ -1,0 +1,94 @@
+indicator: luchtkwaliteit-no2
+metric: NO2 annual mean concentration
+unit: µg/m³
+appliesToAreaTypes:
+- centrum-stedelijk
+- buiten-centrum
+- groenstedelijk
+bands:
+- id: lt-10
+  label: < 10 µg/m³
+  minimum: null
+  maximum: 10
+  minInclusive: false
+  maxInclusive: false
+  categoryWeight: 3.0
+- id: 10-12
+  label: 10 – < 12 µg/m³
+  minimum: 10
+  maximum: 12
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 3.0
+- id: 12-14
+  label: 12 – < 14 µg/m³
+  minimum: 12
+  maximum: 14
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 3.16
+- id: 14-16
+  label: 14 – < 16 µg/m³
+  minimum: 14
+  maximum: 16
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 3.41
+- id: 16-18
+  label: 16 – < 18 µg/m³
+  minimum: 16
+  maximum: 18
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 3.75
+- id: 18-20
+  label: 18 – < 20 µg/m³
+  minimum: 18
+  maximum: 20
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 4.29
+- id: 20-22
+  label: 20 – < 22 µg/m³
+  minimum: 20
+  maximum: 22
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 5.0
+- id: 22-24
+  label: 22 – < 24 µg/m³
+  minimum: 22
+  maximum: 24
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 6.0
+- id: 24-26
+  label: 24 – < 26 µg/m³
+  minimum: 24
+  maximum: 26
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 7.5
+- id: 26-28
+  label: 26 – < 28 µg/m³
+  minimum: 26
+  maximum: 28
+  minInclusive: true
+  maxInclusive: false
+  categoryWeight: 10.0
+- id: 28-32
+  label: 28 – 32 µg/m³
+  minimum: 28
+  maximum: 32
+  minInclusive: true
+  maxInclusive: true
+  categoryWeight: 15.0
+- id: gt-32
+  label: '> 32 µg/m³'
+  minimum: 32
+  maximum: null
+  minInclusive: false
+  maxInclusive: false
+  categoryWeight: 30.0
+source: Aangeleverde GGO-tabelafbeelding en openbare technische beschrijving
+status: transcribed-from-source-image

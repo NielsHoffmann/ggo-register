@@ -1,11 +1,3 @@
-# Externe veiligheid – plaatsgebonden risico
+# Externe veiligheid – plaatsgebonden risico – score
 
-**Type:** score-indicator  
-**Thema:** externe-veiligheid  
-**Functie:** bescherming
-
-Drukt de kwaliteit uit van het plaatsgebonden risico binnen het plangebied.
-
-Dit blok profileert `geonovum-labs.ggo.core.score-result` en fixeert `indicator`, `resultType`, `theme` en `healthFunction`. De Utrechtse kwaliteitsniveaus 6, 8 en 10 zijn richtinggevend; indicatorspecifieke drempels en rekenformules moeten inhoudelijk worden vastgesteld.
-
-Bronnen: [GGO-methodiek](https://geo.provincie-utrecht.nl/publiek/GGO/1.%20Beschrijving%20systeem%20en%20inzet%20op%20hoofdlijnen.html) en [technische beschrijving](https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html).
+Dit scoreblok blijft onderdeel van de GGO-indicatorenset, maar gebruikt niet automatisch het woninggewogen contouralgoritme. De openbare hoofdbeschrijving noemt voor andere typen indicatoren bijvoorbeeld percentages groen. Om semantische vervorming te voorkomen is hier alleen het generieke GGO-scoreprofiel toegepast totdat de volledige indicatorspecifieke rekenregel beschikbaar is.

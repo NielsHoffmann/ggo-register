@@ -1,0 +1,11 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: NO2 SRM2 dwelling exposure input
+allOf:
+- $ref: bblocks://geonovum-labs.ggo.core.dwelling-exposure-input
+- type: object
+  properties:
+    contourObservations:
+      type: object
+      properties:
+        indicator:
+          const: luchtkwaliteit-no2

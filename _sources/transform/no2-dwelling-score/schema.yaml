@@ -1,0 +1,30 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Dwelling exposure input
+type: object
+required:
+- planAreaId
+- areaType
+- profileReferenceFactor
+- parameterStatus
+- contourObservations
+- dwellingSet
+properties:
+  planAreaId:
+    type: string
+  areaType:
+    enum:
+    - centrum-stedelijk
+    - buiten-centrum
+    - groenstedelijk
+  profileReferenceFactor:
+    type: number
+    exclusiveMinimum: 0
+  parameterStatus:
+    enum:
+    - authoritative
+    - illustrative
+  contourObservations:
+    $ref: bblocks://geonovum-labs.ggo.core.sta-contour-observation-set
+  dwellingSet:
+    $ref: bblocks://geonovum-labs.ggo.core.dwelling-set
+additionalProperties: false

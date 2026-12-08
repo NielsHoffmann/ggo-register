@@ -1,6 +1,0 @@
-examples:
-- title: 'Fictief resultaat: Geluid – wegverkeer'
-  content: Fictief voorbeeld voor validatie en documentatie; vervang waarden en methode door projectspecifieke GGO-resultaten.
-  snippets:
-  - language: json
-    ref: example.json

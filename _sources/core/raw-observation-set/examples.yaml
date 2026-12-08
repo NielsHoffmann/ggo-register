@@ -1,6 +1,0 @@
-examples:
-- title: SensorThings-invoer via de compatibiliteitsidentifier
-  content: Zelfde gegevensmodel als core.sta-observation-set.
-  snippets:
-  - language: json
-    ref: example.json

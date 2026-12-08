@@ -1,6 +1,0 @@
-examples:
-- title: GGO-invoer met SensorThings Observation
-  content: NO₂-voorbeeld voor de volledige classificatieketen.
-  snippets:
-  - language: json
-    ref: example.json

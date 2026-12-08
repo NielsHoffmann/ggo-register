@@ -1,6 +1,0 @@
-examples:
-- title: NO2 SensorThings Observations naar GGO-deelscores
-  content: Invoer voor de uitvoerbare classificatietransformatie.
-  snippets:
-  - language: json
-    ref: example.json

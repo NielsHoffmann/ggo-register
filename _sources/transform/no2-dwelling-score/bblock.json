@@ -1,0 +1,8 @@
+{
+  "version": "0.5.0",
+  "status": "under-development",
+  "itemClass": "schema",
+  "name": "NO2: contouren en woningen naar score",
+  "abstract": "Volledige reproduceerbare NO2-keten van SensorThings-contouren en BAG-achtige woningpunten naar een woninggewogen score.",
+  "dateTimeAddition": "2026-12-08T00:00:00Z"
+}

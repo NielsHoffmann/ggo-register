@@ -1,15 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Luchtkwaliteit – PM2,5
-description: Drukt de luchtkwaliteit uit aan de hand van PM2,5-concentratieklassen en de daaraan blootgestelde woningen of populatie.
+title: Luchtkwaliteit PM2,5 dwelling weighted score
 allOf:
-- $ref: bblocks://geonovum-labs.ggo.core.score-result
+- $ref: bblocks://geonovum-labs.ggo.core.dwelling-weighted-score-result
 - type: object
   properties:
     indicator:
-      const: geonovum-labs.ggo.score.luchtkwaliteit-pm25
-    resultType:
-      const: score
-    theme:
-      const: lucht
-    healthFunction:
-      const: bescherming
+      const: luchtkwaliteit-pm25

@@ -1,41 +1,177 @@
 {
-  "indicator": "geonovum-labs.ggo.score.luchtkwaliteit-no2",
-  "resultType": "score",
-  "theme": "lucht",
-  "healthFunction": "bescherming",
-  "projectAreaId": "urn:example:ggo:plangebied:no2-001",
-  "areaType": "buiten-centrum",
-  "score": 8.0,
-  "qualityLevel": "basis",
-  "calculatedAt": "2026-12-04T11:00:00Z",
-  "method": "GGO-classificatie: som(aantal × deelscore) / som(aantal), begrensd op 0–10; regels herleidbaar via observations[].classificationRule.",
-  "observations": [
+  "indicator": "luchtkwaliteit-no2",
+  "areaType": "centrum-stedelijk",
+  "score": 8.04829,
+  "qualityLevel": "basiskwaliteit",
+  "calculation": {
+    "method": "dwelling-count-weighted-contours",
+    "totalDwellings": 100,
+    "weightedSum": 372.75,
+    "weightedExposureFactor": 3.7275,
+    "inversePartialScore": 0.268276,
+    "profileReferenceFactor": 0.2,
+    "parameterStatus": "illustrative",
+    "formula": "clamp((1 / (Σ(woningen × categorieweging) / totaal_woningen)) / profielreferentiefactor × 6, 0, 10)",
+    "bands": [
+      {
+        "class": "lt-10",
+        "label": "< 10 µg/m³",
+        "minimum": null,
+        "maximum": 10,
+        "categoryWeight": 3.0,
+        "dwellingCount": 25,
+        "dwellingShare": 0.25,
+        "observationIds": [
+          "no2-contour-1"
+        ]
+      },
+      {
+        "class": "12-14",
+        "label": "12 – < 14 µg/m³",
+        "minimum": 12,
+        "maximum": 14,
+        "categoryWeight": 3.16,
+        "dwellingCount": 25,
+        "dwellingShare": 0.25,
+        "observationIds": [
+          "no2-contour-2"
+        ]
+      },
+      {
+        "class": "16-18",
+        "label": "16 – < 18 µg/m³",
+        "minimum": 16,
+        "maximum": 18,
+        "categoryWeight": 3.75,
+        "dwellingCount": 25,
+        "dwellingShare": 0.25,
+        "observationIds": [
+          "no2-contour-3"
+        ]
+      },
+      {
+        "class": "20-22",
+        "label": "20 – < 22 µg/m³",
+        "minimum": 20,
+        "maximum": 22,
+        "categoryWeight": 5.0,
+        "dwellingCount": 25,
+        "dwellingShare": 0.25,
+        "observationIds": [
+          "no2-contour-4"
+        ]
+      }
+    ]
+  },
+  "dwellingExposure": {
+    "indicator": "luchtkwaliteit-no2",
+    "planAreaId": "plan-demo-001",
+    "areaType": "centrum-stedelijk",
+    "totalDwellings": 100,
+    "classifiedDwellings": 100,
+    "unclassifiedDwellings": 0,
+    "coverageComplete": true,
+    "bands": [
+      {
+        "class": "lt-10",
+        "label": "< 10 µg/m³",
+        "minimum": null,
+        "maximum": 10,
+        "categoryWeight": 3.0,
+        "dwellingCount": 25,
+        "dwellingShare": 0.25,
+        "observationIds": [
+          "no2-contour-1"
+        ]
+      },
+      {
+        "class": "12-14",
+        "label": "12 – < 14 µg/m³",
+        "minimum": 12,
+        "maximum": 14,
+        "categoryWeight": 3.16,
+        "dwellingCount": 25,
+        "dwellingShare": 0.25,
+        "observationIds": [
+          "no2-contour-2"
+        ]
+      },
+      {
+        "class": "16-18",
+        "label": "16 – < 18 µg/m³",
+        "minimum": 16,
+        "maximum": 18,
+        "categoryWeight": 3.75,
+        "dwellingCount": 25,
+        "dwellingShare": 0.25,
+        "observationIds": [
+          "no2-contour-3"
+        ]
+      },
+      {
+        "class": "20-22",
+        "label": "20 – < 22 µg/m³",
+        "minimum": 20,
+        "maximum": 22,
+        "categoryWeight": 5.0,
+        "dwellingCount": 25,
+        "dwellingShare": 0.25,
+        "observationIds": [
+          "no2-contour-4"
+        ]
+      }
+    ],
+    "sourceObservations": [
+      {
+        "@iot.id": "no2-contour-1",
+        "@iot.selfLink": "https://example.org/v1.1/Observations(no2-contour-1)",
+        "result": 9.0,
+        "unit": "µg/m³"
+      },
+      {
+        "@iot.id": "no2-contour-2",
+        "@iot.selfLink": "https://example.org/v1.1/Observations(no2-contour-2)",
+        "result": 13.0,
+        "unit": "µg/m³"
+      },
+      {
+        "@iot.id": "no2-contour-3",
+        "@iot.selfLink": "https://example.org/v1.1/Observations(no2-contour-3)",
+        "result": 17.0,
+        "unit": "µg/m³"
+      },
+      {
+        "@iot.id": "no2-contour-4",
+        "@iot.selfLink": "https://example.org/v1.1/Observations(no2-contour-4)",
+        "result": 21.0,
+        "unit": "µg/m³"
+      }
+    ]
+  },
+  "sourceObservations": [
     {
-      "observationId": "no2-observation-1",
-      "staObservationId": "no2-observation-1",
-      "staSelfLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)",
-      "phenomenonTime": "2026-12-04T10:30:00Z",
-      "resultTime": "2026-12-04T10:35:00Z",
-      "datastreamId": "no2-jaargemiddelde",
-      "datastreamLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/Datastream",
-      "featureOfInterestLink": "https://example.org/v1.1/Observations(%27no2-observation-1%27)/FeatureOfInterest",
-      "metric": "jaargemiddelde NO₂",
-      "value": 18.5,
-      "unit": "µg/m³",
-      "unitDefinition": "https://qudt.org/vocab/unit/MicroGM-PER-M3",
-      "class": "10-20",
-      "count": 1,
-      "classificationRule": "https://geo.provincie-utrecht.nl/Publiek/GGO/2.%20Technische%20beschrijving.html#luchtkwaliteit-no2-10-20",
-      "partialScore": 8
-    }
-  ],
-  "sourceData": [
+      "@iot.id": "no2-contour-1",
+      "@iot.selfLink": "https://example.org/v1.1/Observations(no2-contour-1)",
+      "result": 9.0,
+      "unit": "µg/m³"
+    },
     {
-      "title": "Synthetische SensorThings Observation voor de GGO-featuredemo",
-      "version": "0.4",
-      "retrievedAt": "2026-12-04T11:00:00Z"
+      "@iot.id": "no2-contour-2",
+      "@iot.selfLink": "https://example.org/v1.1/Observations(no2-contour-2)",
+      "result": 13.0,
+      "unit": "µg/m³"
+    },
+    {
+      "@iot.id": "no2-contour-3",
+      "@iot.selfLink": "https://example.org/v1.1/Observations(no2-contour-3)",
+      "result": 17.0,
+      "unit": "µg/m³"
+    },
+    {
+      "@iot.id": "no2-contour-4",
+      "@iot.selfLink": "https://example.org/v1.1/Observations(no2-contour-4)",
+      "result": 21.0,
+      "unit": "µg/m³"
     }
-  ],
-  "scenario": "feature-demo",
-  "remarks": "Niet gebruiken voor besluitvorming."
+  ]
 }

@@ -1,0 +1,8 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Geurhinder – veehouderijen score
+allOf:
+- $ref: bblocks://geonovum-labs.ggo.core.score-result
+- type: object
+  properties:
+    indicator:
+      const: geurhinder-veehouderijen

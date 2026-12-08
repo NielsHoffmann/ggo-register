@@ -1,21 +1,11 @@
 {
-  "name": "Luchtkwaliteit – NO₂",
-  "abstract": "GGO-score voor stikstofdioxide (NO₂).",
+  "version": "0.5.0",
   "status": "under-development",
-  "dateTimeAddition": "2026-12-02T14:17:08Z",
   "itemClass": "schema",
-  "version": "0.2",
-  "dateOfLastChange": "2026-12-04",
-  "highlighted": true,
-  "scope": "unstable",
-  "tags": [
-    "ggo",
-    "score",
-    "lucht",
-    "bescherming",
-    "utrecht"
-  ],
   "isProfileOf": [
-    "geonovum-labs.ggo.core.score-result"
-  ]
+    "geonovum-labs.ggo.core.dwelling-weighted-score-result"
+  ],
+  "name": "Luchtkwaliteit NO₂ – woninggewogen score",
+  "abstract": "GGO-score voor NO₂ op basis van het aantal woningen per concentratiecontour.",
+  "dateTimeAddition": "2026-12-08T00:00:00Z"
 }

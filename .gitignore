@@ -2,3 +2,4 @@ build/
 generateddocs/
 .bblocks-cache/
 bblocks-config-local.yaml
+build-local/

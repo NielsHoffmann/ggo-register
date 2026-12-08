@@ -1,15 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Klimaatadaptatie – hittestress
-description: Drukt de kwaliteit uit van thermisch comfort en hittestress binnen het plangebied.
+title: Klimaatadaptatie – hittestress score
 allOf:
 - $ref: bblocks://geonovum-labs.ggo.core.score-result
 - type: object
   properties:
     indicator:
-      const: geonovum-labs.ggo.score.klimaatadaptatie-hittestress
-    resultType:
-      const: score
-    theme:
-      const: klimaatadaptatie
-    healthFunction:
-      const: bescherming
+      const: klimaatadaptatie-hittestress

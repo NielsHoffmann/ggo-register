@@ -1,0 +1,12 @@
+transforms:
+- id: no2-dwellings-to-score
+  description: Classificeert NO2-contourwaarnemingen, telt woningen per contourklasse
+    en berekent de woninggewogen GGO-score.
+  type: python
+  inputs:
+    mediaTypes:
+    - application/json
+  outputs:
+    mediaTypes:
+    - application/json
+  ref: transforms/no2_dwellings_to_score.py

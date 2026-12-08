@@ -1,15 +1,8 @@
 $schema: https://json-schema.org/draft/2020-12/schema
-title: Geluid – wegverkeer
-description: Drukt de kwaliteit uit van geluidbelasting op woningen binnen het plangebied als gevolg van wegverkeer.
+title: Geluid – wegverkeer dwelling weighted score
 allOf:
-- $ref: bblocks://geonovum-labs.ggo.core.score-result
+- $ref: bblocks://geonovum-labs.ggo.core.dwelling-weighted-score-result
 - type: object
   properties:
     indicator:
-      const: geonovum-labs.ggo.score.geluid-wegverkeer
-    resultType:
-      const: score
-    theme:
-      const: geluid
-    healthFunction:
-      const: bescherming
+      const: geluid-wegverkeer

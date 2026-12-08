@@ -1,20 +1,11 @@
 {
-  "name": "Externe veiligheid – plaatsgebonden risico",
-  "abstract": "GGO-score voor plaatsgebonden risico.",
+  "version": "0.5.0",
   "status": "under-development",
-  "dateTimeAddition": "2026-12-02T14:17:08Z",
   "itemClass": "schema",
-  "version": "0.2",
-  "dateOfLastChange": "2026-12-04",
-  "scope": "unstable",
-  "tags": [
-    "ggo",
-    "score",
-    "externe-veiligheid",
-    "bescherming",
-    "utrecht"
-  ],
   "isProfileOf": [
     "geonovum-labs.ggo.core.score-result"
-  ]
+  ],
+  "name": "Externe veiligheid – plaatsgebonden risico – score",
+  "abstract": "Catalogusprofiel voor Externe veiligheid – plaatsgebonden risico; de bronmethodiek is niet automatisch vervangen door woningtelling.",
+  "dateTimeAddition": "2026-12-08T00:00:00Z"
 }

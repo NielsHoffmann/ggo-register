@@ -1,17 +1,8 @@
 {
-  "name": "GGO-score-resultaat",
-  "abstract": "Generiek gegevensmodel voor een GGO-kwaliteitsscore van 0 tot en met 10 voor één indicator en één plangebied.",
+  "version": "0.5.0",
   "status": "under-development",
-  "dateTimeAddition": "2026-12-02T14:17:08Z",
   "itemClass": "schema",
-  "version": "0.4",
-  "dateOfLastChange": "2026-12-04",
-  "scope": "unstable",
-  "tags": [
-    "ggo",
-    "score",
-    "gezondheid",
-    "gebiedsontwikkeling",
-    "utrecht"
-  ]
+  "name": "GGO score result",
+  "abstract": "Generieke GGO-score (0–10), rechtstreeks bruikbaar als properties-object van de bestaande JSON-FG-features.",
+  "dateTimeAddition": "2026-12-08T00:00:00Z"
 }

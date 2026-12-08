@@ -1,0 +1,39 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+title: Dwelling set
+type: object
+required:
+- source
+- coordinateReferenceSystem
+- dwellings
+properties:
+  source:
+    type: string
+  coordinateReferenceSystem:
+    type: string
+  dwellings:
+    type: array
+    items:
+      type: object
+      required:
+      - id
+      - geometry
+      properties:
+        id:
+          type: string
+        geometry:
+          type: object
+          required:
+          - type
+          - coordinates
+          properties:
+            type:
+              const: Point
+            coordinates:
+              type: array
+              prefixItems:
+              - type: number
+              - type: number
+              minItems: 2
+              maxItems: 2
+      additionalProperties: true
+additionalProperties: false

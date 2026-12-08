@@ -1,0 +1,5 @@
+- title: Werkend voorbeeld
+  content: Synthetisch voorbeeld voor schema- en transformatietests.
+  snippets:
+  - language: json
+    ref: example.json

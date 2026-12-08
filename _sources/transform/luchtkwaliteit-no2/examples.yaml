@@ -1,7 +1,0 @@
-examples:
-- title: Geclassificeerde observaties voor Luchtkwaliteit – NO₂
-  content: Fictieve aantallen. Elke observatie verwijst expliciet naar de toegepaste
-    tabelregel en bijbehorende deelscore.
-  snippets:
-  - language: json
-    ref: example.json
